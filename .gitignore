@@ -1,3 +1,11 @@
 # Server-only settings (database login, email)
 app/config.php
 deploy/.env
+
+# Local working files (not part of the site)
+git-pull-cron.sh
+git-pull-cron.log
+.playwright-mcp/
+graphify-out/
+*.pdf
+!public/documents/*.pdf
