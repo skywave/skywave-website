@@ -1,3 +1,6 @@
 # Server-only settings (database login, email)
 app/config.php
 deploy/.env
+
+# Browser research output (Playwright MCP screenshots, snapshots, logs)
+.playwright-mcp/
