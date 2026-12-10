@@ -6,18 +6,18 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-  @page { size: A4; margin: 13mm 14mm 16mm;
-    @bottom-left { content: "Skywave Technologies · Website Implementation Plan · v1.0"; font: 7.8pt Inter, sans-serif; color:#5b6475; }
+  @page { size: A4; margin: 14mm 15mm 17mm;
+    @bottom-left { content: "Skywave Technologies · Website Implementation Plan · v2.0"; font: 7.8pt Inter, sans-serif; color:#5b6475; }
     @bottom-right { content: counter(page); font: 7.8pt Inter, sans-serif; color:#5b6475; } }
   @page cover { margin:0; @bottom-left{content:none} @bottom-right{content:none} }
   :root { --navy:#10285a; --teal:#0f8a7c; --ink:#1d2433; --muted:#5b6475; --line:#d5dbe6; --soft:#f4f6fa; --red:#b23a2b; --amber:#a86d10; --green:#1d7a46; }
   * { box-sizing:border-box; }
   html { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
-  body { margin:0; font-family:Inter, system-ui, sans-serif; font-size:8.7pt; line-height:1.4; color:var(--ink); background:#fff; }
+  body { margin:0; font-family:Inter, system-ui, sans-serif; font-size:9.2pt; line-height:1.45; color:var(--ink); background:#fff; }
   h1,h2,h3 { font-family:Outfit, Inter, sans-serif; color:var(--navy); line-height:1.2; margin:0; }
-  h2 { font-size:15pt; font-weight:700; margin:0 0 2.5mm; padding-bottom:1.8mm; border-bottom:1.6px solid var(--navy); }
-  h3 { font-size:10.5pt; font-weight:600; margin:4.5mm 0 1.8mm; }
-  p { margin:0 0 2mm; }
+  h2 { font-size:15.5pt; font-weight:700; margin:0 0 2.5mm; padding-bottom:1.8mm; border-bottom:1.6px solid var(--navy); }
+  h3 { font-size:10.8pt; font-weight:600; margin:4.5mm 0 1.8mm; }
+  p { margin:0 0 2.2mm; }
   ul { margin:0 0 2mm; padding-left:4.5mm; } li { margin-bottom:.8mm; }
   .page { break-after:page; } .page:last-child { break-after:auto; }
   .sec { font-family:Outfit, sans-serif; font-weight:700; color:var(--teal); margin-right:2mm; }
@@ -34,45 +34,38 @@
   .cover td:first-child { width:38mm; color:#9fb3d8; }
   .cover .meta { font-size:9.5pt; color:#c9d5ec; border-top:1px solid rgba(255,255,255,.25); padding-top:4mm; display:flex; justify-content:space-between; }
 
-  table { width:100%; border-collapse:collapse; margin:1mm 0 2.5mm; font-size:8.1pt; }
-  th, td { text-align:left; vertical-align:top; padding:1.3mm 1.8mm; border-bottom:1px solid var(--line); }
-  th { font-family:Outfit, sans-serif; font-weight:600; color:#fff; background:var(--navy); font-size:8.2pt; letter-spacing:.02em; }
+  table { width:100%; border-collapse:collapse; margin:1mm 0 3mm; font-size:8.6pt; }
+  th, td { text-align:left; vertical-align:top; padding:1.5mm 2mm; border-bottom:1px solid var(--line); }
+  th { font-family:Outfit, sans-serif; font-weight:600; color:#fff; background:var(--navy); font-size:8.3pt; letter-spacing:.02em; }
   tr { break-inside:avoid; }
   td.id { font-family:Outfit, sans-serif; font-weight:700; color:var(--navy); white-space:nowrap; }
   tbody tr:nth-child(even) td { background:#fafbfd; }
   .tag { display:inline-block; font-family:Outfit, sans-serif; font-size:7.2pt; font-weight:700; padding:.3mm 1.8mm; border-radius:1mm; white-space:nowrap; }
   .hi { background:#f7dcd7; color:var(--red); } .md { background:#faebc9; color:var(--amber); } .lo { background:#d9eee1; color:var(--green); }
-  .note { border-left:1.2mm solid var(--teal); background:var(--soft); padding:1.8mm 3mm; margin:1.5mm 0 2mm; font-size:8pt; break-inside:avoid; }
-  .note b { color:var(--navy); }
-  .cb { display:inline-block; width:3.3mm; height:3.3mm; border:1.1px solid var(--navy); vertical-align:-.6mm; margin-right:1mm; }
-  .ans { white-space:nowrap; font-size:8.2pt; }
+  .cb { display:inline-block; width:3.3mm; height:3.3mm; border:1.1px solid var(--navy); vertical-align:-.6mm; margin:0 1mm 0 2mm; }
 
-  /* architecture */
-  .arch { display:grid; grid-template-columns:1fr 12mm 1fr; align-items:stretch; margin:2mm 0 4mm; }
-  .arch .col { border:1px solid var(--line); border-radius:1.5mm; padding:2.4mm 3mm; }
-  .arch .col h4 { margin:0 0 1.6mm; font-family:Outfit, sans-serif; font-size:9pt; color:var(--navy); }
-  .arch .arrow { display:flex; align-items:center; justify-content:center; color:var(--teal); font-size:16pt; }
-  .box { border:1px solid #c3cde0; background:#fff; border-radius:1mm; padding:1.2mm 2mm; margin-bottom:1.3mm; font-size:7.8pt; }
-  .box.g { background:#eef1f8; } .box.t { background:#e6f4f1; border-color:#b5ddd6; } .box.r { background:#fbecea; border-color:#efc4bc; }
-  .box b { color:var(--navy); }
+  /* decision box */
+  .dec { display:grid; grid-template-columns:1fr 52mm; gap:4mm; border:1px solid #e6cf99; border-left:1.5mm solid var(--amber); background:#fdf8ec; padding:2.2mm 3.2mm; margin:2.5mm 0 3mm; break-inside:avoid; }
+  .dec .t { font-family:Outfit, sans-serif; font-weight:700; font-size:8pt; letter-spacing:.08em; text-transform:uppercase; color:var(--amber); margin-bottom:.8mm; }
+  .dec .q { font-size:8.8pt; }
+  .dec .r { font-size:8pt; color:var(--muted); margin-top:.8mm; }
+  .dec .a { font-size:8.4pt; align-self:center; line-height:2; }
+  .dec .a .cb { margin-left:0; margin-right:1.2mm; }
+  .dec .a span.o { display:block; }
 
-  /* gantt */
-  .gantt { display:grid; grid-template-columns:48mm repeat(7, 1fr); font-size:7.8pt; margin:2mm 0 4mm; border-top:1px solid var(--line); }
-  .gantt > div { padding:1.5mm 1.2mm; border-bottom:1px solid var(--line); border-left:1px solid #eef1f6; min-height:6.4mm; }
-  .gantt .gh { background:var(--navy); color:#fff; font-family:Outfit, sans-serif; font-weight:600; text-align:center; border-left:1px solid rgba(255,255,255,.2); }
-  .gantt .gl { font-weight:600; color:var(--navy); border-left:none; }
-  .gantt .bar { background:var(--teal); color:#fff; font-weight:600; text-align:center; border-radius:1mm; margin:.8mm; padding:.9mm 1mm; border-left:none; min-height:0; }
-  .gantt .bar.n { background:var(--navy); } .gantt .bar.a { background:var(--amber); } .gantt .bar.g { background:#7a869c; }
-
-  /* journey flow */
-  .jf { display:flex; align-items:stretch; margin:2mm 0 2.5mm; }
-  .jf .s { flex:1; border:1px solid #b5ddd6; background:#e6f4f1; border-radius:1.2mm; padding:1.6mm 1.4mm; text-align:center; font-size:7.4pt; line-height:1.3; }
-  .jf .s b { display:block; font-family:Outfit, sans-serif; color:var(--navy); font-size:8pt; }
+  /* flows */
+  .jf { display:flex; align-items:stretch; margin:1.5mm 0 2mm; }
+  .jf .s { flex:1; border:1px solid #b5ddd6; background:#e6f4f1; border-radius:1.2mm; padding:1.7mm 1.4mm; text-align:center; font-size:7.6pt; line-height:1.3; }
+  .jf .s b { display:block; font-family:Outfit, sans-serif; color:var(--navy); font-size:8.2pt; }
   .jf .s.e { background:#eef1f8; border-color:#c3cde0; }
   .jf .s.k { background:var(--navy); border-color:var(--navy); color:#dbe5f7; } .jf .s.k b { color:#fff; }
   .jf .a { width:4.5mm; display:flex; align-items:center; justify-content:center; color:var(--teal); font-weight:700; font-size:9pt; }
-  table.jt { font-size:7.7pt; } table.jt th, table.jt td { padding:1.1mm 1.5mm; }
-  .jl { font-family:Outfit, sans-serif; font-size:7.6pt; font-weight:700; color:var(--muted); letter-spacing:.06em; text-transform:uppercase; margin:2.5mm 0 .6mm; }
+  .jl { font-family:Outfit, sans-serif; font-size:7.6pt; font-weight:700; color:var(--muted); letter-spacing:.06em; text-transform:uppercase; margin:2.2mm 0 .6mm; }
+  .note { border-left:1.2mm solid var(--teal); background:var(--soft); padding:2mm 3.2mm; margin:2mm 0 3mm; font-size:8.6pt; break-inside:avoid; }
+  .opt { display:grid; grid-template-columns:1fr 1fr; gap:3mm; margin:1.5mm 0 2mm; }
+  .opt div { border:1px solid var(--line); border-radius:1.2mm; padding:1.8mm 2.6mm; font-size:8.4pt; }
+  .opt b { font-family:Outfit, sans-serif; color:var(--navy); display:block; }
+  .jt { font-size:8.2pt; } .jt td, .jt th { padding:1.3mm 1.8mm; }
 </style>
 </head>
 <body>
@@ -83,9 +76,9 @@
     <div class="brand">Sky<span>wave</span> Technologies</div>
     <div>
       <h1>Website Implementation Plan</h1>
-      <p class="sub">Delivery approach, impact assessment, timeline and customer journey map for the Website Improvement programme.</p>
+      <p class="sub">How the website improvements will be delivered, what customers will experience, and what it means for managing the website.</p>
       <table>
-        <tr><td>Document</td><td>Implementation Plan, version 1.0</td></tr>
+        <tr><td>Document</td><td>Implementation Plan, version 2.0</td></tr>
         <tr><td>Status</td><td>For management review</td></tr>
         <tr><td>Prepared by</td><td>Sage, Website Development</td></tr>
         <tr><td>Reviewers</td><td>Head of the Technical Team; Head of Finance &amp; Commercial</td></tr>
@@ -96,261 +89,201 @@
   </div>
 </section>
 
-<!-- 1 -->
+<!-- 1 SUMMARY -->
 <section class="page">
-  <h2><span class="sec">1</span>Purpose, scope and delivery model</h2>
-  <p>This plan answers the review comments on the Website Improvement Report: how the eight changes will be implemented and what they affect in the current website structure and framework (sections 2 to 4), the timeline (section 5), and the customer journey on the website (section 6). Dependencies and the decisions required follow in sections 7 and 8.</p>
+  <h2><span class="sec">1</span>Summary and scope</h2>
+  <p>The Website Improvement Report proposed eight changes so that the website sells as well as it describes. This plan sets out what a visitor will experience, when you will see the result, and what it means for managing the website. Decisions are placed in the section where they apply and are marked <b>D1 to D9</b>.</p>
 
-  <h3>1.1 Scope</h3>
   <table>
-    <tr><th style="width:50%">In scope</th><th>Out of scope</th></tr>
+    <tr><th style="width:30%">Question</th><th>Answer</th></tr>
+    <tr><td><b>What will customers be able to do that they cannot today?</b></td><td>See our products by brand or by need, ask for a quote in a few minutes and receive a reference number, read our blog and find support, all on our own website.</td></tr>
+    <tr><td><b>When will we see it?</b></td><td>A working demo, built with real content and real product photos, by <b>Wednesday 16 December</b> (build Monday 14 to Wednesday 16), then two days for fixes and a walkthrough.</td></tr>
+    <tr><td><b>When does it go live?</b></td><td>After you approve the demo. The technical team publishes the approved version to the live site, which we recommend doing the same day.</td></tr>
+    <tr><td><b>What stays the same?</b></td><td>The hosting, the technology the site is built with, and Odoo for tickets, appointments, CRM and live chat. Prices are still not published on the website.</td></tr>
+    <tr><td><b>What do we need from you?</b></td><td>Nine decisions (D1 to D9) and a few inputs by Monday morning, listed in section 3.</td></tr>
+  </table>
+
+  <h3>1.1 What is included</h3>
+  <table>
+    <tr><th style="width:50%">Included</th><th>Not included</th></tr>
     <tr>
       <td><ul style="margin:0">
-        <li>The Zambia website (skywavetech.co.zm)</li>
-        <li>The eight changes in the Improvement Report</li>
-        <li>Migration of the shop and the blog from skywavetech.cloud to the main website</li>
-        <li>Navigation and structured-data corrections required by the above</li>
+        <li>The eight changes on skywavetech.co.zm</li>
+        <li>The shop and the blog move from skywavetech.cloud to the main website</li>
       </ul></td>
       <td><ul style="margin:0">
-        <li>The Malawi website (decision 7)</li>
-        <li>Changes to Odoo ticketing, CRM, appointments or live chat</li>
-        <li>Public pricing, online payment, automated priced quotations</li>
-        <li>Video content, a staff administration area</li>
+        <li>The Malawi website (decision D3)</li>
+        <li>Any change to Odoo itself</li>
+        <li>Public prices, online payment, video</li>
       </ul></td>
     </tr>
   </table>
 
-  <h3>1.2 Delivery model</h3>
-  <table>
-    <tr><th style="width:24%">Element</th><th>Approach</th></tr>
-    <tr><td><b>Demo environment</b></td><td>All work is built on the <i>beta</i> branch and published to a demo site. The live site is not modified during the build.</td></tr>
-    <tr><td><b>Content</b></td><td>The demo uses real content and real product photography, not placeholders.</td></tr>
-    <tr><td><b>Milestones</b></td><td>Seven milestones, M0 to M6 (section 5). Each is tested and saved as a checkpoint and can be reverted to the previous one without loss of earlier work.</td></tr>
-    <tr><td><b>Release</b></td><td>Approval of the demo triggers release. The approved version is held in the GitHub repository and published to the live cPanel hosting by the technical team after a backup of the live site.</td></tr>
-    <tr><td><b>Build window</b></td><td>Three working days, Monday 14 to Wednesday 16 December 2026, then two days of stabilisation. The window assumes the inputs in section 7 are received by 09:00 on 14 December.</td></tr>
-  </table>
+  <div class="dec"><div><div class="t">Decision D1: how we deliver</div><div class="q">Build the full demo first, on a separate copy of the website, and treat your approval of the demo as the decision to go live. Nothing on the live site changes before then.</div><div class="r">Recommendation: approve</div></div><div class="a"><span class="o"><span class="cb"></span>Approve</span><span class="o"><span class="cb"></span>Change</span></div></div>
+  <div class="dec"><div><div class="t">Decision D2: scope</div><div class="q">The website only. The shop and the blog are the two items that move from skywavetech.cloud. Tickets, appointments, CRM and chat stay in Odoo.</div><div class="r">Recommendation: approve</div></div><div class="a"><span class="o"><span class="cb"></span>Approve</span><span class="o"><span class="cb"></span>Change</span></div></div>
+  <div class="dec"><div><div class="t">Decision D3: Malawi website</div><div class="q">Include the Malawi website in this work, or decide after the demo.</div><div class="r">Recommendation: decide after the demo</div></div><div class="a"><span class="o"><span class="cb"></span>Include now</span><span class="o"><span class="cb"></span>After the demo</span></div></div>
 </section>
 
-<!-- 2 -->
+<!-- 2 JOURNEY -->
 <section class="page">
-  <h2><span class="sec">2</span>Current baseline and target structure</h2>
-  <p>The website is plain PHP, HTML, CSS and JavaScript with no framework and no build step. That is retained: no framework or package manager is introduced, and the changes are made within the existing approach.</p>
+  <h2><span class="sec">2</span>The customer journey on the website</h2>
+  <p>The journeys follow a visitor page by page, from the moment they arrive to the moment they act. For each step we show what the customer wants, what happens today, and what happens after the change.</p>
 
-  <div class="arch">
-    <div class="col">
-      <h4>Current structure</h4>
-      <div class="box r"><b>6 standalone root pages</b><br>each with its own head, navigation, footer, JSON-LD and chat script</div>
-      <div class="box g"><b>Per-page CSS / JS</b> plus shared nav.js</div>
-      <div class="box g"><b>booking_process.php</b> &rarr; bookings table, mail()</div>
-      <div class="box r"><b>External:</b> skywavetech.cloud shop (login), blog, tickets, appointments</div>
-      <div class="box g"><b>.htaccess</b> extensionless rewrite; router.php for local use</div>
-    </div>
-    <div class="arrow">&rarr;</div>
-    <div class="col">
-      <h4>Target structure</h4>
-      <div class="box t"><b>Shared partials</b> (head, header, footer, schema) included by every page</div>
-      <div class="box t"><b>/data</b> product and brand data &rarr; catalogue templates</div>
-      <div class="box t"><b>/content/blog</b> posts &rarr; blog templates, sitemap</div>
-      <div class="box t"><b>quote_process.php</b> &rarr; quotes, quote_items tables, mail()</div>
-      <div class="box g"><b>External (retained):</b> Odoo tickets, appointments, CRM, live chat</div>
-      <div class="box t"><b>.htaccess + router.php</b> with routes for /products, /blog, /quote, /support</div>
-    </div>
-  </div>
-
-  <h3>2.1 Baseline findings from the code review</h3>
-  <table>
-    <tr><th style="width:21%">Area</th><th>Finding</th></tr>
-    <tr><td><b>Catalogue</b></td><td>products.php has five category cards. Four of the five calls to action open skywavetech.cloud/shop, which redirects to a login page. Brand logos are not linked.</td></tr>
-    <tr><td><b>Duplication</b></td><td>Navigation, footer, JSON-LD and the Odoo chat scripts are repeated in each of the six root pages.</td></tr>
-    <tr><td><b>Structured data</b></td><td>JSON-LD references skywave.com (18 occurrences across the root pages) instead of skywavetech.co.zm.</td></tr>
-    <tr><td><b>Imagery</b></td><td>about.php, services.php and solutions.php contain no content images, only the logo.</td></tr>
-    <tr><td><b>Form handler</b></td><td>booking_process.php stores name, email, phone and message only, and returns the raw database error text if the connection fails.</td></tr>
-    <tr><td><b>Navigation</b></td><td>"Resources" links to the external blog; there is no support entry.</td></tr>
-  </table>
-</section>
-
-<!-- 3 -->
-<section class="page">
-  <h2><span class="sec">3</span>Implementation approach by deliverable <span class="muted" style="font-size:9pt;font-weight:500">(1 to 8 as in the Improvement Report; F0 is the foundation)</span></h2>
-  <table>
-    <tr><th style="width:5%">Ref</th><th style="width:38%">Implementation</th><th>Acceptance criteria</th></tr>
-    <tr><td class="id">F0</td><td><b>Foundation.</b> Extract head, header, footer and schema into shared partials (the pattern already used by the Malawi site). One typeface family and shared design tokens and components. Correct the structured-data domain.</td><td>All root pages include the partials; navigation and footer are defined once; one typeface sitewide; no reference to skywave.com remains.</td></tr>
-    <tr><td class="id">1</td><td><b>Product catalogue.</b> Brand and product data held in a data file (brand, category, slug, summary, business benefits, grouped specifications, images, datasheet link). Brand, category and product templates; browsing by brand and by business need; breadcrumbs; Product schema. Replaces the shop links.</td><td>Every approved brand has a page; every product has at least one photograph, a benefits statement and an "Add to quote" action; no link leads to the Odoo shop login.</td></tr>
-    <tr><td class="id">2</td><td><b>Quote request.</b> Session-based basket with quantities; sizing questionnaire (users, sites, deployment model, installation); quote_process.php with validation, honeypot, rate limiting and CSRF token; new quotes and quote_items tables; unique reference number; email to the sales mailbox (Odoo CRM) and an acknowledgement to the customer.</td><td>A submission from product page to confirmation succeeds; the record is stored; the email reaches sales with all fields; reference numbers are unique.</td></tr>
-    <tr><td class="id">3</td><td><b>Imagery and visual system.</b> Official manufacturer photography for products; team, office and installation photography for company pages; WebP with responsive sizes and lazy loading; descriptive alt text.</td><td>Every page carries real content imagery; no stock hero image; mobile performance check passes (target: LCP under 2.5 s).</td></tr>
-    <tr><td class="id">4</td><td><b>Messaging.</b> A fixed homepage headline replaces the slider; the four generic value statements are replaced with specific, verifiable statements; FAQ blocks with FAQPage schema on key pages.</td><td>Copy approved by management; slider removed; FAQs present on the homepage, products and services.</td></tr>
-    <tr><td class="id">5</td><td><b>Installation &amp; Setup.</b> New page covering scope of configuration, testing before handover and typical duration, with a setup questionnaire that attaches to the quote request.</td><td>Page is in the navigation; questionnaire responses arrive with the quote reference.</td></tr>
-    <tr><td class="id">6</td><td><b>Blog.</b> /blog listing and post templates (author, cover image, related products, call to action); the five existing posts migrated with images; Article schema; sitemap generated from content; redirect map from the old skywavetech.cloud addresses.</td><td>Five posts render correctly on mobile and desktop; redirect map covers every old address; sitemap lists all posts.</td></tr>
-    <tr><td class="id">7</td><td><b>Support page.</b> /support in the primary navigation: routing by issue type (urgent, fault, how-to, hardware), support hours and response targets by priority, customer-handled versus Skywave-handled tasks, FAQs by product, and ticket entry per decision 3 (section 8).</td><td>Page live and linked; hours and response targets approved by Support; a test submission creates a ticket in Odoo.</td></tr>
-    <tr><td class="id">8</td><td><b>About page.</b> Company story with milestones, team section, the existing customer logos and key figures.</td><td>Text approved by management; real photography in place.</td></tr>
-  </table>
-  <div class="note"><b>Ticket entry (change 7).</b> A: link to the Odoo ticket page. B: on-site form that creates the Odoo ticket through the helpdesk mailbox (about half a day extra; attachments limited by the retained 1 MB request cap). Recommendation: B, with A as fallback.</div>
-</section>
-
-<!-- 4 -->
-<section class="page">
-  <h2><span class="sec">4</span>Impact on the current website structure and framework</h2>
-  <table>
-    <tr><th style="width:15%">Area</th><th style="width:33%">Impact</th><th style="width:9%">Rating</th><th>Mitigation</th></tr>
-    <tr><td><b>Page templates</b></td><td>All six root pages are edited once to include shared partials. Page-specific head data (title, description, schema) is passed as variables.</td><td><span class="tag md">MEDIUM</span></td><td>Convert one page first and verify; roll out to the rest; visual regression check against the current pages.</td></tr>
-    <tr><td><b>Routing</b></td><td>New route families: /products, /blog, /quote, /support. Production (.htaccess) and local (router.php) must behave identically.</td><td><span class="tag md">MEDIUM</span></td><td>Rules added to both files in the same change; route test list run on the demo site and again after release.</td></tr>
-    <tr><td><b>Data layer</b></td><td>New tables (quotes, quote_items). The bookings table and its handler contract are unchanged. Product and blog content live in files, not the database.</td><td><span class="tag lo">LOW</span></td><td>Migration delivered as a SQL file and run on the live database at release; content can move to the database later without changing templates.</td></tr>
-    <tr><td><b>Backend handlers</b></td><td>New quote handler. The existing booking handler returns raw database errors.</td><td><span class="tag md">MEDIUM</span></td><td>Validation, CSRF token, honeypot and rate limiting on the new handler; generic error responses on both.</td></tr>
-    <tr><td><b>Email delivery</b></td><td>Quote and ticket flows depend on mail() on the live host.</td><td><span class="tag md">MEDIUM</span></td><td>Verify sending, and SPF/DKIM for the sending domain, on cPanel before release; submissions are also stored, so no request is lost.</td></tr>
-    <tr><td><b>Security</b></td><td>More public input surfaces (quote and support forms).</td><td><span class="tag md">MEDIUM</span></td><td>Prepared statements (as today), output escaping, 1 MB request cap retained, PHP on a patched release (8.2.35, 8.3.36, 8.4.27, 8.5.12 or later).</td></tr>
-    <tr><td><b>Performance</b></td><td>Substantially more imagery on every page.</td><td><span class="tag md">MEDIUM</span></td><td>WebP, responsive sizes, lazy loading, an image size budget per page; fonts limited to one family.</td></tr>
-    <tr><td><b>Search continuity</b></td><td>Moving the blog changes five indexed URLs; the JSON-LD domain correction changes site identity signals.</td><td><span class="tag hi">HIGH</span></td><td>Old-to-new redirect map applied in Odoo at release; canonical tags; new sitemap submitted to Search Console. Fallback: old posts remain online with a link to the new ones.</td></tr>
-    <tr><td><b>External dependencies</b></td><td>Shop links are removed. Appointments, tickets and chat continue to point at Odoo.</td><td><span class="tag lo">LOW</span></td><td>Link audit before release.</td></tr>
-    <tr><td><b>Malawi site</b></td><td>Independent codebase and assets.</td><td><span class="tag lo">NONE</span></td><td>No change unless included by decision 7.</td></tr>
-    <tr><td><b>Hosting and release</b></td><td>Release is a file upload plus one database migration on cPanel.</td><td><span class="tag lo">LOW</span></td><td>Backup before release; release checklist (section 5.3); rollback by restoring the backup.</td></tr>
-  </table>
-</section>
-
-<!-- 5 -->
-<section class="page">
-  <h2><span class="sec">5</span>Timeline and milestones</h2>
-  <h3>5.1 Schedule</h3>
-  <div class="gantt">
-    <div class="gh">Milestone</div><div class="gh">Mon 14 Dec</div><div class="gh">Tue 15 Dec</div><div class="gh">Wed 16 Dec</div><div class="gh">Thu 17 Dec</div><div class="gh">Fri 18 Dec</div><div class="gh">Review</div><div class="gh">Release</div>
-    <div class="gl">M0 Foundation (F0)</div><div class="bar n">AM</div><div></div><div></div><div></div><div></div><div></div><div></div>
-    <div class="gl">M1 Product catalogue (1, 3)</div><div class="bar">PM</div><div></div><div></div><div></div><div></div><div></div><div></div>
-    <div class="gl">M2 Quote request (2, 5)</div><div></div><div class="bar">AM</div><div></div><div></div><div></div><div></div><div></div>
-    <div class="gl">M3 Blog (6)</div><div></div><div class="bar">PM</div><div></div><div></div><div></div><div></div><div></div>
-    <div class="gl">M4 Pages and messaging (4, 7, 8)</div><div></div><div></div><div class="bar">AM</div><div></div><div></div><div></div><div></div>
-    <div class="gl">M5 Demo ready</div><div></div><div></div><div class="bar a">PM</div><div></div><div></div><div></div><div></div>
-    <div class="gl">Stabilisation and walkthrough</div><div></div><div></div><div></div><div class="bar g" style="grid-column:span 2">Fixes, walkthrough</div><div></div><div></div>
-    <div class="gl">Management review (2 days proposed)</div><div></div><div></div><div></div><div></div><div></div><div class="bar g">Review</div><div></div>
-    <div class="gl">M6 Release (on approval)</div><div></div><div></div><div></div><div></div><div></div><div></div><div class="bar n">Release</div>
-  </div>
-  <p class="small muted">Critical path: product list and photography (M1), then quote request (M2), then demo (M5). A late input moves only the milestone that needs it.</p>
-
-  <h3>5.2 Milestones, exit criteria and rollback</h3>
-  <table>
-    <tr><th style="width:8%">Milestone</th><th style="width:27%">Output</th><th>Exit criteria</th><th style="width:12%">Rollback to</th></tr>
-    <tr><td class="id">M0</td><td>Shared partials, design tokens, one typeface, corrected structured data</td><td>All six pages render identically through the partials; no skywave.com references</td><td>Pre-build state</td></tr>
-    <tr><td class="id">M1</td><td>Catalogue templates and approved product data with photography</td><td>All approved brands and products live; zero links to the shop login</td><td>M0</td></tr>
-    <tr><td class="id">M2</td><td>Quote basket, questionnaire, handler, tables, emails</td><td>End-to-end test passes; record and email verified</td><td>M1</td></tr>
-    <tr><td class="id">M3</td><td>Blog templates and five migrated posts</td><td>Posts render on mobile and desktop; redirect map prepared</td><td>M2</td></tr>
-    <tr><td class="id">M4</td><td>Homepage messaging, Installation, About, Support, FAQs</td><td>Copy approved; no placeholder content; Support per decision 3</td><td>M3</td></tr>
-    <tr><td class="id">M5</td><td>Demo published, test log, walkthrough notes</td><td>Mobile and desktop pass; link and route audit clean; one complete journey demonstrable</td><td>M4</td></tr>
-  </table>
-
-  <h3>5.3 M6 release checklist (rollback: restore the step 1 backup)</h3>
-  <table>
-    <tr><th style="width:5%">#</th><th>Step</th><th style="width:22%">Owner</th></tr>
-    <tr><td class="id">1</td><td>Back up the live site files and database</td><td>Technical team</td></tr>
-    <tr><td class="id">2</td><td>Upload the approved release from the GitHub repository to cPanel</td><td>Technical team</td></tr>
-    <tr><td class="id">3</td><td>Run the quote table migration (SQL file supplied)</td><td>Technical team</td></tr>
-    <tr><td class="id">4</td><td>Confirm PHP version and outbound mail on the live host</td><td>Technical team</td></tr>
-    <tr><td class="id">5</td><td>Apply the old-to-new blog redirects in Odoo</td><td>Odoo administrator</td></tr>
-    <tr><td class="id">6</td><td>Smoke test: quote submission, support entry, key routes</td><td>Sage, Technical team</td></tr>
-    <tr><td class="id">7</td><td>Submit the new sitemap to Search Console</td><td>Sage</td></tr>
-  </table>
-</section>
-
-<!-- 6 JOURNEY -->
-<section class="page">
-  <h2><span class="sec">6</span>Customer journey map on the website</h2>
-  <p>The map follows the visitor page by page, from arrival on the website to a completed action: the page, what the visitor does, today, after the change, and the event recorded.</p>
-
-  <h3>6.1 Journey 1: requesting a quote</h3>
-  <div class="jl">Entry points</div>
+  <h3>2.1 Requesting a quote</h3>
+  <div class="jl">Where visitors arrive</div>
   <div class="jf">
-    <div class="s e"><b>Search result</b>lands on a product or blog page</div><div class="a"></div>
-    <div class="s e"><b>Direct visit</b>lands on the homepage</div><div class="a"></div>
-    <div class="s e"><b>Shared link or WhatsApp</b>lands on any page</div>
+    <div class="s e"><b>From Google</b>on a product or blog page</div><div class="a"></div>
+    <div class="s e"><b>Direct</b>on the homepage</div><div class="a"></div>
+    <div class="s e"><b>A shared link or WhatsApp</b>on any page</div>
   </div>
-  <div class="jl">Path through the website</div>
+  <div class="jl">Their path</div>
   <div class="jf">
-    <div class="s k"><b>Homepage</b>/</div><div class="a">&rarr;</div>
-    <div class="s"><b>Products</b>/products</div><div class="a">&rarr;</div>
-    <div class="s"><b>Brand</b>/products/yeastar</div><div class="a">&rarr;</div>
-    <div class="s"><b>Product</b>/products/p550</div><div class="a">&rarr;</div>
-    <div class="s"><b>Quote basket</b>/quote</div><div class="a">&rarr;</div>
-    <div class="s"><b>Questions</b>/quote/details</div><div class="a">&rarr;</div>
-    <div class="s k"><b>Confirmation</b>reference no.</div>
+    <div class="s k"><b>Homepage</b></div><div class="a">&rarr;</div>
+    <div class="s"><b>Products</b>by brand or need</div><div class="a">&rarr;</div>
+    <div class="s"><b>Brand</b></div><div class="a">&rarr;</div>
+    <div class="s"><b>Product</b></div><div class="a">&rarr;</div>
+    <div class="s"><b>Quote basket</b></div><div class="a">&rarr;</div>
+    <div class="s"><b>Their needs</b></div><div class="a">&rarr;</div>
+    <div class="s k"><b>Confirmation</b>reference number</div>
   </div>
-  <p class="small muted" style="margin-bottom:1mm">Side paths from a product page: Installation &amp; Setup, About, related blog post. WhatsApp, phone and consultation booking stay available on every page. Conversion is measured across landing, product view, add to quote, quote started and quote submitted.</p>
-
   <table class="jt">
-    <tr><th style="width:3.5%">#</th><th style="width:17%">Page and visitor action</th><th style="width:21%">Today</th><th style="width:26%">After the change</th><th style="width:5%">Ref</th><th>Event recorded</th></tr>
-    <tr><td class="id">1</td><td><b>Arrive.</b> Homepage or a landing page. Reads the headline and decides whether the site is relevant.</td><td>Sliding message, generic statements. No product or blog landing pages on this domain.</td><td>One fixed headline with specific statements. Product, brand and blog pages are valid landing pages.</td><td class="id">1, 4, 6</td><td>Landing page; source</td></tr>
-    <tr><td class="id">2</td><td><b>Browse.</b> Products page. Chooses a brand or a business need.</td><td>Five category cards; four of the five buttons open a login page.</td><td>Browse by brand or by need, with breadcrumbs.</td><td class="id">1</td><td>Brand or need selected</td></tr>
-    <tr><td class="id">3</td><td><b>Compare.</b> Brand page and category grid. Scans models.</td><td>No brand pages; logos are not linked.</td><td>Brand page stating our status ("Authorized Yeastar Distributor in Zambia"); grid of models with photo and one-line benefit.</td><td class="id">1, 3</td><td>Product tile clicked</td></tr>
-    <tr><td class="id">4</td><td><b>Evaluate.</b> Product page. Reads benefits and specifications, downloads the datasheet.</td><td>No product pages.</td><td>Photos, business benefits, grouped specifications, datasheet, related models.</td><td class="id">1, 3</td><td>Product page view; datasheet download</td></tr>
-    <tr><td class="id">5</td><td><b>Reassure.</b> Installation &amp; Setup, About, customer logos. Checks how the product is delivered and by whom.</td><td>Installation not explained; About has no story or people.</td><td>Installation page; About with story, team, customer logos.</td><td class="id">5, 8</td><td>Page view from a product page</td></tr>
-    <tr><td class="id">6</td><td><b>Add to quote.</b> Product page to quote basket. Adds items and quantities.</td><td>Only consultation booking, WhatsApp or a call; no product context.</td><td>"Add to quote" on every product; the basket persists while browsing.</td><td class="id">2</td><td>Add to quote</td></tr>
-    <tr><td class="id">7</td><td><b>Describe the need.</b> Quote form. Answers users, sites, deployment model, installation.</td><td>Not available; sales calls back to collect the basics.</td><td>Short validated questionnaire; installation answers feed the setup scope.</td><td class="id">2, 5</td><td>Quote started</td></tr>
-    <tr><td class="id">8</td><td><b>Submit and confirm.</b> Confirmation page and email.</td><td>Not available.</td><td>Reference number on screen and by email; full request delivered to sales; response within one working day.</td><td class="id">2</td><td>Quote submitted</td></tr>
+    <tr><th style="width:3.5%">#</th><th style="width:19%">Step and what the customer wants</th><th style="width:30%">Today</th><th>After the change</th></tr>
+    <tr><td class="id">1</td><td><b>Arrive.</b> "Is this the right company?"</td><td>A sliding message with general words. Our products and blog cannot be found as pages on our own site.</td><td>One clear headline and specific promises. Customers can land directly on a product or blog page from Google.</td></tr>
+    <tr><td class="id">2</td><td><b>Browse.</b> "Show me what you sell."</td><td>Five category cards. Four of the five buttons open a login page.</td><td>Browse by brand or by business need.</td></tr>
+    <tr><td class="id">3</td><td><b>Compare.</b> "Which model suits me?"</td><td>No brand pages; the brand logos do not lead anywhere.</td><td>A page per brand stating our status ("Authorized Yeastar Distributor in Zambia") and a gallery of models, each with a photo and a one-line benefit.</td></tr>
+    <tr><td class="id">4</td><td><b>Evaluate.</b> "Is it right for my business?"</td><td>No product pages.</td><td>Photos, why the product is good for the business, specifications, datasheet, related models.</td></tr>
+    <tr><td class="id">5</td><td><b>Reassure.</b> "Who installs it, and can I trust them?"</td><td>Installation is not explained. The About page has no story or people.</td><td>An Installation &amp; Setup page. An About page with our story, the team and customer logos.</td></tr>
+    <tr><td class="id">6</td><td><b>Ask for a price.</b> "I want a quote."</td><td>Only consultation booking, WhatsApp or a call, with no product details attached.</td><td>"Add to quote" on every product. The list stays while the visitor keeps browsing.</td></tr>
+    <tr><td class="id">7</td><td><b>Describe the need.</b> "Make it quick."</td><td>Sales calls back to ask the basics.</td><td>A few short questions: number of users, sites, cloud or on-site, installation needed.</td></tr>
+    <tr><td class="id">8</td><td><b>Confirm.</b> "Did they get it?"</td><td>No confirmation.</td><td>A reference number on screen and by email. Sales receives a complete request and replies within one working day.</td></tr>
   </table>
+  <p class="small muted">WhatsApp, phone and consultation booking remain available on every page at every step.</p>
+
+  <div class="dec"><div><div class="t">Decision D4: appointments</div><div class="q">"Book a consultation" currently opens the Odoo appointment page. Keep it as it is, or add a consultation request form on our own website?</div><div class="r">Recommendation: keep for this release</div></div><div class="a"><span class="o"><span class="cb"></span>Keep</span><span class="o"><span class="cb"></span>Add a form</span></div></div>
 </section>
 
-<!-- 6.2 -->
+<!-- 2.2 -->
 <section class="page">
-  <h3 style="margin-top:0">6.2 Journey 2: getting support</h3>
-  <div class="jl">Entry points</div>
+  <h3 style="margin-top:0">2.2 Getting support</h3>
   <div class="jf">
-    <div class="s e"><b>Main navigation</b>"Support"</div><div class="a"></div>
-    <div class="s e"><b>Footer link</b>"Support"</div><div class="a"></div>
-    <div class="s e"><b>Search result</b>FAQ or guide page</div>
-  </div>
-  <div class="jl">Path through the website</div>
-  <div class="jf">
-    <div class="s k"><b>Support</b>/support</div><div class="a">&rarr;</div>
-    <div class="s"><b>Choose issue type</b>urgent, fault, how-to, hardware</div><div class="a">&rarr;</div>
-    <div class="s"><b>Self-help</b>FAQs by product</div><div class="a">&rarr;</div>
-    <div class="s"><b>Ticket entry</b>option A or B</div><div class="a">&rarr;</div>
+    <div class="s k"><b>Support</b>in the main menu</div><div class="a">&rarr;</div>
+    <div class="s"><b>What is wrong?</b>urgent, fault, how-to, hardware</div><div class="a">&rarr;</div>
+    <div class="s"><b>Try self-help</b>FAQs by product</div><div class="a">&rarr;</div>
+    <div class="s"><b>Raise a ticket</b></div><div class="a">&rarr;</div>
     <div class="s k"><b>Confirmation</b>ticket reference</div>
   </div>
   <table class="jt">
-    <tr><th style="width:3.5%">#</th><th style="width:17%">Page and visitor action</th><th style="width:21%">Today</th><th style="width:26%">After the change</th><th style="width:5%">Ref</th><th>Event recorded</th></tr>
-    <tr><td class="id">1</td><td><b>Find support.</b> Main navigation.</td><td>No support entry; "Resources" opens the external blog.</td><td>"Support" in the primary navigation and the footer.</td><td class="id">7</td><td>Support entry clicked</td></tr>
-    <tr><td class="id">2</td><td><b>Choose the issue type.</b> Support page.</td><td>Not available.</td><td>Urgent issues are directed to phone or WhatsApp; other types continue on the page. Support hours and response targets by priority are shown.</td><td class="id">7</td><td>Issue type selected</td></tr>
-    <tr><td class="id">3</td><td><b>Try self-help.</b> FAQs and short guides by product.</td><td>Not available.</td><td>Tasks the customer can do themselves are separated from those Skywave handles.</td><td class="id">7</td><td>FAQ opened</td></tr>
-    <tr><td class="id">4</td><td><b>Raise a ticket.</b> Ticket entry.</td><td>Ticket page exists only on skywavetech.cloud.</td><td>Option A: button to the Odoo ticket page. Option B: form on the website that creates the Odoo ticket.</td><td class="id">7</td><td>Ticket started; ticket submitted</td></tr>
-    <tr><td class="id">5</td><td><b>Confirm.</b> Confirmation page and email.</td><td>Odoo confirmation only.</td><td>Reference and expected response time shown to the customer.</td><td class="id">7</td><td>Ticket submitted</td></tr>
+    <tr><th style="width:3.5%">#</th><th style="width:19%">Step and what the customer wants</th><th style="width:30%">Today</th><th>After the change</th></tr>
+    <tr><td class="id">1</td><td><b>Find support.</b> "Where do I get help?"</td><td>There is no support entry. "Resources" opens the blog on another website.</td><td>"Support" in the main menu and the footer.</td></tr>
+    <tr><td class="id">2</td><td><b>Say what is wrong.</b> "Who do I contact, and how fast?"</td><td>No guidance.</td><td>Urgent issues go straight to phone or WhatsApp. Support hours and response times by priority are shown.</td></tr>
+    <tr><td class="id">3</td><td><b>Try self-help.</b> "Can I fix it myself?"</td><td>Not available.</td><td>Tasks the customer can do themselves are separated from those Skywave handles, with FAQs by product.</td></tr>
+    <tr><td class="id">4</td><td><b>Raise a ticket.</b> "Log the problem properly."</td><td>The ticket page exists only on skywavetech.cloud.</td><td>See decision D5.</td></tr>
+    <tr><td class="id">5</td><td><b>Confirm.</b> "Is it logged?"</td><td>Odoo's own confirmation.</td><td>A reference and the expected response time.</td></tr>
   </table>
 
-  <h3>6.3 Journey 3: blog reader to product</h3>
-  <div class="jf">
-    <div class="s e"><b>Search result</b>blog post</div><div class="a">&rarr;</div>
-    <div class="s k"><b>Blog post</b>/blog/{post}</div><div class="a">&rarr;</div>
-    <div class="s"><b>Related products</b>end of post</div><div class="a">&rarr;</div>
-    <div class="s"><b>Product page</b>/products/{slug}</div><div class="a">&rarr;</div>
-    <div class="s k"><b>Add to quote</b>Journey 1, step 6</div>
+  <div class="opt">
+    <div><b>A: send them to the Odoo ticket page</b>The Support page shows hours, response times and FAQs; the "Open a ticket" button takes the customer to the Odoo ticket page. Fastest, nothing new to set up, but the customer leaves our website.</div>
+    <div><b>B: ticket form on our website</b>Same page, but the form is on our site and creates the ticket in Odoo, so staff work as they do today. The customer stays on Skywave's site and we choose the questions asked. Needs one Odoo mailbox and about half a day more.</div>
   </div>
-  <p>Today the blog is hosted on a separate domain and posts do not link to products, so a reader cannot continue to a product or a quote from the same site. Each post will end with the matching products and a contact action, which joins this journey to Journey 1. Event recorded: blog-to-product click.</p>
+  <div class="dec"><div><div class="t">Decision D5: how customers raise a ticket</div><div class="q">Option A or option B above.</div><div class="r">Recommendation: B, with A as the fallback if the mailbox is not ready in time</div></div><div class="a"><span class="o"><span class="cb"></span>A</span><span class="o"><span class="cb"></span>B</span></div></div>
+
+  <h3>2.3 Reading the blog</h3>
+  <div class="jf">
+    <div class="s e"><b>From Google</b>a blog post</div><div class="a">&rarr;</div>
+    <div class="s k"><b>Blog post</b></div><div class="a">&rarr;</div>
+    <div class="s"><b>Related products</b>end of the post</div><div class="a">&rarr;</div>
+    <div class="s"><b>Product page</b></div><div class="a">&rarr;</div>
+    <div class="s k"><b>Add to quote</b>joins journey 2.1</div>
+  </div>
+  <p>Today the blog is on a separate website and its posts do not lead to products, so a reader cannot continue to a product or a quote. After the change, each post ends with the matching products and a contact option.</p>
+
+  <h3>2.4 How we will know it is working</h3>
+  <table class="jt">
+    <tr><th style="width:42%">What we count</th><th>What it tells us</th></tr>
+    <tr><td>Quote requests submitted</td><td>Visitors are turning into enquiries</td></tr>
+    <tr><td>Visitors who start a quote and complete it</td><td>Where visitors drop off</td></tr>
+    <tr><td>Time to first reply on a quote</td><td>Whether we meet the one working day promise</td></tr>
+    <tr><td>Visits to product and blog pages from Google</td><td>We are being found</td></tr>
+    <tr><td>Tickets raised from the website</td><td>Customers find support</td></tr>
+  </table>
+  <p class="small muted">Reviewed monthly. There are no figures to compare against today, so the first 30 days after go-live set the baseline.</p>
 </section>
 
-<!-- 7 -->
+<!-- 3 TIMELINE -->
 <section class="page">
-  <h2><span class="sec">7</span>Dependencies and assumptions</h2>
+  <h2><span class="sec">3</span>Timeline: what you will see and when</h2>
   <table>
-    <tr><th style="width:4%">#</th><th>Input required</th><th style="width:19%">Owner</th><th style="width:8%">Needed for</th><th style="width:14%">Needed by</th></tr>
-    <tr><td class="id">1</td><td>List of brands and models supplied, or confirmation to start from the Yeastar, Yealink, Grandstream, Fanvil and Sangoma ranges</td><td>Sales</td><td>M1</td><td>14 Dec, 09:00</td></tr>
-    <tr><td class="id">2</td><td>Official manufacturer photography (collected by Website Development; approval of use by Sales)</td><td>Website Dev., Sales</td><td>M1</td><td>14 Dec, 09:00</td></tr>
-    <tr><td class="id">3</td><td>Sales mailbox or Odoo CRM address for quote requests</td><td>Odoo administrator</td><td>M2</td><td>15 Dec, 09:00</td></tr>
-    <tr><td class="id">4</td><td>Odoo helpdesk mailbox (only under support option B)</td><td>Odoo administrator</td><td>M4</td><td>16 Dec, 09:00</td></tr>
-    <tr><td class="id">5</td><td>Company story and milestones; team, office and installation photography</td><td>Management, Marketing</td><td>M4</td><td>16 Dec, 09:00</td></tr>
-    <tr><td class="id">6</td><td>Support hours and response targets by priority</td><td>Support</td><td>M4</td><td>16 Dec, 09:00</td></tr>
-    <tr><td class="id">7</td><td>Release owner on the technical team; access for the release to cPanel and for the redirects in Odoo</td><td>Technical team</td><td>M6</td><td>Before approval</td></tr>
-    <tr><td class="id">8</td><td>Analytics tool and Search Console access, to capture the events in section 6</td><td>Technical team</td><td>M6</td><td>Before approval</td></tr>
+    <tr><th style="width:17%">When</th><th>What will be ready to click through</th><th style="width:9%">Stage</th></tr>
+    <tr><td><b>Mon 14 Dec, morning</b></td><td>One menu, footer and look across every page. One typeface and style.</td><td class="id">M0</td></tr>
+    <tr><td><b>Mon 14 Dec, afternoon</b></td><td>The product catalogue: browse by brand or need, brand pages, product pages with real photos. This replaces the shop.</td><td class="id">M1</td></tr>
+    <tr><td><b>Tue 15 Dec, morning</b></td><td>The quote basket, from "Add to quote" to a confirmation with a reference number, with the request delivered to sales.</td><td class="id">M2</td></tr>
+    <tr><td><b>Tue 15 Dec, afternoon</b></td><td>The blog on the main website, with the five existing posts.</td><td class="id">M3</td></tr>
+    <tr><td><b>Wed 16 Dec, morning</b></td><td>The new homepage message, Installation &amp; Setup, About and the Support page.</td><td class="id">M4</td></tr>
+    <tr><td><b>Wed 16 Dec, afternoon</b></td><td><b>The full demo.</b> A visitor can go from the homepage to a submitted quote. Every link and the mobile view are checked.</td><td class="id">M5</td></tr>
+    <tr><td><b>Thu 17 to Fri 18 Dec</b></td><td>Fixes and a walkthrough with you, then your review of the demo (see D7).</td><td></td></tr>
+    <tr><td><b>After approval</b></td><td>Go-live: the approved version is published to the live website (section 4.4).</td><td class="id">M6</td></tr>
   </table>
-  <p><b>Assumptions.</b> Live hosting is cPanel with Apache rewrite support and MySQL. The technical team performs the release. The demo is hosted on the existing beta environment. The About page ships with existing assets and is completed when the company story and photography arrive; no other milestone depends on them.</p>
+  <p><b>Safety net.</b> Each stage is finished, tested and saved before the next starts; if one has a problem we return to the previous one without losing earlier work. <b>When results start:</b> quote requests reach sales from go-live; blog and product pages typically take three to six months to gain ranking on Google.</p>
 
-  <h2 style="margin-top:8mm"><span class="sec">8</span>Decisions required</h2>
-  <p>Please mark one answer for each item. Items 1 to 3 shape the build; items 4 to 8 can be answered while it proceeds.</p>
+  <h3>3.1 What we need to start</h3>
+  <p>The demo uses real content. If an input is late, only the part that needs it moves; for example, the About page uses current material until the company story and photos arrive.</p>
   <table>
-    <tr><th style="width:4%">#</th><th>Decision</th><th style="width:20%">Recommendation</th><th style="width:25%">Response</th></tr>
-    <tr><td class="id">1</td><td><b>Delivery model.</b> Build the demo first, with approval of the demo as the release decision.</td><td>Approve</td><td class="ans"><span class="cb"></span>Approve <span class="cb"></span>Change</td></tr>
-    <tr><td class="id">2</td><td><b>Scope.</b> Website only; the shop and the blog are the two items migrated from skywavetech.cloud; Odoo ticketing, CRM and chat are unchanged.</td><td>Approve</td><td class="ans"><span class="cb"></span>Approve <span class="cb"></span>Change</td></tr>
-    <tr><td class="id">3</td><td><b>Support entry.</b> A: link to the Odoo ticket page. B: on-site ticket form that creates the Odoo ticket.</td><td>B, A as fallback</td><td class="ans"><span class="cb"></span>A <span class="cb"></span>B</td></tr>
-    <tr><td class="id">4</td><td><b>Appointments.</b> Retain the current Odoo booking, or add a consultation request form on the website.</td><td>Retain for this release</td><td class="ans"><span class="cb"></span>Retain <span class="cb"></span>Add form</td></tr>
-    <tr><td class="id">5</td><td><b>Mailboxes.</b> Name the Odoo owner who provides the CRM and helpdesk addresses.</td><td>Odoo administrator</td><td class="ans">Name: ____________</td></tr>
-    <tr><td class="id">6</td><td><b>Content owners.</b> Product list and photo approval; company story and photography; support hours and response targets.</td><td>Sales; Management and Marketing; Support</td><td class="ans">Names: ___________</td></tr>
-    <tr><td class="id">7</td><td><b>Malawi website.</b> Include in this programme, or decide after the demo.</td><td>Decide after the demo</td><td class="ans"><span class="cb"></span>Include <span class="cb"></span>Later</td></tr>
-    <tr><td class="id">8</td><td><b>Review and release.</b> Working days for review of the demo, and the technical-team owner who releases to cPanel.</td><td>2 days; release on the day of approval</td><td class="ans">Days: ___ &nbsp; Owner: ______</td></tr>
+    <tr><th>What we need</th><th style="width:18%">From</th><th style="width:15%">Needed by</th></tr>
+    <tr><td>The list of brands and models we supply (or confirmation to start from Yeastar, Yealink, Grandstream, Fanvil and Sangoma), and approval to use the official manufacturer photos, which we collect</td><td>Sales</td><td>Mon 14 Dec, 09:00</td></tr>
+    <tr><td>The company story and milestones; team, office and installation photos (installation photos need the customer's permission)</td><td>Management, Marketing</td><td>Wed 16 Dec, 09:00</td></tr>
+    <tr><td>Support hours and the response times we are willing to publish</td><td>Support</td><td>Wed 16 Dec, 09:00</td></tr>
   </table>
+  <div class="dec"><div><div class="t">Decision D6: who supplies the content</div><div class="q">Name the person responsible for each: product list and photo approval; company story and photography; support hours and response times.</div><div class="r">Recommendation: Sales; Management and Marketing; Support</div></div><div class="a">Names:<br>__________________<br>__________________</div></div>
+  <div class="dec"><div><div class="t">Decision D7: review time</div><div class="q">How many working days do you need to review the demo before approving?</div><div class="r">Recommendation: two working days</div></div><div class="a">Days: ______</div></div>
+</section>
+
+<!-- 4 MANAGING -->
+<section class="page">
+  <h2><span class="sec">4</span>What this means for managing the website</h2>
+  <h3 style="margin-top:0">4.1 What stays the same</h3>
+  <ul>
+    <li>The technology: the site stays plain PHP, HTML, CSS and JavaScript. No new framework and no new software to install.</li>
+    <li>The hosting (cPanel) and the way it is updated: the approved version is held in the GitHub repository and the technical team publishes it.</li>
+    <li>Odoo: tickets, appointments, CRM and live chat continue as they are.</li>
+    <li>The Malawi website and the Fish Africa page are not touched.</li>
+  </ul>
+
+  <h3>4.2 What changes in running the website</h3>
+  <table>
+    <tr><th style="width:17%">Area</th><th style="width:38%">What changes</th><th>Effect on the team</th></tr>
+    <tr><td><b>Menu and footer</b></td><td>Each of the six pages currently holds its own copy. They will be defined once and used by every page.</td><td>A menu or footer change is made once instead of six times.</td></tr>
+    <tr><td><b>Products</b></td><td>Product details are kept in one list that the pages are built from.</td><td>Adding a product is adding an entry and its photos. Website Development does this from Sales' list.</td></tr>
+    <tr><td><b>Quote requests</b></td><td>A new table in the database stores each request, and an email goes to sales.</td><td>One database update at go-live. No request is lost if an email fails, because it is also stored.</td></tr>
+    <tr><td><b>Blog</b></td><td>Posts live on the main website.</td><td>Until a simpler method is agreed, Website Development publishes posts from Marketing's text.</td></tr>
+    <tr><td><b>Web addresses</b></td><td>New address types for products, blog, quote and support.</td><td>The address rules are updated on the live and local sites together, and checked at go-live.</td></tr>
+    <tr><td><b>Email</b></td><td>Quote and ticket messages depend on email sending from the live host.</td><td>Tested on the live host before go-live.</td></tr>
+    <tr><td><b>Security</b></td><td>The quote and support forms are new places where the public can send information.</td><td>Spam and misuse protection is added; the hosting stays on a patched PHP version (8.2.35, 8.3.36, 8.4.27, 8.5.12 or later).</td></tr>
+    <tr><td><b>Speed</b></td><td>Many more photos on every page.</td><td>Photos are compressed and checked on mobile.</td></tr>
+  </table>
+
+  <h3>4.3 Risks and how we reverse them</h3>
+  <table>
+    <tr><th style="width:30%">Risk</th><th style="width:9%">Level</th><th>What we do</th></tr>
+    <tr><td>The blog's five web addresses change and Google ranking is lost</td><td><span class="tag hi">HIGH</span></td><td>Redirect each old address to its new one in Odoo at go-live. If redirects cannot be set, the old posts stay online with a link to the new ones.</td></tr>
+    <tr><td>Content arrives late</td><td><span class="tag md">MEDIUM</span></td><td>Only the stage that needs it moves; the rest of the demo goes ahead.</td></tr>
+    <tr><td>Quote emails do not arrive on the live host</td><td><span class="tag md">MEDIUM</span></td><td>Tested before go-live; requests are also stored in the database.</td></tr>
+    <tr><td>A problem on the live site after go-live</td><td><span class="tag lo">LOW</span></td><td>The live site is backed up first. Restoring the backup returns the old site.</td></tr>
+  </table>
+
+  <h3 style="break-before:page;margin-top:0">4.4 Go-live steps</h3>
+  <table>
+    <tr><th style="width:4%">#</th><th>Step</th><th style="width:22%">Owner</th></tr>
+    <tr><td class="id">1</td><td>Back up the live site and its database</td><td>Technical team</td></tr>
+    <tr><td class="id">2</td><td>Publish the approved version to cPanel</td><td>Technical team</td></tr>
+    <tr><td class="id">3</td><td>Run the database update for quote requests (file supplied)</td><td>Technical team</td></tr>
+    <tr><td class="id">4</td><td>Confirm the PHP version and email sending</td><td>Technical team</td></tr>
+    <tr><td class="id">5</td><td>Set the redirects for the old blog addresses in Odoo</td><td>Odoo administrator</td></tr>
+    <tr><td class="id">6</td><td>Test a quote and a support request end to end</td><td>Sage, Technical team</td></tr>
+    <tr><td class="id">7</td><td>Send the new sitemap to Google Search Console</td><td>Sage</td></tr>
+  </table>
+
+  <div class="dec"><div><div class="t">Decision D8: Odoo mailboxes</div><div class="q">Name the Odoo owner who will provide the email address that turns quote requests into CRM leads (needed Tuesday 15 Dec) and, under option B, the helpdesk address for tickets (needed Wednesday 16 Dec).</div><div class="r">Recommendation: the Odoo administrator</div></div><div class="a">Name:<br>__________________</div></div>
+  <div class="dec"><div><div class="t">Decision D9: release owner and access</div><div class="q">Name the person on the technical team who publishes to cPanel and the timing after approval. Also confirm access to the Odoo redirects, and to analytics and Search Console for the measures in section 2.4.</div><div class="r">Recommendation: same day as approval</div></div><div class="a">Name:<br>__________________<br>Timing: ___________</div></div>
 </section>
 
 </body>
