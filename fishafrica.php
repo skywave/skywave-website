@@ -1,3 +1,9 @@
+<?php
+// Fish Africa is hidden temporarily: visitors are sent to Solutions.
+// To bring the page back, delete these lines (and restore its links).
+header('Location: solutions', true, 302);
+exit;
+?>
 <!doctype html>
 <html lang="en">
 <head>
@@ -18,8 +24,8 @@
           "@context": "https://schema.org",
           "@type": "Company",
           "name": "Skywave Technologies",
-          "url": "https://skywave.com",
-          "logo": "https://skywave.com/public/images/logo/skywave-tech-logo.webp",
+          "url": "https://skywavetech.co.zm",
+          "logo": "https://skywavetech.co.zm/public/images/logo/skywave-tech-logo.webp",
           "sameAs": [
               "https://www.facebook.com/profile.php?id="
           ]
@@ -32,7 +38,7 @@
           "@context": "https://schema.org",
           "@type": "WebPage",
           "name": "Fish Africa Partner – Skywave Technologies",
-          "url": "https://skywave.com/fishafrica.php",
+          "url": "https://skywavetech.co.zm/fishafrica.php",
           "description": "Fish Africa by Skywave Technologies — Messaging platform for text messaging (SMS) and voice messaging across supported mobile networks."
       }
   </script>
@@ -245,6 +251,7 @@
           <a href="index#why">Why Us</a>
           <a href="https://www.skywavetech.cloud/blog/our-blog-1">Resources</a>
           <a href="fishafrica">Fish Africa</a>
+          <a href="malawi-office">Malawi Office</a>
           <a href="privacy-policy">Privacy Policy</a>
         </div>
         <div class="footer-right">

@@ -93,6 +93,20 @@ $canonical = $siteUrl . $meta['path'];
         "url": "https://mw.skywavetech.co.zm/",
         "logo": "https://mw.skywavetech.co.zm/public/images/logo/skywave-tech-logo.webp",
         "description": "Business communication solutions for organisations in Malawi — VoIP, contact centres, gateways, IP telephony and customer messaging.",
+        "telephone": "+265992350210",
+        "email": "operations@mw.skywavetech.co.zm",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Plot 526 Songwe Street, New Area 12",
+            "postOfficeBoxNumber": "30269",
+            "addressLocality": "Lilongwe",
+            "addressCountry": "MW"
+        },
+        "contactPoint": {
+            "@type": "ContactPoint",
+            "contactType": "customer support",
+            "email": "helpdesk@mw.skywavetech.co.zm"
+        },
         "areaServed": {
             "@type": "Country",
             "name": "Malawi"
@@ -114,7 +128,6 @@ $canonical = $siteUrl . $meta['path'];
             <a href="<?= $b ?>/products">Products</a>
             <a href="<?= $b ?>/services">Services</a>
             <a href="<?= $b ?>/solutions">Solutions</a>
-            <a href="<?= $b ?>/fishafrica">Fish Africa</a>
             <a href="<?= $b ?>/resources">Resources</a>
             <a href="<?= $b ?>/#contact" class="contact-btn">Contact</a>
         </nav>

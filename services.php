@@ -19,8 +19,8 @@
           "@context": "https://schema.org",
           "@type": "Organization",
           "name": "Skywave Technologies",
-          "url": "https://skywave.com",
-          "logo": "https://skywave.com/public/images/logo/skywave-tech-logo.webp"
+          "url": "https://skywavetech.co.zm",
+          "logo": "https://skywavetech.co.zm/public/images/logo/skywave-tech-logo.webp"
       }
   </script>
 
@@ -30,7 +30,7 @@
           "@context": "https://schema.org",
           "@type": "WebPage",
           "name": "Services – Skywave Technologies",
-          "url": "https://skywave.com/services.php"
+          "url": "https://skywavetech.co.zm/services.php"
       }
   </script>
 </head>
@@ -190,7 +190,7 @@
           <a href="services">Services</a>
           <a href="index#why">Why Us</a>
           <a href="https://www.skywavetech.cloud/blog/our-blog-1">Resources</a>
-          <a href="fishafrica">Fish Africa</a>
+          <a href="malawi-office">Malawi Office</a>
           <a href="privacy-policy">Privacy Policy</a>
         </div>
         <div class="footer-right">
@@ -204,5 +204,6 @@
     <script src="public/js/nav.js" type="text/javascript"></script>
     <script defer="defer" type="text/javascript" src="https://skywavetechzm.odoo.com/im_livechat/loader/1"></script>
     <script defer="defer" type="text/javascript" src="https://skywavetechzm.odoo.com/im_livechat/assets_embed.js"></script>
+    <script defer="defer" src="public/js/click-to-call.js"></script>
 </body>
 </html>
