@@ -2,7 +2,7 @@
 
 Runs read this file. Update it when the user decides something.
 
-font: Outfit   (default until the user chooses at Gate 2 on Monday evening)
+font: Poppins (current font kept, user 18 Dec; Outfit test kept for reference)
 demo: Wednesday 16 December 2026, full scope (all five brands)
 products: start from the manufacturer ranges (Yeastar, Yealink, Grandstream, Fanvil, Sangoma)
 quote fields: number of users, number of sites, cloud or on-site, installation needed, contact details
@@ -40,3 +40,5 @@ people photos (18 Dec, user): photos of teams/people at work do not have to come
   brand logos, nothing implying the people endorse Skywave. Manufacturer photos: product pages only; skip
   partner-kit/stock images with unclear licences (e.g. Grandstream hero candidates).
   This replaces the earlier "no stock images" rule for these pages; tell management in v2.
+look (18 Dec, user): v1 is a SMALL improvement of the current site, not a new design. Keep the current font
+  (Poppins) and colours. This replaces "font: Outfit" above; the font test stays for reference only.

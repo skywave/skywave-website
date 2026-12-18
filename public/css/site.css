@@ -1,1 +1,160 @@
-/* Site-wide styles shared by every page (filled in by task 0.9). Loaded before the page stylesheet. */
+/* ==========================================================================
+   Site-wide styles (task 0.9), loaded before every page's own stylesheet.
+   v1 rule: a SMALL improvement of the current look. Same font (Poppins) and the
+   same colours as index.css / about.css / fishafrica.css. Page stylesheets come
+   after this file, so existing pages keep their look; the new parts below
+   (product cards, grid, breadcrumbs, badges, FAQ) are used by the new pages.
+   ========================================================================== */
+
+:root {
+  --blue: #1f4d8f;
+  --dark-blue: #163b6c;
+  --dark: #0e1622;
+  --light-bg: #f8f9fb;
+  --muted: #5f6c7b;
+  --line: #e3e8ef;
+  --teal: #0d9488;
+  --shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+  --shadow-hover: 0 10px 28px rgba(22, 59, 108, 0.12);
+  --radius: 12px;
+  --font: "Poppins", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+/* --- Small fixes for every page ----------------------------------------- */
+html { scroll-behavior: smooth; }
+img { max-width: 100%; height: auto; }
+
+/* Keyboard users can see where they are (mouse clicks are unaffected) */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+summary:focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 2px;
+}
+
+/* --- Layout helpers for new pages ---------------------------------------- */
+.sw-wrap { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+.sw-band { padding: 64px 0; }
+.sw-band--light { background: var(--light-bg); }
+.sw-band--white { background: #fff; }
+
+.sw-head { text-align: center; margin-bottom: 36px; }
+.sw-head h1,
+.sw-head h2 { color: var(--dark-blue); font-size: 2rem; line-height: 1.25; margin: 0 0 10px; }
+.sw-head p { color: var(--muted); max-width: 700px; margin: 0 auto; }
+
+/* Small blue label above a heading */
+.sw-label {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--blue);
+  margin-bottom: 8px;
+}
+
+/* Button: same look as the current .btn, usable on links too */
+.sw-btn {
+  display: inline-block;
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: 2px solid var(--blue);
+  background: var(--blue);
+  color: #fff;
+  font: 600 0.95rem var(--font);
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.25s ease, background 0.25s ease, color 0.25s ease;
+}
+.sw-btn:hover { transform: translateY(-2px); background: var(--dark-blue); border-color: var(--dark-blue); }
+.sw-btn--alt { background: transparent; color: var(--dark-blue); }
+.sw-btn--alt:hover { background: var(--blue); color: #fff; }
+
+/* Breadcrumbs: Home / Products / Yealink */
+.sw-crumbs { font-size: 0.88rem; color: var(--muted); margin: 0 0 18px; }
+.sw-crumbs a { color: var(--blue); text-decoration: none; }
+.sw-crumbs a:hover { text-decoration: underline; }
+.sw-crumbs span[aria-hidden] { margin: 0 6px; }
+
+/* Badge, e.g. "Authorized Yeastar Distributor" */
+.sw-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: #e8eef8;
+  color: var(--dark-blue);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+/* --- Product grid and card ------------------------------------------------ */
+.sw-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 22px;
+}
+
+.sw-card {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  color: inherit;
+  text-decoration: none;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.sw-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-hover); }
+.sw-card__img { aspect-ratio: 4 / 3; background: #fff; border-bottom: 1px solid var(--line); }
+.sw-card__img img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.sw-card__body { padding: 14px 16px 18px; display: flex; flex-direction: column; gap: 4px; flex: 1; }
+.sw-card__brand { font-size: 0.75rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; color: var(--blue); }
+.sw-card__title { font-size: 1.05rem; font-weight: 600; color: var(--dark-blue); margin: 0; }
+.sw-card__text { font-size: 0.9rem; color: var(--muted); margin: 0; }
+.sw-card__more { margin-top: auto; padding-top: 8px; font-size: 0.9rem; font-weight: 600; color: var(--blue); }
+
+/* Filter chips: browse by brand or by need */
+.sw-chips { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-bottom: 28px; }
+.sw-chip {
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: #fff;
+  color: var(--dark-blue);
+  font: 500 0.9rem var(--font);
+  text-decoration: none;
+  cursor: pointer;
+}
+.sw-chip:hover,
+.sw-chip[aria-current="true"] { border-color: var(--blue); background: var(--blue); color: #fff; }
+
+/* --- FAQ ------------------------------------------------------------------ */
+.sw-faq { max-width: 800px; margin: 0 auto; display: grid; gap: 10px; }
+.sw-faq details { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 0 18px; }
+.sw-faq summary {
+  cursor: pointer;
+  list-style: none;
+  padding: 16px 28px 16px 0;
+  position: relative;
+  font-weight: 600;
+  color: var(--dark-blue);
+}
+.sw-faq summary::-webkit-details-marker { display: none; }
+.sw-faq summary::after { content: "+"; position: absolute; right: 0; top: 12px; font-size: 1.4rem; color: var(--blue); }
+.sw-faq details[open] summary::after { content: "–"; }
+.sw-faq details p { margin: 0 0 16px; color: var(--muted); }
+
+@media (max-width: 600px) {
+  .sw-band { padding: 44px 0; }
+  .sw-head h1, .sw-head h2 { font-size: 1.6rem; }
+  .sw-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .sw-card__body { padding: 10px 12px 14px; }
+  .sw-card__title { font-size: 0.95rem; }
+  .sw-card__text { display: none; }
+}

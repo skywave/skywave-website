@@ -9,6 +9,7 @@
  *   $css          page stylesheets, e.g. ['/public/css/about.css']
  *   $schema       page JSON-LD blocks as PHP arrays (the Organization block is always added)
  *   $bodyClass    class for <body>, e.g. 'sw-page'
+ *   $noindex      true to keep the page out of search engines (previews)
  */
 if (realpath($_SERVER['SCRIPT_FILENAME'] ?? '') === __FILE__) { // opened directly: not a page
     http_response_code(404);
@@ -35,6 +36,9 @@ $ld = fn(array $block) => json_encode($block, JSON_PRETTY_PRINT | JSON_UNESCAPED
   <title><?= $e($title) ?></title>
 <?php if (!empty($description)): ?>
   <meta name="description" content="<?= $e($description) ?>">
+<?php endif; ?>
+<?php if (!empty($noindex)): ?>
+  <meta name="robots" content="noindex, nofollow">
 <?php endif; ?>
 <?php if (isset($canonical)): ?>
   <link rel="canonical" href="<?= $e($siteUrl . $canonical) ?>">
