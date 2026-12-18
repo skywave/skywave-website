@@ -64,7 +64,7 @@ require __DIR__ . '/app/partials/header.php';
             <h2>Want to know what this means for your business?</h2>
             <p>Talk to our team. We'll explain your options in plain terms.</p>
             <div class="sw-product__ctas">
-              <a class="sw-btn" href="/quote?post=<?= $e($post['slug']) ?>" target="_blank" rel="noopener">Request a quote</a>
+              <a class="sw-btn" href="/quote?post=<?= $e($post['slug']) ?>">Request a quote</a>
               <a class="sw-btn sw-btn--alt" href="/#contact">Contact us</a>
               <a class="sw-btn sw-btn--alt" href="https://www.skywavetech.cloud/appointment" target="_blank" rel="noopener">Book a call</a>
             </div>

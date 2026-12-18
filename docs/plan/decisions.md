@@ -46,3 +46,10 @@ brand emphasis (18 Dec, user): Yealink and Yeastar first, Fanvil third, then Gra
   Use this order in menus, brand lists, filters and the Products page.
 catalogue additions (18 Dec, user): lower-level Yealink desk phones (T30P, T31G, T31W, T34W, T42U, T44U,
   T44W, T53W) and the Yeastar S-Series PBX (S20, S50, S412) alongside the P-Series.
+quote journey (18 Dec, user): no basket or quantities while browsing. "Request a quote" opens /quote, a guided
+  journey: 1 what you need, 2 about your business (users, sites, cloud or on-site, installation, current system,
+  lines, agents, timeline), 3 suggested products with quantities, 4 contact, 5 check and send. Plus a "special
+  request" path (free text) that still sends with a reference. Sales gets an automatic draft quote (items, quantities,
+  reasons, no prices); saved in the database too. Default suggestion is always Yeastar (systems, gateways) and
+  Yealink (phones, conferencing); every item offers alternatives from the other brands. Sizing rules are a starting
+  point for Sales to check.

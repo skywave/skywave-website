@@ -41,7 +41,7 @@ if other:
         where = f"our page: {cards[u.split('/products/')[1]]}" if u.startswith("/products/") and u.split("/products/")[1] in cards else (
             "our page" if u.startswith("/") else "external site")
         live = f"https://skywavetech.co.zm{u}" if u.startswith("/") else u
-        named = {"/quote": "Request a quote (opens WhatsApp with the message typed, until the quote form is built)",
+        named = {"/quote": "Request a quote (the guided quote form)",
                  "/#contact": "Contact section on the homepage"}.get(u, where)
         out.append(f"- **{t}** → {live} ({named})")
     out.append("")

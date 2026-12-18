@@ -107,7 +107,7 @@ require __DIR__ . '/app/partials/header.php';
               <p class="sw-product__for"><strong>Good for:</strong> <?= $e(ucfirst($p['for'])) ?>.</p>
 <?php endif; ?>
               <div class="sw-product__ctas">
-                <a class="sw-btn" href="/quote?product=<?= $e($p['slug']) ?>" target="_blank" rel="noopener">Request a quote</a>
+                <a class="sw-btn" href="/quote?product=<?= $e($p['slug']) ?>">Request a quote</a>
                 <a class="sw-btn sw-btn--alt" href="https://www.skywavetech.cloud/appointment" target="_blank" rel="noopener">Talk to Sales</a>
               </div>
               <ul class="sw-product__links">

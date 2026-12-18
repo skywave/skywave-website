@@ -16,7 +16,7 @@
 /products/yeastar-sample 404
 /blog/sample-post 302
 /quote/details 404
-/quote/sent 404
+/quote/sent 302
 /support 200
 /installation 404
 /products/yealink-t54w 200
@@ -26,6 +26,6 @@
 /products/all 200
 /blog 200
 /blog/what-is-sip-trunking 200
-/quote 302
+/quote 200
 /app/data/products/yealink.json 404
 /app/lib/products.php 404
