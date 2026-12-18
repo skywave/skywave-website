@@ -19,7 +19,7 @@ if (!$p) {
     require __DIR__ . '/app/partials/head.php';
     require __DIR__ . '/app/partials/header.php';
     echo '<main><section class="sw-band sw-band--light" style="padding-top:120px"><div class="sw-wrap sw-head">'
-       . '<h1>Product not found</h1><p>It may have moved. <a href="/products#all">See all products</a>.</p></div></section></main>';
+       . '<h1>Product not found</h1><p>It may have moved. <a href="/products/all">See all products</a>.</p></div></section></main>';
     require __DIR__ . '/app/partials/footer.php';
     exit;
 }
@@ -64,7 +64,7 @@ $schema = [
         'itemListElement' => [
             ['@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => 'https://skywavetech.co.zm/'],
             ['@type' => 'ListItem', 'position' => 2, 'name' => 'Products', 'item' => 'https://skywavetech.co.zm/products'],
-            ['@type' => 'ListItem', 'position' => 3, 'name' => $p['brand_name'], 'item' => 'https://skywavetech.co.zm/products#all/' . $p['brand']],
+            ['@type' => 'ListItem', 'position' => 3, 'name' => $p['brand_name'], 'item' => 'https://skywavetech.co.zm/products/all#' . $p['brand']],
             ['@type' => 'ListItem', 'position' => 4, 'name' => $p['name']],
         ],
     ],
@@ -75,12 +75,12 @@ require __DIR__ . '/app/partials/header.php';
     <main>
       <section class="sw-band sw-band--light sw-product">
         <div class="sw-wrap">
-          <nav class="sw-crumbs" aria-label="Breadcrumb">
+          <div class="sw-crumbs" role="navigation" aria-label="Breadcrumb">
             <a href="/">Home</a><span aria-hidden="true">/</span>
-            <a href="/products#<?= $e($mainCard) ?>">Products</a><span aria-hidden="true">/</span>
-            <a href="/products#<?= $e($mainCard) ?>/<?= $e($p['brand']) ?>"><?= $e($p['brand_name']) ?></a><span aria-hidden="true">/</span>
+            <a href="/products">Products</a><span aria-hidden="true">/</span>
+            <a href="/products/<?= $e($mainCard) ?>#<?= $e($p['brand']) ?>"><?= $e($p['brand_name']) ?></a><span aria-hidden="true">/</span>
             <span aria-current="page"><?= $e($p['name']) ?></span>
-          </nav>
+          </div>
 
           <div class="sw-product__top">
             <div class="sw-gallery" data-gallery>
@@ -157,7 +157,7 @@ require __DIR__ . '/app/partials/header.php';
             </a>
 <?php endforeach; ?>
           </div>
-          <p style="text-align:center;margin-top:28px"><a class="sw-btn sw-btn--alt" href="/products#<?= $e($mainCard) ?>">See all <?= $e(SW_CARDS[$mainCard]) ?></a></p>
+          <p style="text-align:center;margin-top:28px"><a class="sw-btn sw-btn--alt" href="/products/<?= $e($mainCard) ?>">See all <?= $e(SW_CARDS[$mainCard]) ?></a></p>
         </div>
       </section>
 <?php endif; ?>

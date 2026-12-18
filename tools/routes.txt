@@ -24,5 +24,7 @@
 /products/yealink-t54w 200
 /products/brand-new-unknown 404
 /products-preview 200
+/products/ip-phones 200
+/products/all 200
 /app/data/products/yealink.json 404
 /app/lib/products.php 404

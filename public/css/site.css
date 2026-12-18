@@ -132,7 +132,7 @@ summary:focus-visible {
   cursor: pointer;
 }
 .sw-chip:hover,
-.sw-chip[aria-current="true"] { border-color: var(--blue); background: var(--blue); color: #fff; }
+.sw-chip[aria-current="true"], .sw-chip[aria-current="page"] { border-color: var(--blue); background: var(--blue); color: #fff; }
 
 /* --- FAQ ------------------------------------------------------------------ */
 .sw-faq { max-width: 800px; margin: 0 auto; display: grid; gap: 10px; }
@@ -160,7 +160,7 @@ summary:focus-visible {
 }
 
 /* --- Catalogue on the Products page --------------------------------------- */
-#catalogue { scroll-margin-top: 80px; }
+
 .sw-count { color: var(--muted); font-weight: 500; }
 .sw-showall { margin-top: 18px; }
 .sw-tabs {
@@ -238,5 +238,6 @@ summary:focus-visible {
 .sw-cat-img img { width: 100%; height: 100%; object-fit: contain; padding: 14px; display: block; transition: transform 0.3s ease; }
 .fa-card:hover .sw-cat-img img { transform: scale(1.04); }
 .sw-showall { text-align: center; margin-top: 32px; }
-#catalogue[hidden] { display: none; }
+
 @media (max-width: 600px) { .sw-cat-img { margin: -24px -24px 18px; } } /* cards use 24px padding on phones */
+#catalogue .sw-head h1 { color: var(--dark-blue); font-size: 2.2rem; margin: 8px 0 10px; }

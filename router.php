@@ -39,6 +39,7 @@ if ($path !== '/' && is_file($file)) {
 // Redesign routes (keep in step with .htaccess). A missing page file falls through to 404.
 $routes = [
     '#^/products/brand/([a-z0-9-]+)/?$#i' => ['brand.php', 'brand'],
+    '#^/products/(all|pbx|call-center|gateways|conferencing|ip-phones)/?$#i' => ['catalogue.php', 'cat'],
     '#^/products/([a-z0-9-]+)/?$#i'       => ['product.php', 'slug'],
     '#^/blog/([a-z0-9-]+)/?$#i'           => ['post.php', 'slug'],
     '#^/quote/details/?$#i'               => ['quote-details.php', null],
