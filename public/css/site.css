@@ -277,7 +277,6 @@ summary:focus-visible {
 .sw-btn--light:hover { background: #eef3fa; color: var(--dark-blue); }
 .sw-btn--ghost { background: transparent; color: #fff; border: 2px solid rgba(255,255,255,0.8); }
 .sw-btn--ghost:hover { background: rgba(255,255,255,0.12); color: #fff; }
-.sw-support-hero__hours { font-size: 0.95rem; margin-bottom: 0 !important; }
 .sw-reach { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
 .sw-reach__card { display: block; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; text-decoration: none; color: inherit; transition: transform .2s, box-shadow .2s; }
 .sw-reach__card:hover { transform: translateY(-3px); box-shadow: var(--shadow); }

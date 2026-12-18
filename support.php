@@ -1,7 +1,7 @@
 <?php
 /**
  * Support page: /support. Contacts, the support we offer, priorities and response, self-checks, FAQ.
- * Values marked with sw_tbc() still need Support to confirm (docs/plan/drafts.md 7.1); search "sw_tbc(" before going live.
+ * Answers marked with $tbc still need management to confirm (docs/plan/drafts.md 7.1); search "sw_tbc(" before going live.
  * Email: support@ and helpdesk@ both create Odoo helpdesk tickets; the page shows support@ only.
  */
 $e = fn($v) => htmlspecialchars((string) $v, ENT_QUOTES, 'UTF-8');
@@ -24,7 +24,7 @@ $faq = [
 ];
 
 $title = 'Support | Skywave Technologies Zambia';
-$description = 'Get help with your Skywave phone system, call centre or network: call, WhatsApp or email our support team. Support hours, response times and quick checks.';
+$description = 'Get help with your Skywave phone system, call centre or network: call, WhatsApp or email our support team. Response times and quick checks.';
 $canonical = '/support';
 $css = ['/public/css/fishafrica.css', '/public/css/offerings.css'];
 $bodyClass = 'sw-page';
@@ -51,7 +51,6 @@ require __DIR__ . '/app/partials/header.php';
             <a class="sw-btn sw-btn--light" href="<?= $e($whatsappHref) ?>" target="_blank" rel="noopener">WhatsApp <?= $e($whatsapp) ?></a>
             <a class="sw-btn sw-btn--ghost" href="<?= $e($emailHref) ?>">Email <?= $e($email) ?></a>
           </div>
-          <p class="sw-support-hero__hours">Support hours: <?= $tbc('08:00 to 22:00', 'Hours and days to confirm with Support') ?></p>
         </div>
       </section>
 
@@ -95,7 +94,7 @@ require __DIR__ . '/app/partials/header.php';
             <div><h3>Changes and updates</h3><p>New users and extensions, call menus, opening hours, voicemail and call queues changed for you.</p></div>
             <div><h3>Monitoring and maintenance</h3><p>We keep systems updated and checked to cut downtime and make equipment last longer.</p></div>
             <div><h3>Network support</h3><p>Routers, switches and servers that your phones depend on.</p></div>
-            <div><h3>Training</h3><p>We show your staff and receptionists how to use the phones and the system. <?= $tbc('to confirm') ?></p></div>
+            <div><h3>Training</h3><p>We show your staff and receptionists how to use the phones and the system.</p></div>
           </div>
         </div>
       </section>
@@ -117,7 +116,6 @@ require __DIR__ . '/app/partials/header.php';
               </tbody>
             </table>
           </div>
-          <p class="sw-note">Response times apply during support hours (<?= $tbc('08:00 to 22:00', 'Hours and days to confirm with Support') ?>). Out-of-hours cover for urgent problems: <?= $tbc('to confirm') ?>.</p>
         </div>
       </section>
 
