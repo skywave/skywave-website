@@ -122,3 +122,83 @@ own "Why Choose Skywave Technologies" list (see 8.1), because About keeps its ex
 
 ---
 
+## 4.5 FAQs for the homepage, Products and Services
+
+### Now
+
+No page has an FAQ section. Questions are answered only by phone, WhatsApp, live chat or a
+consultation.
+
+### Proposed
+
+Short answers, one or two sentences. Each list is for Sales and Support to check before it goes live.
+
+#### Homepage
+
+1. **What does Skywave do?**
+   We supply, set up and support business phone systems, contact centres and the networks behind them.
+   We also offer security testing (VAPT).
+2. **Which brands do you supply?**
+   Yeastar, Yealink, Grandstream, Fanvil and Sangoma. We are an Authorized Yeastar Distributor.
+3. **Do you install the system, or only sell the equipment?**
+   We do both. We set up the system, install it on site and test it before handover.
+4. **Where do you work?**
+   Across Zambia, and in Malawi through our Lilongwe office.
+   `[[TO CONFIRM: where the Zambia office is; whether we install outside Lusaka; customers in other countries]]`
+5. **How do I get a price?**
+   Add products to your quote and answer a few questions, or call or WhatsApp us. We do not show prices
+   online, because each quote depends on your setup. We reply within one working day.
+   `[[TO CONFIRM: Sales, one working day]]`
+6. **How fast do you respond to support requests?**
+   Our support team replies within 30 minutes. For urgent problems, call or WhatsApp us.
+   `[[TO CONFIRM: hours and priorities; see 7.1]]`
+
+#### Products
+
+1. **What is an IP PBX?**
+   It is a phone system that runs over your computer network or the internet. It gives every user an
+   extension, call routing, voicemail and call menus.
+2. **Should I choose a cloud system or one on site?**
+   A cloud system needs no PBX hardware in your office and suits teams that work remotely. An on-site
+   system stays under your control in your building. We help you choose.
+   `[[TO CONFIRM: Sales, which cloud platforms we offer]]`
+3. **Can I keep my existing phone lines and numbers?**
+   Often, yes. A gateway connects your analogue, GSM or ISDN lines to the new system.
+   `[[TO CONFIRM: Technical team, whether numbers can be kept and when]]`
+4. **Will my existing phones work with a new system?**
+   Many IP phones work with any standard system. Send us the model and we will check.
+5. **Do the products come with a warranty?**
+   Yes, they come with the manufacturer's warranty, and we handle the claim for you.
+   `[[TO CONFIRM: Sales, warranty terms and who handles claims]]`
+6. **Why can't I see prices?**
+   Prices change with exchange rates and stock, and most systems need installation. Ask for a quote
+   and Sales sends you a checked price.
+
+#### Services
+
+1. **What happens after I ask for a quote or a consultation?**
+   We ask about your users, sites and lines, then send a proposal. Once you agree, we set up, install
+   and test the system.
+2. **How long does installation take?**
+   It depends on the number of users and sites. `[[TO CONFIRM: Technical team, a typical time for a small office]]`
+3. **Will my staff be trained?**
+   Yes. At handover we show your team how to use the phones and the main features.
+   `[[TO CONFIRM: Technical team, on site, remote or both]]`
+4. **Can you move us from an old phone system to the cloud?**
+   Yes. We plan the move so that it causes as little disruption as possible.
+5. **Do you offer maintenance or support contracts?**
+   Yes. We monitor, maintain and repair phone systems and network equipment.
+   `[[TO CONFIRM: Sales, whether contracts are offered and what they cover]]`
+6. **What should I do if my phones stop working?**
+   Call or WhatsApp us for urgent problems. For anything else, open a ticket on our Support page.
+
+### Why
+
+- Buyers have the same few questions before they call. Answering them on the page saves a call and
+  builds trust.
+- Google can show FAQs in search results when the page carries FAQ structured data (task 4.6).
+- The answers repeat only facts already on the site or in the plan. Everything else is marked for
+  Sales, Support or the Technical team to confirm.
+
+---
+
