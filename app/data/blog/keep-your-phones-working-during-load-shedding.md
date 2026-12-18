@@ -51,4 +51,4 @@ Even with backup in place, some calls will arrive when nobody can answer. Set up
 
 ## Not sure where to start?
 
-Every office is different. The right setup depends on how many people you have, how long your outages usually last and how important phone calls are to your business. Talk to Skywave Technologies and we will look at what you have today and suggest the simplest way to keep your customers connected, power or no power.
+Every office is different. The right setup depends on how many people you have, how long your outages usually last and how important phone calls are to your business. Talk to Skywave Technologies: [request a quote](/quote) or [contact us](/#contact), and we will look at what you have today and suggest the simplest way to keep your customers connected, power or no power.
