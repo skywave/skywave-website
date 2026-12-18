@@ -202,3 +202,47 @@ Short answers, one or two sentences. Each list is for Sales and Support to check
 
 ---
 
+## 8.1 About text: light edit
+
+Rule: About keeps its existing text. These are light edits only: typos, grammar, shorter sentences.
+The meaning, the order and the length stay the same. Logos and figures come later (task 8.2).
+
+### Now and Proposed
+
+| Part | Now | Proposed |
+|---|---|---|
+| Page heading | Get to Know Us Better | Get to Know Us Better *(no change)* |
+| Under the heading | We are a Zambian-based technology company dedicated to providing custom-tailed business communication solutions. | We are a Zambian technology company providing business communication solutions tailored to each customer. |
+| About Skywave, paragraph 1 | Skywave Technologies Limited is a Zambian-based technology company dedicated to providing custom-tailored business communication solution. | Skywave Technologies Limited is a Zambian technology company. We provide business communication solutions tailored to each customer's needs. |
+| About Skywave, paragraph 2 | We support businesses across Zambia with reliable VoIP, unified communications, cloud telephony, and contact centre solutions designed for today's digital and customer-centric environment. Our approach focuses on removing complexity from technology and delivering communication systems that are easy to use, dependable, and aligned with real business needs. | We support businesses across Zambia with reliable VoIP, unified communications, cloud telephony and contact centre solutions, designed for how customers communicate today. We take the complexity out of technology, and deliver systems that are easy to use, dependable and built around real business needs. |
+| What We Do, intro | We deliver end-to-end enterprise communication solutions that enable organizations to communicate without limits. Our core service areas include: | We deliver complete business communication solutions, from planning to support, so organisations can communicate without limits. Our core service areas are: |
+| VoIP & Unified Communications | Hardware & software products including IP PBX, gateways, and endpoints from trusted brands. | IP phone systems, gateways and phones from trusted brands, with voice, video and messaging in one place. |
+| Cloud & Hosted Telephony | Secure, scalable communication platforms with minimal infrastructure and IT overhead. | Secure, scalable phone systems delivered over the internet, with little hardware to buy or manage. |
+| Call & Contact Centre Solutions | Intelligent systems that improve customer engagement, agent productivity, and operational visibility. | Systems that improve customer service, help agents work faster and give managers a clear view of performance. |
+| Managed Services, Support & Consultancy | Proactive support, system management, and expert advisory services to maximize technology value. | Proactive support, system management and expert advice, so you get the most from your technology. |
+| Why Choose: Local Expertise with Global Standards | Zambian-led solutions built on internationally proven technologies. | *(no change)* |
+| Why Choose: Secure and Scalable by Design | Enterprise-grade systems that grow with your business. | *(no change)* |
+| Why Choose: Custom-Tailored Solutions | We design around your needs — never one-size-fits-all. | We design around your needs. Never one-size-fits-all. |
+| Why Choose: Human-Centered Technology | Simple, intuitive systems that empower users. | Simple systems that are easy for your staff to use. |
+| Why Choose: Reliable Long-Term Support | A committed partner beyond deployment. | A partner who stays with you after installation. |
+| Why Choose: Proven Experience in Zambia | Trusted by organizations across multiple industries. | Trusted by organisations across many industries. |
+
+Also: use British spelling throughout ("organisation", "customise", "centre"). Today the site mixes
+both ("organizations" on About, "organisations" on VoIP, "Customization" on Home, "Customisation" on
+Services).
+
+### Why
+
+- Fixes two errors a visitor sees at once: "custom-tailed" (should be "custom-tailored") and
+  "solution" (should be plural).
+- The hero line and the first paragraph said the same thing in the same words. Now they say it
+  differently.
+- The VoIP & Unified Communications card repeated the Products text word for word. It now describes
+  the service area.
+- Shorter sentences and fewer abstract words ("customer-centric environment", "operational visibility")
+  make the page easier to read. The meaning and the six "Why Choose" points stay.
+- The founder story and milestones in the Report are not added here: they need facts we do not have.
+  `[[TO CONFIRM: Management, whether to add a founding year and milestones later]]`
+
+---
+
