@@ -15,10 +15,9 @@
 /products/brand/yeastar 404
 /products/yeastar-sample 404
 /blog/sample-post 302
-/quote 404
 /quote/details 404
 /quote/sent 404
-/support 404
+/support 200
 /installation 404
 /products/yealink-t54w 200
 /products/brand-new-unknown 404
