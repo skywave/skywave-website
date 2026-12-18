@@ -14,8 +14,7 @@
 # runbook routes, 404 until their pages exist
 /products/brand/yeastar 404
 /products/yeastar-sample 404
-/blog 404
-/blog/sample-post 404
+/blog/sample-post 302
 /quote 404
 /quote/details 404
 /quote/sent 404
@@ -26,5 +25,7 @@
 /products-preview 200
 /products/ip-phones 200
 /products/all 200
+/blog 200
+/blog/what-is-sip-trunking 200
 /app/data/products/yealink.json 404
 /app/lib/products.php 404
