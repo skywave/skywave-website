@@ -27,7 +27,7 @@ require __DIR__ . '/app/partials/header.php';
 
       <div class="slides-container">
 
-        <div class="slide slide1">
+        <div class="slide slide1 sw-slide-cover">
           <div class="left">
             <div class="sw-tagline">Making business communication
               <strong>Simple</strong>, <strong>Easy</strong>, <strong>Relevant</strong>
@@ -44,10 +44,10 @@ require __DIR__ . '/app/partials/header.php';
             <a class="sw-btn sw-btn--ghost" href="/products">See products</a>
           </div>
         </div>
-        <div class="sw-hero-photo"><img src="/public/images/home/hero-callcentre.webp" alt="Call centre agents taking calls with headsets" width="1200" height="900" style="object-position:70% center"></div>
+        <img class="sw-hero-bg" src="/public/images/home/hero-callcentre.webp" alt="" style="object-position:70% 20%">
         </div>
 
-        <div class="slide slide2">
+        <div class="slide slide2 sw-slide-cover">
           <div class="left">
             <h1>Authorized Yeastar Distributor</h1>
             <p>
@@ -59,10 +59,10 @@ require __DIR__ . '/app/partials/header.php';
             <a class="sw-btn sw-btn--ghost" href="/products">See products</a>
           </div>
         </div>
-        <div class="sw-hero-photo"><img src="/public/images/home/hero-yeastar.webp" alt="Yeastar, the phone system brand Skywave distributes" width="1200" height="900" style="object-position:82% center" loading="lazy"></div>
+        <img class="sw-hero-bg" src="/public/images/home/hero-yeastar.webp" alt="" style="object-position:82% center" loading="lazy">
         </div>
 
-        <div class="slide slide3">
+        <div class="slide slide3 sw-slide-cover">
           <div class="left">
             <h1>End-to-End Communication Solutions</h1>
             <p>
@@ -74,7 +74,7 @@ require __DIR__ . '/app/partials/header.php';
             <a class="sw-btn sw-btn--ghost" href="/products">See products</a>
           </div>
         </div>
-        <div class="sw-hero-photo"><img src="/public/images/home/hero-office.webp" alt="Desk with an IP phone in a modern office" width="1200" height="900" style="object-position:45% center" loading="lazy"></div>
+        <img class="sw-hero-bg" src="/public/images/home/hero-office.webp" alt="" style="object-position:45% center" loading="lazy">
         </div>
 
       </div>
