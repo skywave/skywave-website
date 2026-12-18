@@ -20,3 +20,13 @@ menu change (14 Dec, management, on master as 57b4063): REPLACES the Cybersecuri
   No Fish Africa or Cybersecurity tabs. 'Solutions' opens an overview page (solutions.php) with three wide option
   rows: VoIP (/voip, the former Solutions content), Fish Africa (/fishafrica), Cybersecurity (/cybersecurity).
   No drop-down menu. nav.js highlights Solutions on all three. Merge master into the build before the shared menu work.
+v1 (18 Dec, user): management has not answered the approvals, so v1 is built with the W1 drafts and Outfit;
+  every [[TO CONFIRM]] stays visible in the drafts. v2 swaps in management's answers.
+blog (18 Dec, user): move 4 posts. Skip "VOIP PBX SYSTEM" (old post, its Odoo page gives HTTP 500); no redirect
+  needed beyond pointing its old address to /blog.
+homepage look (18 Dec, user): wants more attractive images with people, like the feel of x2comms.co.uk.
+  Proposed: short X2-style banner with one headline and photo beside the text (not behind), promise cards,
+  alternating text/photo sections, logos, latest 3 posts, FAQ. Photos: official manufacturer scene photos with
+  people; keep the call-centre photo (hero1.jpg), drop the glass building.
+services/solutions images (18 Dec, user): need better pictures; use official software screenshots and
+  installation photos from the brands (docs/plan/raw/services/).
