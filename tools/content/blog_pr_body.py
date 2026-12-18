@@ -36,11 +36,14 @@ if slugs:
                    f'| {texts.get(s, {}).get("summary", p["summary"])} |')
     out.append("")
 if other:
-    out += ["### Other links in the post", ""]
+    out += ["### Other links in the post (quote, contact and our pages)", ""]
     for t, u in other:
         where = f"our page: {cards[u.split('/products/')[1]]}" if u.startswith("/products/") and u.split("/products/")[1] in cards else (
             "our page" if u.startswith("/") else "external site")
-        out.append(f"- {t}: `{u}` ({where})")
+        live = f"https://skywavetech.co.zm{u}" if u.startswith("/") else u
+        named = {"/quote": "Request a quote (opens WhatsApp with the message typed, until the quote form is built)",
+                 "/#contact": "Contact section on the homepage"}.get(u, where)
+        out.append(f"- **{t}** → {live} ({named})")
     out.append("")
 out += ["### How to review",
         "- Read the article: **Files changed** tab, then the document icon (*Display the rich diff*).",

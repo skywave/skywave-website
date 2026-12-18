@@ -55,9 +55,10 @@ and customers.
 5. Length: 500 to 800 words. Short paragraphs (2 to 4 sentences), 3 to 5 `##` headings, one list at most
    two.
 6. Link to 1 to 3 of our pages where they help: `/products/<type>`, `/products/<slug>`, `/services`,
-   `/solutions`, `/support`. No links to competitors.
-7. End with one short paragraph inviting the reader to talk to Skywave. Do not add a contact box: the page
-   adds one.
+   `/solutions`, `/support`, `/quote`, `/#contact`. No links to competitors.
+7. End with one short paragraph inviting the reader to talk to Skywave, with both links written exactly like
+   this: `[request a quote](/quote)` and `[contact us](/#contact)`. (The page also adds a box with Request a
+   quote, Contact us and Book a call.)
 8. No other brands than the ones we sell (Yealink, Yeastar, Fanvil, Grandstream, Sangoma) by name.
    Never Dell or HP.
 9. Don't repeat a topic already on the blog (check `app/data/blog/`).

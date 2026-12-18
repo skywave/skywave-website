@@ -27,5 +27,6 @@
 /products/all 200
 /blog 200
 /blog/what-is-sip-trunking 200
+/quote 302
 /app/data/products/yealink.json 404
 /app/lib/products.php 404

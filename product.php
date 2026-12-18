@@ -35,7 +35,6 @@ $related = array_filter(sw_products(), fn($o) => $o['slug'] !== $p['slug'] && in
 usort($related, fn($a, $b) => ($b['brand'] === $p['brand']) <=> ($a['brand'] === $p['brand']));
 $related = array_slice($related, 0, 4);
 
-$quoteText = rawurlencode("Hello Skywave, I would like a quote for the $full.");
 
 $title = "$full | Skywave Technologies Zambia";
 $description = "$full: " . $p['summary'] . ' Supplied, installed and supported by Skywave Technologies in Zambia.';
@@ -108,7 +107,7 @@ require __DIR__ . '/app/partials/header.php';
               <p class="sw-product__for"><strong>Good for:</strong> <?= $e(ucfirst($p['for'])) ?>.</p>
 <?php endif; ?>
               <div class="sw-product__ctas">
-                <a class="sw-btn" href="https://wa.me/260765651728?text=<?= $quoteText ?>" target="_blank" rel="noopener">Request a quote</a>
+                <a class="sw-btn" href="/quote?product=<?= $e($p['slug']) ?>" target="_blank" rel="noopener">Request a quote</a>
                 <a class="sw-btn sw-btn--alt" href="https://www.skywavetech.cloud/appointment" target="_blank" rel="noopener">Talk to Sales</a>
               </div>
               <ul class="sw-product__links">
