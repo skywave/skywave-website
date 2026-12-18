@@ -1,0 +1,23 @@
+# path expected-status  (later runs update the expectations)
+/ 200
+/about 200
+/products 200
+/solutions 200
+/services 200
+/voip 200
+/fishafrica 302
+/cybersecurity 200
+/privacy-policy 200
+/privacy-policy#data-deletion 200
+/malawi-office 200
+/malawi/ 200
+# runbook routes, 404 until their pages exist
+/products/brand/yeastar 404
+/products/yeastar-sample 404
+/blog 404
+/blog/sample-post 404
+/quote 404
+/quote/details 404
+/quote/sent 404
+/support 404
+/installation 404
