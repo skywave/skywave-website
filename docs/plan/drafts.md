@@ -287,3 +287,36 @@ work.
 
 ---
 
+## 7.1 Support hours and response targets (draft for Support)
+
+### Now
+
+- The homepage "Get in Touch" section lists: call +260 971 260 061, WhatsApp +260 765 651 728,
+  helpdesk@skywavetech.co.zm, support@skywavetech.co.zm, sales@skywavetech.co.zm.
+- No page gives support hours, response times or what counts as urgent.
+- "Support" is not in the menu. Tickets can only be raised on the separate skywavetech.cloud portal.
+
+### Proposed
+
+**Support hours:** `[[TO CONFIRM: Support, days and times, e.g. Monday to Friday, 08:00 to 17:00]]`
+**Out of hours:** `[[TO CONFIRM: Support, is there cover for urgent issues, and by which number?]]`
+
+| Priority | What it means | How to reach us | First response | Next step |
+|---|---|---|---|---|
+| Urgent | No calls in or out, or the whole system or site is down. | Phone or WhatsApp | 30 minutes `[[TO CONFIRM: also out of hours?]]` | Engineer working on it within `[[TO CONFIRM: time]]`; on site if needed within `[[TO CONFIRM: time]]` |
+| High | Part of the system is down, for example some users, one line or one site. | Phone, WhatsApp or ticket | 30 minutes `[[TO CONFIRM: same target as urgent?]]` | Fix or plan within `[[TO CONFIRM: time]]` |
+| Normal | A question, a how-to, a change (add a user, change a call menu) or one faulty handset. | Ticket or email | 30 minutes `[[TO CONFIRM: same target, or e.g. same working day?]]` | Done within `[[TO CONFIRM: time]]` |
+
+"First response" means a person from Support replies and takes ownership. It does not mean the problem
+is fixed. All times count within support hours, unless stated. `[[TO CONFIRM: Support]]`
+
+**Contact shown on the Support page:** phone +260 971 260 061, WhatsApp +260 765 651 728, and one email.
+`[[TO CONFIRM: helpdesk@ or support@skywavetech.co.zm]]`
+
+### Why
+
+- Customers want to know who to contact and how fast. Clear targets cut follow-up calls.
+- New buyers see that we support what we sell, which is a strong reason to choose a local company.
+- The 30-minute first response is decided. Every other value is left for Support to set, because a
+  target we publish is a promise we must keep.
+- Urgent issues go straight to phone or WhatsApp, as agreed in the plan.
