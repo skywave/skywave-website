@@ -21,3 +21,8 @@
 /quote/sent 404
 /support 404
 /installation 404
+/products/yealink-t54w 200
+/products/brand-new-unknown 404
+/products-preview 200
+/app/data/products/yealink.json 404
+/app/lib/products.php 404

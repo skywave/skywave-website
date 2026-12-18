@@ -18,6 +18,13 @@
 $path = rawurldecode(parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH) ?: '/');
 $file = __DIR__ . $path;
 
+// Internal folders are never served (as .htaccess does on Apache).
+if (preg_match('#^/(app/(database|partials|lib|data)|docs|deploy|tools)(/|$)#i', $path)) {
+    http_response_code(404);
+    echo '404 Not Found';
+    return true;
+}
+
 // A generated sitemap (sitemap.php), once it exists, replaces the static sitemap.xml.
 if (strcasecmp($path, '/sitemap.xml') === 0 && is_file(__DIR__ . '/sitemap.php')) {
     require __DIR__ . '/sitemap.php';
