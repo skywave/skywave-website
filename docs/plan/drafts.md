@@ -246,3 +246,44 @@ Services).
 
 ---
 
+## 5.1 Installation and setup steps (draft for the engineers)
+
+### Now
+
+No page explains our installation and configuration work. It appears only as one line on the Services
+page ("Installation, monitoring, troubleshooting and repair of your communication and network
+infrastructure") and as four short steps on the VoIP page: Assess, Design, Deploy, Support.
+
+### Proposed
+
+Six steps for the new Installation & Setup page. Engineers: please correct anything that is not how we
+work.
+
+1. **Understand the need.**
+   We confirm the number of users and sites, your existing lines and equipment, and the features you
+   need. You get a clear scope before any work starts.
+2. **Prepare the system.**
+   We set up extensions, voicemail, call menus, phone labels, firmware and network settings before
+   delivery. `[[TO CONFIRM: done at our office, or on site?]]`
+3. **Install and connect.**
+   We install the equipment on site and connect it to your phone lines and network, with as little
+   disruption to your work as possible. `[[TO CONFIRM: typical time for a small office]]`
+4. **Test before handover.**
+   We test calls in and out, call routing, voicemail and call quality. You receive a system that has
+   been checked end to end.
+5. **Hand over and train.**
+   We show your team how to use the phones and the main features. `[[TO CONFIRM: on site, remote or both]]`
+6. **Support afterwards.**
+   Our local support team stays with you after go-live, with the response times shown on the Support
+   page.
+
+### Why
+
+- Installation and support are what set us apart from sellers who only ship boxes. Today a visitor
+  cannot see that work.
+- A customer who reads what we set up understands why a quote includes installation.
+- The steps match the plan management has already seen (section 2.4), so the engineers only need to
+  confirm or correct them.
+
+---
+
