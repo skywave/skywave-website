@@ -23,6 +23,15 @@
   "/public/images/products/yeastar/yeastar-p570-3.webp",
   "/public/images/products/yeastar/yeastar-p570-4.webp"
  ],
+ "yeastar-s20": [
+  "/public/images/products/yeastar/yeastar-s20-1.webp"
+ ],
+ "yeastar-s412": [
+  "/public/images/products/yeastar/yeastar-s412-1.webp"
+ ],
+ "yeastar-s50": [
+  "/public/images/products/yeastar/yeastar-s50-1.webp"
+ ],
  "yeastar-ta1600": [
   "/public/images/products/yeastar/yeastar-ta1600-1.webp"
  ],
@@ -56,20 +65,48 @@
  "yealink-cp965": [
   "/public/images/products/yealink/yealink-cp965-1.webp"
  ],
+ "yealink-t30p": [
+  "/public/images/products/yealink/yealink-t30p-1.webp",
+  "/public/images/products/yealink/yealink-t30p-2.webp"
+ ],
+ "yealink-t31g": [
+  "/public/images/products/yealink/yealink-t31g-1.webp",
+  "/public/images/products/yealink/yealink-t31g-2.webp"
+ ],
  "yealink-t31p": [
   "/public/images/products/yealink/yealink-t31p-1.webp",
-  "/public/images/products/yealink/yealink-t31p-2.webp",
-  "/public/images/products/yealink/yealink-t31p-3.webp"
+  "/public/images/products/yealink/yealink-t31p-2.webp"
+ ],
+ "yealink-t31w": [
+  "/public/images/products/yealink/yealink-t31w-1.webp",
+  "/public/images/products/yealink/yealink-t31w-2.webp"
  ],
  "yealink-t33g": [
-  "/public/images/products/yealink/yealink-t33g-1.webp",
-  "/public/images/products/yealink/yealink-t33g-2.webp"
+  "/public/images/products/yealink/yealink-t33g-1.webp"
+ ],
+ "yealink-t34w": [
+  "/public/images/products/yealink/yealink-t34w-1.webp"
+ ],
+ "yealink-t42u": [
+  "/public/images/products/yealink/yealink-t42u-1.webp"
  ],
  "yealink-t43u": [
   "/public/images/products/yealink/yealink-t43u-1.webp"
  ],
+ "yealink-t44u": [
+  "/public/images/products/yealink/yealink-t44u-1.webp"
+ ],
+ "yealink-t44w": [
+  "/public/images/products/yealink/yealink-t44w-1.webp"
+ ],
  "yealink-t46u": [
   "/public/images/products/yealink/yealink-t46u-1.webp"
+ ],
+ "yealink-t53w": [
+  "/public/images/products/yealink/yealink-t53w-1.webp",
+  "/public/images/products/yealink/yealink-t53w-2.webp",
+  "/public/images/products/yealink/yealink-t53w-3.webp",
+  "/public/images/products/yealink/yealink-t53w-4.webp"
  ],
  "yealink-t54w": [
   "/public/images/products/yealink/yealink-t54w-1.webp",
@@ -84,7 +121,9 @@
   "/public/images/products/yealink/yealink-t57w-4.webp"
  ],
  "yealink-t74u": [
-  "/public/images/products/yealink/yealink-t74u-1.webp"
+  "/public/images/products/yealink/yealink-t74u-1.webp",
+  "/public/images/products/yealink/yealink-t74u-2.webp",
+  "/public/images/products/yealink/yealink-t74u-3.webp"
  ],
  "yealink-t88w": [
   "/public/images/products/yealink/yealink-t88w-1.webp",

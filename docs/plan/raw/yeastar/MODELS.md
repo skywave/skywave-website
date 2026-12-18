@@ -15,3 +15,11 @@
 | Gateway (ISDN BRI) | TB400 | tb400 | https://www.yeastar.com/bri-voip-gateway/ | Page title: "Yeastar TB200 & TB400 - BRI VoIP Gateway \| ISDN Gateways". |
 
 Not covered: Yeastar publishes no desk phones, DECT, conference phones or headsets (only compatibility lists). S-Series (S20/S50/S412) omitted as superseded by P-Series. Gateway descriptions for TA/TE/TB are page titles or site captions, not full marketing sentences.
+
+## Added 18 Dec (user request): S-Series
+
+| Category | Model | Slug | Official product page | Description |
+|---|---|---|---|---|
+| IP PBX / phone system (S-Series) | S20 | s20 | https://www.yeastar.com/s20-voip-pbx/ | Yeastar S20 VoIP PBX creates effective business communication experience for small business, connecting to traditional lines, VoIP lines, and cellular. |
+| IP PBX / phone system (S-Series) | S50 | s50 | https://www.yeastar.com/s50-voip-pbx/ | Yeastar S50 VoIP PBX is a compact and full-featured IP-PBX that supports ISDN, PSTN, and GSM connectivity, providing VoIP communications for up to 50 users. |
+| IP PBX / phone system (S-Series) | S412 | s412 | https://www.yeastar.com/s412-voip-pbx/ | S412 is a flexible and modular VoIP PBX that provides enhancing communication platform with a powerful analog and VoIP capable system for small business. |

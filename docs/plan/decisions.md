@@ -42,3 +42,7 @@ people photos (18 Dec, user): photos of teams/people at work do not have to come
   This replaces the earlier "no stock images" rule for these pages; tell management in v2.
 look (18 Dec, user): v1 is a SMALL improvement of the current site, not a new design. Keep the current font
   (Poppins) and colours. This replaces "font: Outfit" above; the font test stays for reference only.
+brand emphasis (18 Dec, user): Yealink and Yeastar first, Fanvil third, then Grandstream and Sangoma.
+  Use this order in menus, brand lists, filters and the Products page.
+catalogue additions (18 Dec, user): lower-level Yealink desk phones (T30P, T31G, T31W, T34W, T42U, T44U,
+  T44W, T53W) and the Yeastar S-Series PBX (S20, S50, S412) alongside the P-Series.

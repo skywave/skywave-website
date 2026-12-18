@@ -17,3 +17,16 @@ Source: yealink.com product pages, read by tools/downloads/yealink.py. Descripti
 | Conference phones | yealink-cp925 | yealink-cp925 | https://www.yealink.com/en/product-detail/conference-phone-cp925 | Yealink CP925 is a touch-sensitive HD conference phone designed for small to medium conference room. |
 | Conference phones | yealink-cp965 | yealink-cp965 | https://www.yealink.com/en/product-detail/conference-phone-cp965 | Yealink CP965 is designed for medium and large-sized conference rooms. Based on Android 9.0 system, it is a flagship HD conference phone with powerful voice conferencing features and easy control operation. |
 | Video conferencing |  | yealink-meetingbar-a50 | https://www.yealink.com/en/product-detail/microsoft-teams-rooms-meetingbar-a50 | Experience seamless video conferencing with the Yealink MeetingBar A50, an all-in-one video bar system designed for Microsoft Teams Rooms. Featuring a Qualcomm 8550 chipset, dual-camera system, AI-powered auto-framing and speaker tracking, and an 8-MEMS microphone array, it delivers exceptional audio and video quality for medium to large meeting rooms. |
+
+## Added 18 Dec (user request): lower-level desk phones
+
+| Category | Model | Slug | Official product page | Description (manufacturer) |
+|---|---|---|---|---|
+| IP desk phones | yealink-t30p | yealink-t30p | https://www.yealink.com/en/product-detail/ip-phone-t30p | A classic IP phone for small business users, the SIP-T30P delivers a fashionable and user-friendly dialing experience. |
+| IP desk phones | yealink-t31g | yealink-t31g | https://www.yealink.com/en/product-detail/ip-phone-t31g | As a very fashionable and friendly entry-level Gigabit IP phone, Yealink SIP-T31G has an extra-large 132x64-pixel graphical LCD with backlight that brings clear visual experience for users. |
+| IP desk phones | yealink-t31w | yealink-t31w | https://www.yealink.com/en/product-detail/ip-phone-t31w | WIFI,Business Phone System,IP phone system,business desk phone |
+| IP desk phones | yealink-t34w | yealink-t34w | https://www.yealink.com/en/product-detail/ip-phone-t34w | olor screen IP phone,work phone,Business Phone |
+| IP desk phones | yealink-t42u | yealink-t42u | https://www.yealink.com/en/product-detail/ip-phone-t42u | The SIP-T42U Voice IP phone is a feature-rich business tool for excellent communications and extended functionality. |
+| IP desk phones | yealink-t44u | yealink-t44u | https://www.yealink.com/en/product-detail/ip-phone-t44u | The SIP-T44U IP phone is a feature-rich business tool for excellent communications and extended functionality. |
+| IP desk phones | yealink-t44w | yealink-t44w | https://www.yealink.com/en/product-detail/ip-phone-t44w | The SIP-T44W IP phone is a feature-rich business tool for excellent communications and extended functionality. |
+| IP desk phones | yealink-t53w | yealink-t53w | https://www.yealink.com/en/product-detail/ip-phone-t53w | Especially designed for busy executives and professionals, Yealink SIP-T53W is an easy-to-use Prime Business Phone with an adjustable 3.7-inch graphical LCD that you can easily and flexibly find the comfortable viewing angle according to the personal and environmental needs. |

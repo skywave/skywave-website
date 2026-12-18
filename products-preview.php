@@ -2,7 +2,7 @@
 // TEMPORARY preview of the processed product photos in the site's style (task 1.4 check).
 // Not linked from the menu, kept out of search engines. Remove when the real catalogue (task 1.7) exists.
 $photos = json_decode((string) @file_get_contents(__DIR__ . '/public/images/products/photos.json'), true) ?: [];
-$brands = ['yeastar' => 'Yeastar', 'yealink' => 'Yealink', 'grandstream' => 'Grandstream', 'sangoma' => 'Sangoma', 'fanvil' => 'Fanvil'];
+$brands = ['yealink' => 'Yealink', 'yeastar' => 'Yeastar', 'fanvil' => 'Fanvil', 'grandstream' => 'Grandstream', 'sangoma' => 'Sangoma']; // order: decisions.md
 
 // Names and categories from the download lists (docs/plan/raw/<brand>/MODELS.md)
 $models = [];

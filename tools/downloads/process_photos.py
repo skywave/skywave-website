@@ -23,6 +23,9 @@ SKIP = {
     'yealink-cp965-3', 'yealink-t31p-2', 'yealink-t33g-2', 'yealink-t43u-2', 'yealink-t43u-3',
     'yealink-t46u-2', 'yealink-t46u-3', 'yealink-t74u-2', 'yealink-w73p-2', 'yealink-w79p-2',
     'yealink-w79p-3', 'yealink-w79p-4',
+    # Yealink lower-level phones: headsets, USB dongles and the add-on key module shown on the phone's page
+    'yealink-t42u-1', 'yealink-t42u-2', 'yealink-t44u-1', 'yealink-t44u-2', 'yealink-t44u-3',
+    'yealink-t44w-1', 'yealink-t44w-2', 'yealink-t44u-8', 'yealink-t44u-9',
     # Grandstream: partner-kit graphics
     'gxv3480-4', 'gxw4200-2',
 }
@@ -44,6 +47,12 @@ def trim(im):
     diff = ImageChops.difference(im, Image.new('RGB', im.size, corner)).convert('L').point(lambda v: 255 if v > 18 else 0)
     box = diff.getbbox()
     return im.crop(box) if box and (box[2] - box[0]) * (box[3] - box[1]) > 0.05 * im.width * im.height else im
+
+
+def blank(im):
+    """True for images that are (almost) one plain colour, e.g. white-on-transparent graphics."""
+    from PIL import ImageStat
+    return max(ImageStat.Stat(flatten(im).convert('L')).stddev) < 6
 
 
 def place(im):
@@ -80,7 +89,7 @@ def main():
                     im = Image.open(f)
                 except Exception:
                     continue
-                if max(im.size) < 200:
+                if max(im.size) < 200 or blank(im):
                     continue
                 if im.width / im.height > MAX_RATIO:
                     wide.append(im)  # used only if the product has no other photo

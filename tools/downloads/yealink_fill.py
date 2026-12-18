@@ -8,7 +8,8 @@ import html, io, re, subprocess, sys, time
 from pathlib import Path
 from PIL import Image
 sys.path.insert(0, str(Path(__file__).parent))
-from yealink import MODELS, OUT, BASE, get, absolute
+from yealink import MODELS, NEW, OUT, BASE, get, absolute
+MODELS = MODELS + [m for m in NEW if m not in MODELS]
 
 rows, problems = [], []
 for category, page_slug, slug in MODELS:

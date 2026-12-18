@@ -163,3 +163,66 @@ All from yealink.com. No usage terms are stated on the product pages.
 - yealink-t88w: no datasheet found
 - yealink-meetingbar-a50: no datasheet found
 - yealink-meetingbar-a50: only 0 photo(s)
+
+## Lower-level desk phones (yealink.py --new)
+
+| File | Source URL | Page | Size | Use |
+|---|---|---|---|---|
+| yealink-t30p-datasheet.pdf | https://www.yealink.com/website-service/attachment/product/documents/20231017/20231017091206150186ec5a94debba2bf139989e6702.pdf | https://www.yealink.com/en/product-detail/ip-phone-t30p | PDF | datasheet |
+| yealink-t31g-datasheet.pdf | https://www.yealink.com/website-service/attachment/product/documents/20231017/202310170843143280f3799324d999702394a00b6a961.pdf | https://www.yealink.com/en/product-detail/ip-phone-t31g | PDF | datasheet |
+| yealink-t31w-datasheet.pdf | https://www.yealink.com/website-service/attachment/product/documents/20240515/20240515025913292565d38244e4c8ca7230f1bc54e66.pdf | https://www.yealink.com/en/product-detail/ip-phone-t31w | PDF | datasheet |
+| yealink-t34w-datasheet.pdf | https://www.yealink.com/website-service/attachment/product/documents/20240515/20240515030002503a86044c14e2bbad18421e69012d0.pdf | https://www.yealink.com/en/product-detail/ip-phone-t34w | PDF | datasheet |
+| yealink-t42u-1.png | https://www.yealink.com/website-service/attachment/product/image/20241010/202410100355083121af7.png | https://www.yealink.com/en/product-detail/ip-phone-t42u | 1291x665 | product photo |
+| yealink-t42u-2.png | https://www.yealink.com/website-service/attachment/product/image/20220412/2022041202053163ff3348734582bdd0d5459d543870.png | https://www.yealink.com/en/product-detail/ip-phone-t42u | 997x431 | product photo |
+| yealink-t44u-1.png | https://www.yealink.com/website-service/attachment/product/image/20240202/20240202092956580326da15148e2b3665e4c75acdc92.png | https://www.yealink.com/en/product-detail/ip-phone-t44u | 770x450 | product photo |
+| yealink-t44u-2.png | https://www.yealink.com/website-service/attachment/product/image/20240204/20240204094448741e1b201b745cd9e24db4666f2b1c1.png | https://www.yealink.com/en/product-detail/ip-phone-t44u | 770x450 | product photo |
+| yealink-t44u-3.png | https://www.yealink.com/website-service/attachment/product/image/20240202/202402020930063989cb1dc5241d38d228eb333f3e2ad.png | https://www.yealink.com/en/product-detail/ip-phone-t44u | 770x450 | product photo |
+| yealink-t44u-datasheet.pdf | https://www.yealink.com/website-service/attachment/product/documents/20240204/20240204085711327c6891f6f489aac6f0b90d732c40f.pdf | https://www.yealink.com/en/product-detail/ip-phone-t44u | PDF | datasheet |
+| yealink-t44w-1.png | https://www.yealink.com/website-service/attachment/product/image/20240202/202402020939356301de71c614ecb82ab64cfb8bf04dd.png | https://www.yealink.com/en/product-detail/ip-phone-t44w | 770x450 | product photo |
+| yealink-t44w-2.png | https://www.yealink.com/website-service/attachment/product/image/20240204/202402040944055662bbc465c4b76a425d612c658aa63.png | https://www.yealink.com/en/product-detail/ip-phone-t44w | 770x450 | product photo |
+| yealink-t44w-datasheet.pdf | https://www.yealink.com/website-service/attachment/product/documents/20240204/2024020408591250473542dbd4184871d0a592869b100.pdf | https://www.yealink.com/en/product-detail/ip-phone-t44w | PDF | datasheet |
+| yealink-t53w-1.png | https://www.yealink.com/website-service/attachment/product/image/20220412/20220412020132278ab7ca16b4692bf93aa36a47b72f5.png | https://www.yealink.com/en/product-detail/ip-phone-t53w | 900x450 | product photo |
+| yealink-t53w-2.png | https://www.yealink.com/website-service/attachment/product/image/20220412/20220412020159357b241b8154e48925d248e64e315d2.png | https://www.yealink.com/en/product-detail/ip-phone-t53w | 900x450 | product photo |
+| yealink-t53w-datasheet.pdf | https://www.yealink.com/website-service/attachment/product/documents/20240627/20240627082710175892d.pdf | https://www.yealink.com/en/product-detail/ip-phone-t53w | PDF | datasheet |
+
+## Second pass (tools/downloads/yealink_fill.py)
+
+| File | Source URL | Page | Size | Use |
+|---|---|---|---|---|
+| yealink-t74u-3.jpg | https://www.yealink.com/website-service/attachment/product/image/20250826/2025082609120449536bb.jpg | https://www.yealink.com/en/product-detail/ip-phone-t74u | 1920x920 | product photo (banner) |
+| yealink-t74u-4.png | https://www.yealink.com/website-service/attachment/product/image/20250826/20250826091123804e0df.png | https://www.yealink.com/en/product-detail/ip-phone-t74u | 1208x505 | product photo (banner) |
+| yealink-t30p-1.png | https://www.yealink.com/website-service/attachment/product/image/20220413/202204130348162935d6e33fe4fdb91a2fc0bb479ab1b.png | https://www.yealink.com/en/product-detail/ip-phone-t30p | 1200x900 | product photo (banner) |
+| yealink-t30p-2.png | https://www.yealink.com/website-service/attachment/product/image/20220412/2022041203402117062491f2e449eba2a7644c8890c0e.png | https://www.yealink.com/en/product-detail/ip-phone-t30p | 1553x546 | product photo (banner) |
+| yealink-t30p-3.png | https://www.yealink.com/website-service/attachment/product/image/20220412/20220412035227417435256df4261a20e59ec4c9c3cd4.png | https://www.yealink.com/en/product-detail/ip-phone-t30p | 879x862 | product photo (banner) |
+| yealink-t30p-4.png | https://www.yealink.com/website-service/attachment/product/image/20220412/20220412054934839d790cdbe4dfb9143d56e09be3859.png | https://www.yealink.com/en/product-detail/ip-phone-t30p | 572x322 | product photo (banner) |
+| yealink-t31g-1.png | https://www.yealink.com/website-service/attachment/product/image/20220412/2022041212335017433c841af4219816e3a9b4ea92dcf.png | https://www.yealink.com/en/product-detail/ip-phone-t31g | 868x720 | product photo (banner) |
+| yealink-t31g-2.png | https://www.yealink.com/website-service/attachment/product/image/20220412/2022041203402117062491f2e449eba2a7644c8890c0e.png | https://www.yealink.com/en/product-detail/ip-phone-t31g | 1553x546 | product photo (banner) |
+| yealink-t31g-3.png | https://www.yealink.com/website-service/attachment/product/image/20220412/20220412035227417435256df4261a20e59ec4c9c3cd4.png | https://www.yealink.com/en/product-detail/ip-phone-t31g | 879x862 | product photo (banner) |
+| yealink-t31g-4.png | https://www.yealink.com/website-service/attachment/product/image/20220412/20220412054934839d790cdbe4dfb9143d56e09be3859.png | https://www.yealink.com/en/product-detail/ip-phone-t31g | 572x322 | product photo (banner) |
+| yealink-t31w-1.png | https://www.yealink.com/website-service/attachment/product/image/20231117/2023111702261113722a60b66481aba479741255d7260.png | https://www.yealink.com/en/product-detail/ip-phone-t31w | 878x847 | product photo (banner) |
+| yealink-t31w-2.png | https://www.yealink.com/website-service/attachment/product/image/20231117/20231117023333577bb5f7e184ca9b70e5b99bf27351e.png | https://www.yealink.com/en/product-detail/ip-phone-t31w | 693x723 | product photo (banner) |
+| yealink-t31w-3.png | https://www.yealink.com/website-service/attachment/product/image/20231117/202311170258522596135504c4e1092a44e7c1f5fc8c0.png | https://www.yealink.com/en/product-detail/ip-phone-t31w | 693x723 | product photo (banner) |
+| yealink-t31w-4.png | https://www.yealink.com/website-service/attachment/product/image/20231117/202311170304442114652279c47c9a0fb97c40f257d2a.png | https://www.yealink.com/en/product-detail/ip-phone-t31w | 572x322 | product photo (banner) |
+| yealink-t34w-1.png | https://www.yealink.com/website-service/attachment/product/image/20231123/202311230231353628358da06455585307d917f7ad1b0.png | https://www.yealink.com/en/product-detail/ip-phone-t34w | 843x807 | product photo (banner) |
+| yealink-t34w-2.png | https://www.yealink.com/website-service/attachment/product/image/20231123/20231123060659475bc9a5740669240f0c41a7e1b8a.png | https://www.yealink.com/en/product-detail/ip-phone-t34w | 693x723 | product photo (banner) |
+| yealink-t34w-3.png | https://www.yealink.com/website-service/attachment/product/image/20231123/20231123061031324035ee30c48778a90d7b6406342db.png | https://www.yealink.com/en/product-detail/ip-phone-t34w | 693x723 | product photo (banner) |
+| yealink-t42u-datasheet.pdf | https://www.yealink.com/website-service/attachment/product_resource/documents/20231122/20231122031119602644986244b2ea391064cf9b0a28e.pdf | https://www.yealink.com/en/product-resource/ip-phone-t42u | PDF | datasheet |
+| yealink-t42u-3.png | https://www.yealink.com/website-service/attachment/product/image/20220412/20220412021319659b0894c8c4672beb4736fc926d58b.png | https://www.yealink.com/en/product-detail/ip-phone-t42u | 690x731 | product photo (banner) |
+| yealink-t42u-4.png | https://www.yealink.com/website-service/attachment/product/image/20220411/202204110926417932b75dae2412a803d06398efca4ef.png | https://www.yealink.com/en/product-detail/ip-phone-t42u | 1500x800 | product photo (banner) |
+| yealink-t44w-3.png | https://www.yealink.com/website-service/attachment/product/image/20240202/202402020309237400ba1f7fc4a3483a99229d8a433cc.png | https://www.yealink.com/en/product-detail/ip-phone-t44w | 750x668 | product photo (banner) |
+| yealink-t44w-4.png | https://www.yealink.com/website-service/attachment/product/image/20240204/20240204082657668b82b32aa4a019d00d48c79fdf3b7.png | https://www.yealink.com/en/product-detail/ip-phone-t44w | 822x687 | product photo (banner) |
+| yealink-t53w-3.jpg | https://www.yealink.com/website-service/attachment/product/image/20220412/20220412015918308237787747ba920cad876836ad2d.jpg | https://www.yealink.com/en/product-detail/ip-phone-t53w | 1920x850 | product photo (banner) |
+| yealink-t53w-4.png | https://www.yealink.com/website-service/attachment/product/image/20220412/20220412020159357b241b8154e48925d248e64e315d2.png | https://www.yealink.com/en/product-detail/ip-phone-t53w | 900x450 | product photo (banner) |
+
+### Still missing
+
+- yealink-t74u: no datasheet found
+- yealink-t88w: no datasheet found
+- yealink-meetingbar-a50: no datasheet found
+- yealink-meetingbar-a50: only 0 photo(s)
+| yealink-t44u-4.png | https://www.yealink.com/website-service/attachment/product/image/20240201/20240201092625931d9205df64aa2b0a50cdef6ee0bc1.png | https://www.yealink.com/en/product-detail/ip-phone-t44u | banner | product photo (banner) |
+| yealink-t44u-5.png | https://www.yealink.com/website-service/attachment/product/image/20240201/20240201093035345c3e7e2c6403ba9989fa8cc031489.png | https://www.yealink.com/en/product-detail/ip-phone-t44u | banner | product photo (banner) |
+| yealink-t44u-6.png | https://www.yealink.com/website-service/attachment/product/image/20240201/20240201093249950f20a9b5e4a119efc92bdf0bb74b5.png | https://www.yealink.com/en/product-detail/ip-phone-t44u | banner | product photo (banner) |
+| yealink-t44u-7.png | https://www.yealink.com/website-service/attachment/product/image/20240201/20240201093433955dcb4958b46b8ac37eccb33c0e066.png | https://www.yealink.com/en/product-detail/ip-phone-t44u | banner | product photo (banner) |
+| yealink-t44u-8.png | https://www.yealink.com/website-service/attachment/product/image/20240202/202402020930063989cb1dc5241d38d228eb333f3e2ad.png | https://www.yealink.com/en/product-detail/ip-phone-t44u | banner | product photo (banner) |
+| yealink-t44u-9.png | https://www.yealink.com/website-service/attachment/product/image/20240202/20240202092956580326da15148e2b3665e4c75acdc92.png | https://www.yealink.com/en/product-detail/ip-phone-t44u | banner | product photo (banner) |

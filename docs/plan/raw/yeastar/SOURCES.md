@@ -40,3 +40,20 @@
 | tb400-datasheet.pdf | https://www.yeastar.com/download/Yeastar_TB_Series_BRI_VoIP_Gateways_Datasheet_en.pdf | https://www.yeastar.com/bri-voip-gateway/ | 2 pages | Shared TB Series datasheet |
 
 Hero: none saved. Services: none saved. Yeastar's public pages show only UI illustrations, gradient backgrounds and images under 1000 px wide; no site usage terms were stated on the pages visited.
+
+## S-Series (tools/downloads/yeastar_s.py)
+
+| File | Source URL | Page | Size | Notes |
+|---|---|---|---|---|
+| s412-1.png | https://www.yeastar.com/wp-content/uploads/2019/11/s412-voip-pbx-a.png | https://www.yeastar.com/s412-voip-pbx/ | 765x285 | product photo |
+| s412-2.png | https://www.yeastar.com/wp-content/uploads/2019/11/s412-voip-pbx-b.png | https://www.yeastar.com/s412-voip-pbx/ | 763x285 | product photo |
+| s412-3.png | https://www.yeastar.com/wp-content/uploads/2019/11/s412-voip-pbx-c.png | https://www.yeastar.com/s412-voip-pbx/ | 763x285 | product photo |
+| s412-datasheet.pdf | https://www.yeastar.com/download/Yeastar_S_Series_VoIP_PBX_Datasheet_en.pdf | https://www.yeastar.com/s412-voip-pbx/ | PDF | datasheet (shared S-Series) |
+| s20-1.png | https://www.yeastar.com/wp-content/uploads/2019/11/s20-voip-pbx-a.png | https://www.yeastar.com/s20-voip-pbx/ | 763x285 | product photo |
+| s20-2.png | https://www.yeastar.com/wp-content/uploads/2019/11/s20-voip-pbx-b.png | https://www.yeastar.com/s20-voip-pbx/ | 763x285 | product photo |
+| s20-3.png | https://www.yeastar.com/wp-content/uploads/2019/11/s20-voip-pbx-c.png | https://www.yeastar.com/s20-voip-pbx/ | 763x285 | product photo |
+| s20-datasheet.pdf | https://www.yeastar.com/download/Yeastar_S_Series_VoIP_PBX_Datasheet_en.pdf | https://www.yeastar.com/s20-voip-pbx/ | PDF | datasheet (shared S-Series) |
+| s50-1.png | https://www.yeastar.com/wp-content/uploads/2019/11/s50-voip-pbx-1.png | https://www.yeastar.com/s50-voip-pbx/ | 935x320 | product photo |
+| s50-2.png | https://www.yeastar.com/wp-content/uploads/2019/11/s50-voip-pbx-2.png | https://www.yeastar.com/s50-voip-pbx/ | 935x320 | product photo |
+| s50-3.png | https://www.yeastar.com/wp-content/uploads/2019/11/s50-voip-pbx-3.png | https://www.yeastar.com/s50-voip-pbx/ | 935x320 | product photo |
+| s50-datasheet.pdf | https://www.yeastar.com/download/Yeastar_S_Series_VoIP_PBX_Datasheet_en.pdf | https://www.yeastar.com/s20-voip-pbx/ | PDF | datasheet (shared S-Series, copied from s20) |
