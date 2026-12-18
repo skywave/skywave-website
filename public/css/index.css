@@ -877,3 +877,52 @@ footer {
 .contact-office a:hover {
   text-decoration: underline;
 }
+
+/* ===== Homepage refresh (Dec 2026): same text, photo beside the text, consistent buttons ===== */
+.sw-hero.slider { background: linear-gradient(120deg, var(--dark-blue), var(--blue) 60%, #0d9488); margin-top: 0; }
+.sw-hero.slider .slide {
+  height: auto; min-height: 560px; padding: 150px 8% 80px;
+  display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 56px; align-items: center;
+  background: none; text-align: left;
+}
+.sw-hero.slider .slide::before { display: none; }
+.sw-hero.slider .left { max-width: 600px; text-align: left; }
+.sw-hero.slider h1 { font-size: clamp(1.9rem, 3.4vw, 2.8rem); line-height: 1.2; font-weight: 700; margin: 0 0 16px; color: #fff; }
+.sw-hero.slider .left p { font-size: 1.08rem; line-height: 1.7; color: rgba(255, 255, 255, 0.92); margin: 0; }
+.sw-hero.slider .sw-tagline { font-size: 0.95rem; letter-spacing: 0.02em; color: rgba(255, 255, 255, 0.85); margin-bottom: 14px; }
+.sw-hero-btns { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+.sw-hero-photo { aspect-ratio: 5 / 4; border-radius: 18px; overflow: hidden; box-shadow: 0 24px 60px rgba(4, 20, 45, 0.35); background: #0f2f57; }
+.sw-hero-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.sw-hero.slider .slider-controls { pointer-events: none; padding: 0 1.5%; }
+.sw-hero.slider .control {
+  pointer-events: auto; width: 42px; height: 42px; border-radius: 50%; border: 0;
+  background: rgba(255, 255, 255, 0.16); color: #fff; font-size: 1.1rem; text-shadow: none; cursor: pointer;
+}
+.sw-hero.slider .control:hover { background: rgba(255, 255, 255, 0.3); }
+.sw-hero.slider .dot { width: 10px; height: 10px; background: rgba(255, 255, 255, 0.45); }
+.sw-hero.slider .dot.active { background: #fff; width: 26px; border-radius: 6px; }
+
+/* Buttons on the blue banner: white main, outline second */
+.sw-btn--light { background: #fff; border-color: #fff; color: var(--dark-blue); }
+.sw-btn--light:hover { background: #e8eef8; border-color: #e8eef8; color: var(--dark-blue); }
+.sw-btn--ghost { background: transparent; border-color: rgba(255, 255, 255, 0.85); color: #fff; }
+.sw-btn--ghost:hover { background: #fff; border-color: #fff; color: var(--dark-blue); }
+
+/* One heading style for every section */
+.section-head h2 { color: var(--dark-blue); font-size: 2rem; line-height: 1.25; font-weight: 700; }
+
+/* What we do best: photo on top of each card */
+#offerings .card { padding: 0; overflow: hidden; display: flex; flex-direction: column; }
+#offerings .card h3, #offerings .card p { padding: 0 24px; }
+#offerings .card h3 { margin-top: 20px; }
+#offerings .card .sw-btn { margin: auto 24px 24px; align-self: flex-start; }
+.sw-card-photo { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
+
+/* Why choose: small icon above each title */
+.sw-why-icon { display: inline-flex; width: 46px; height: 46px; border-radius: 12px; align-items: center; justify-content: center; background: #e8eef8; color: var(--blue); margin-bottom: 14px; }
+
+@media (max-width: 900px) {
+  .sw-hero.slider .slide { grid-template-columns: 1fr; gap: 28px; padding: 128px 6% 70px; min-height: 0; align-content: start; }
+  .sw-hero-photo { aspect-ratio: 16 / 10; }
+  .sw-hero.slider .slider-controls { display: none; }
+}

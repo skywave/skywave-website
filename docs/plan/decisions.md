@@ -53,3 +53,8 @@ quote journey (18 Dec, user): no basket or quantities while browsing. "Request a
   reasons, no prices); saved in the database too. Default suggestion is always Yeastar (systems, gateways) and
   Yealink (phones, conferencing); every item offers alternatives from the other brands. Sizing rules are a starting
   point for Sales to check.
+homepage (18 Dec, user): keep every word the marketing team wrote (slider messages, About, What We Do Best,
+  Why Choose, numbers, contacts). Design only: photo beside the text (sharp; the old full-width backgrounds were
+  stretched and blurry), glass-building slide replaced by the Yealink office photo, photos on the 3 cards, icons on
+  the 4 Why cards, real brand logos in "Partners & Brands" (was empty "Partner" cards), one button style
+  (blue main, blue outline second; white/outline on blue banners), one heading style. No new FAQ text.

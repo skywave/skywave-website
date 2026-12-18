@@ -38,7 +38,12 @@ require __DIR__ . '/app/partials/header.php';
               Skywave Technologies provides secure, scalable and tailored communication solutions
             from VoIP and contact center platforms to end-to-end business telephony.
             </p>
+          <div class="sw-hero-btns">
+            <a class="sw-btn sw-btn--light" href="/quote">Request a quote</a>
+            <a class="sw-btn sw-btn--ghost" href="/products">See products</a>
           </div>
+        </div>
+        <div class="sw-hero-photo"><img src="/public/images/home/hero-callcentre.webp" alt="Call centre agents taking calls with headsets" width="1200" height="900" style="object-position:70% center"></div>
         </div>
 
         <div class="slide slide2">
@@ -48,7 +53,12 @@ require __DIR__ . '/app/partials/header.php';
               We provide enterprise-grade PBX, gateways, and UC solutions backed with certified support
               and expert deployment.
             </p>
+          <div class="sw-hero-btns">
+            <a class="sw-btn sw-btn--light" href="/quote">Request a quote</a>
+            <a class="sw-btn sw-btn--ghost" href="/products">See products</a>
           </div>
+        </div>
+        <div class="sw-hero-photo"><img src="/public/images/home/hero-yeastar.webp" alt="Yeastar, the phone system brand Skywave distributes" width="1200" height="900" style="object-position:82% center" loading="lazy"></div>
         </div>
 
         <div class="slide slide3">
@@ -58,14 +68,19 @@ require __DIR__ . '/app/partials/header.php';
               From cloud PBX to on-site IP telephony, our team ensures seamless deployment, integration,
               and ongoing support.
             </p>
+          <div class="sw-hero-btns">
+            <a class="sw-btn sw-btn--light" href="/quote">Request a quote</a>
+            <a class="sw-btn sw-btn--ghost" href="/products">See products</a>
           </div>
+        </div>
+        <div class="sw-hero-photo"><img src="/public/images/home/hero-office.webp" alt="Desk with an IP phone in a modern office" width="1200" height="900" style="object-position:45% center" loading="lazy"></div>
         </div>
 
       </div>
 
       <div class="slider-controls">
-        <span class="control prev">&#10094;</span>
-        <span class="control next">&#10095;</span>
+        <button type="button" class="control prev" aria-label="Previous slide">&#10094;</button>
+        <button type="button" class="control next" aria-label="Next slide">&#10095;</button>
       </div>
 
       <div class="slider-indicators">
@@ -89,7 +104,7 @@ require __DIR__ . '/app/partials/header.php';
           We specialise in VoIP deployments, contact center solutions, and managed communication services 
           that help businesses communicate reliably and reduce costs.
         </p>
-        <a class="btn alt" href="/about.php">Know More</a>
+        <a class="sw-btn sw-btn--alt" href="/about">Know More</a>
       </div>
     </section>
 
@@ -101,21 +116,24 @@ require __DIR__ . '/app/partials/header.php';
 
       <div class="cards">
         <div class="card">
+          <img class="sw-card-photo" src="/public/images/home/card-products.webp" alt="IP phone on an office desk" loading="lazy">
           <h3>Products</h3>
           <p>Hardware & software products including IP PBX, gateways, and endpoints from trusted brands.</p>
-          <a class="btn alt" href="/products">View Products</a>
+          <a class="sw-btn sw-btn--alt" href="/products">View Products</a>
         </div>
 
         <div class="card">
+          <img class="sw-card-photo" src="/public/images/home/card-services.webp" alt="Warehouse worker on a wireless DECT phone" loading="lazy">
           <h3>Services</h3>
           <p>Installation, integration, and managed VoIP services tailored to your business.</p>
-          <a class="btn alt" href="/services">Explore Services</a>
+          <a class="sw-btn sw-btn--alt" href="/services">Explore Services</a>
         </div>
 
         <div class="card">
+          <img class="sw-card-photo" src="/public/images/home/card-solutions.webp" alt="Video call on a monitor-mounted camera" loading="lazy">
           <h3>Solutions</h3>
           <p>Contact center, call routing, and unified communication systems for customer-focused businesses.</p>
-          <a class="btn alt" href="/solutions">See Solutions</a>
+          <a class="sw-btn sw-btn--alt" href="/solutions">See Solutions</a>
         </div>
       </div>
     </section>
@@ -128,18 +146,22 @@ require __DIR__ . '/app/partials/header.php';
 
       <div class="features">
         <div class="card">
+          <span class="sw-why-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9z"/></svg></span>
           <h3>Expertise</h3>
           <p>Our team of skilled professionals is experienced in diverse business communication solutions.</p>
         </div>
         <div class="card">
+          <span class="sw-why-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg></span>
           <h3>Customization</h3>
           <p>We tailor our solutions to align with your business goals and challenges.</p>
         </div>
         <div class="card">
+          <span class="sw-why-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13v-1a8 8 0 0 1 16 0v1"/><rect x="3" y="13" width="4" height="6" rx="1.5"/><rect x="17" y="13" width="4" height="6" rx="1.5"/></svg></span>
           <h3>Reliable Support</h3>
           <p>Ongoing support to ensure systems operate smoothly.</p>
         </div>
         <div class="card">
+          <span class="sw-why-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l4 4L19 6"/></svg></span>
           <h3>Proven Track Record</h3>
           <p>Trusted by businesses across Zambia and beyond.</p>
         </div>
@@ -289,68 +311,13 @@ require __DIR__ . '/app/partials/header.php';
       <div class="section-head">
         <h2>Partners & Brands</h2>
       </div>
-      <div class="logos-slider">
-        <div class="logos-row">
-          <div class="card">
-              <img src="/public/images/brands/Fanvil.jpeg" alt="Fanvil">
-            <p>Authorized Solution Partner</p>
-          </div>
-          <div class="card">
-              <img src="/public/images/brands/yealink.png" alt="Yealink">
-            <p>Partner</p>
-          </div>
-          <div class="card">
-              <img src="/public/images/brands/grand.png" alt="Grandstream">
-            <p>Partner</p>
-          </div>
-          <div class="card">
-              <img src="/public/images/brands/sang.png" alt="Sangoma">
-            <p>Partner</p>
-          </div>
-          <div class="card">
-            <img src="/public/images/brands/yeast.png" alt="Yeastar Partner">
-            <p>Authorized Distributor</p>
-          </div>
-          <div class="card">
-            <img src="/public/images/brands/dell-logo.jpg" alt="Dell">
-            <p>Partner</p>
-          </div>
-          <div class="card">
-            <img src="/public/images/brands/hp-logo.png" alt="HP">
-            <p>Partner</p>
-          </div>
-
-          <!-- duplicate set for smooth infinite loop -->
-          <div class="card">
-              <img src="/public/images/brands/Fanvil.jpeg" alt="Fanvil">
-            <p>Authorized Solution Partner</p>
-          </div>
-          <div class="card">
-              <img src="/public/images/brands/yealink.png" alt="Yealink">
-            <p>Partner</p>
-          </div>
-          <div class="card">
-              <img src="/public/images/brands/grand.png" alt="Grandstream">
-            <p>Partner</p>
-          </div>
-          <div class="card">
-              <img src="/public/images/brands/sang.png" alt="Sangoma">
-            <p>Partner</p>
-          </div>
-          <div class="card">
-            <img src="/public/images/brands/yeast.png" alt="Yeastar Partner">
-            <p>Authorized Distributor</p>
-          </div>
-          <div class="card">
-            <img src="/public/images/brands/dell-logo.jpg" alt="Dell">
-            <p>Partner</p>
-          </div>
-          <div class="card">
-            <img src="/public/images/brands/hp-logo.png" alt="HP">
-            <p>Partner</p>
-          </div>
-        </div>
-      </div>
+      <ul class="sw-brand-grid">
+        <li><a href="/products/all#yealink"><img src="/public/images/brands/yealink.png" alt="Yealink" loading="lazy"></a></li>
+        <li><a href="/products/all#yeastar"><img src="/public/images/brands/yeast.png" alt="Yeastar" loading="lazy"></a></li>
+        <li><a href="/products/all#fanvil"><img src="/public/images/brands/Fanvil.jpeg" alt="Fanvil" loading="lazy"></a></li>
+        <li><a href="/products/all#grandstream"><img src="/public/images/brands/grand.png" alt="Grandstream" loading="lazy"></a></li>
+        <li><a href="/products/all#sangoma"><img src="/public/images/brands/sang.png" alt="Sangoma" loading="lazy"></a></li>
+      </ul>
     </section>
 
     <!-- CONTACT -->
