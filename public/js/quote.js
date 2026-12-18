@@ -230,6 +230,19 @@
     btnSubmit.textContent = "Sending…";
   });
 
+  // Cancel: nothing is saved before "Send", so just leave (back to where they came from, else Products)
+  $("[data-cancel]").addEventListener("click", function () {
+    if (!window.confirm("Cancel your request? Your answers will not be sent.")) return;
+    var back = "/products";
+    try {
+      var ref = new URL(document.referrer);
+      if (ref.origin === location.origin && ref.pathname.indexOf("/quote") !== 0) back = ref.pathname + ref.search + ref.hash;
+    } catch (e) { /* no referrer */ }
+    form.dataset.sending = "1"; // stop any submit
+    form.reset();
+    location.href = back;
+  });
+
   // Enter in a field goes to the next step, not straight to sending
   form.addEventListener("keydown", function (ev) {
     if (ev.key === "Enter" && ev.target.tagName !== "TEXTAREA" && !btnNext.hidden) { ev.preventDefault(); btnNext.click(); }

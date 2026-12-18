@@ -388,3 +388,6 @@ summary:focus-visible {
 .sw-opts { grid-auto-columns: minmax(170px, 200px); justify-content: start; }
 .sw-lines, .sw-line, .sw-qform, .sw-opts { min-width: 0; }
 @media (max-width: 700px) { .sw-opts { grid-auto-columns: 64%; } }
+.sw-qcancel { text-align: center; margin: 14px 0 0; }
+.sw-qcancel button { background: none; border: 0; padding: 6px; color: var(--muted); font: 500 0.92rem var(--font); text-decoration: underline; cursor: pointer; }
+.sw-qcancel button:hover { color: #a11d1d; }

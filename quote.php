@@ -274,6 +274,7 @@ require __DIR__ . '/app/partials/header.php';
               <button type="button" class="sw-btn" data-next>Next &rarr;</button>
               <button type="submit" class="sw-btn" data-submit hidden>Send my request</button>
             </div>
+            <p class="sw-qcancel"><button type="button" data-cancel>Cancel request</button></p>
           </form>
           <noscript><p class="sw-error">This form needs JavaScript. Please call +260 971 260 061 or WhatsApp +260 765 651 728.</p></noscript>
 
