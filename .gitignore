@@ -18,3 +18,4 @@ malawi/app/config.php
 docs/plan/raw/**/*
 !docs/plan/raw/**/
 !docs/plan/raw/**/*.md
+__pycache__/
