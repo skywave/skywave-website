@@ -1051,3 +1051,5 @@ footer {
   .sw-hero.slider .slide.sw-slide-cover::before { background: linear-gradient(180deg, rgba(10, 33, 66, 0.35) 0%, rgba(10, 33, 66, 0.82) 45%, rgba(10, 33, 66, 0.95) 100%); }
 }
 .sw-hero.slider .slide.sw-slide-cover { height: clamp(620px, 88vh, 800px); padding: 130px 7% 70px; }
+@media (max-width: 900px) { .sw-hero.slider .slide2 .sw-hero-bg { object-position: 8% center !important; } }
+@media (min-width: 901px) { .sw-hero.slider .slide2.sw-slide-cover .left { max-width: 470px; } }

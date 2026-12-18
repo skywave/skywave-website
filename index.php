@@ -44,7 +44,7 @@ require __DIR__ . '/app/partials/header.php';
             <a class="sw-btn sw-btn--ghost" href="/products">See products</a>
           </div>
         </div>
-        <img class="sw-hero-bg" src="/public/images/home/hero-callcentre.webp" alt="" style="object-position:70% 20%">
+        <img class="sw-hero-bg" src="/public/images/home/hero-call.webp" alt="" style="object-position:70% 30%">
         </div>
 
         <div class="slide slide2 sw-slide-cover">
@@ -59,7 +59,7 @@ require __DIR__ . '/app/partials/header.php';
             <a class="sw-btn sw-btn--ghost" href="/products">See products</a>
           </div>
         </div>
-        <img class="sw-hero-bg" src="/public/images/home/hero-yeastar.webp" alt="" style="object-position:82% center" loading="lazy">
+        <img class="sw-hero-bg" src="/public/images/home/hero-wallboard.webp" alt="" style="object-position:95% center" loading="lazy">
         </div>
 
         <div class="slide slide3 sw-slide-cover">
