@@ -111,7 +111,6 @@ require __DIR__ . '/app/partials/header.php';
                 <a class="sw-btn" href="https://wa.me/260765651728?text=<?= $quoteText ?>" target="_blank" rel="noopener">Request a quote</a>
                 <a class="sw-btn sw-btn--alt" href="https://www.skywavetech.cloud/appointment" target="_blank" rel="noopener">Talk to Sales</a>
               </div>
-              <p class="sw-product__note">Supplied, installed and supported by our team in Zambia. No prices online: we quote for your setup.</p>
               <ul class="sw-product__links">
 <?php if ($p['datasheet']): ?>
                 <li><a href="<?= $e($p['datasheet']) ?>" target="_blank" rel="noopener">Datasheet (PDF, <?= $e($p['brand_name']) ?>)</a></li>
