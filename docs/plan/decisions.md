@@ -30,3 +30,13 @@ homepage look (18 Dec, user): wants more attractive images with people, like the
   people; keep the call-centre photo (hero1.jpg), drop the glass building.
 services/solutions images (18 Dec, user): need better pictures; use official software screenshots and
   installation photos from the brands (docs/plan/raw/services/).
+brands (18 Dec, user): Skywave does NOT sell Dell or HP; remove their logos from the Products page in v1.
+photos (18 Dec, user): no real photos of Skywave engineers are available; use official manufacturer imagery only.
+downloads (18 Dec, user): save tokens: use Python scripts (tools/downloads/) instead of agents where possible.
+  Fanvil's site (fanvil.com) was down for maintenance on 18 Dec: retry later.
+people photos (18 Dec, user): photos of teams/people at work do not have to come from manufacturers. Legal rule:
+  CC0 / public domain only, from StockSnap or Rawpixel public domain (no Flickr); record each source in
+  docs/plan/raw/people/SOURCES.md; before publishing, re-check the source page; no famous people, no visible
+  brand logos, nothing implying the people endorse Skywave. Manufacturer photos: product pages only; skip
+  partner-kit/stock images with unclear licences (e.g. Grandstream hero candidates).
+  This replaces the earlier "no stock images" rule for these pages; tell management in v2.
