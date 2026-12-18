@@ -52,14 +52,11 @@ require __DIR__ . '/app/partials/header.php';
         <div class="section-head">
           <h2>Our Product Range</h2>
           <p>Everything your business needs to make, route and manage calls, in the office or on the move.</p>
-          <p class="sw-showall"><a href="#all" class="sw-btn sw-btn--alt" data-show="all">Show all <?= count($products) ?> products</a></p>
         </div>
 
         <div class="fa-grid sw-grid-3">
           <article class="fa-card">
-            <div class="fa-icon">
-              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path stroke-linecap="round" d="M7 7.5h.01M7 16.5h.01"/></svg>
-            </div>
+            <a class="sw-cat-img" href="#pbx" data-show="pbx" tabindex="-1" aria-hidden="true"><img src="/public/images/products/yeastar/yeastar-p560-1.webp" alt="Yeastar P-Series phone system" width="1000" height="750" loading="lazy"></a>
             <h3>VoIP PBX</h3>
             <p>A modern, internet-based phone system that cuts costs and reduces your reliance on traditional phone lines.</p>
             <ul class="fa-features">
@@ -72,9 +69,7 @@ require __DIR__ . '/app/partials/header.php';
           </article>
 
           <article class="fa-card">
-            <div class="fa-icon">
-              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 14v-2a8 8 0 0116 0v2"/><rect x="2" y="14" width="5" height="6" rx="2"/><rect x="17" y="14" width="5" height="6" rx="2"/><path stroke-linecap="round" d="M20 20a3 3 0 01-3 3h-3"/></svg>
-            </div>
+            <a class="sw-cat-img" href="#call-center" data-show="call-center" tabindex="-1" aria-hidden="true"><img src="/public/images/products/sangoma/sangoma-hc120-1.webp" alt="Call centre headset" width="1000" height="750" loading="lazy"></a>
             <h3>Call Center Systems</h3>
             <p>Call center platforms that streamline customer interactions and help your agents handle high call volumes with ease.</p>
             <ul class="fa-features">
@@ -87,9 +82,7 @@ require __DIR__ . '/app/partials/header.php';
           </article>
 
           <article class="fa-card">
-            <div class="fa-icon">
-              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 16V4m0 0L3 8m4-4l4 4M17 8v12m0 0l4-4m-4 4l-4-4"/></svg>
-            </div>
+            <a class="sw-cat-img" href="#gateways" data-show="gateways" tabindex="-1" aria-hidden="true"><img src="/public/images/products/yeastar/yeastar-ta1600-1.webp" alt="Yeastar analog gateway" width="1000" height="750" loading="lazy"></a>
             <h3>Analog / GSM / ISDN Gateways</h3>
             <p>Bridge traditional telephony and modern IP communication by connecting legacy lines and mobile networks to your VoIP system.</p>
             <ul class="fa-features">
@@ -102,9 +95,7 @@ require __DIR__ . '/app/partials/header.php';
           </article>
 
           <article class="fa-card">
-            <div class="fa-icon">
-              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10l4.55-2.28A1 1 0 0121 8.62v6.76a1 1 0 01-1.45.9L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
-            </div>
+            <a class="sw-cat-img" href="#conferencing" data-show="conferencing" tabindex="-1" aria-hidden="true"><img src="/public/images/products/yealink/yealink-cp965-1.webp" alt="Yealink conference phone" width="1000" height="750" loading="lazy"></a>
             <h3>Video &amp; Audio Conferencing</h3>
             <p>Conferencing systems for clear, secure virtual meetings, presentations and training sessions from any location.</p>
             <ul class="fa-features">
@@ -117,9 +108,7 @@ require __DIR__ . '/app/partials/header.php';
           </article>
 
           <article class="fa-card">
-            <div class="fa-icon">
-              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
-            </div>
+            <a class="sw-cat-img" href="#ip-phones" data-show="ip-phones" tabindex="-1" aria-hidden="true"><img src="/public/images/products/yealink/yealink-t54w-1.webp" alt="Yealink IP desk phone" width="1000" height="750" loading="lazy"></a>
             <h3>IP Phones</h3>
             <p>Professional desk phones with high-definition voice that work seamlessly with your VoIP PBX.</p>
             <ul class="fa-features">
@@ -131,10 +120,11 @@ require __DIR__ . '/app/partials/header.php';
             <a href="#ip-phones" class="fa-card-link" data-show="ip-phones"><?= $cardCounts['ip-phones'] ?> products</a>
           </article>
         </div>
+        <p class="sw-showall"><a href="#all" class="sw-btn sw-btn--alt" data-show="all">Show all <?= count($products) ?> products &rarr;</a></p>
       </section>
 
       <!-- Catalogue: filled by category and brand (public/js/catalogue.js) -->
-      <section id="catalogue" class="sw-band sw-band--light" aria-labelledby="catalogue-title">
+      <section id="catalogue" class="sw-band sw-band--light" aria-labelledby="catalogue-title" hidden>
         <div class="sw-wrap">
           <div class="sw-head">
             <span class="sw-label">Our products</span>

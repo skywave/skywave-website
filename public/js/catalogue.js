@@ -29,6 +29,8 @@
   }
 
   function apply(view) {
+    section.hidden = !view; // the list stays hidden until a card or "Show all" is chosen
+    if (!view) return;
     var shown = 0;
     cards.forEach(function (card) {
       var ok = inCat(card, view.cat) && (!view.brand || card.dataset.brand === view.brand);
@@ -77,16 +79,16 @@
     }
     var tab = e.target.closest(".sw-tab[data-brand]");
     if (tab && section.contains(tab)) {
-      var current = parse(location.hash) || { cat: "all" };
+      var current = parse(location.hash) || { cat: "all", brand: "" };
       go({ cat: current.cat, brand: tab.dataset.brand }, false);
     }
   });
 
   window.addEventListener("popstate", function () {
-    apply(parse(location.hash) || { cat: "all", brand: "" });
+    apply(parse(location.hash));
   });
 
   var start = parse(location.hash);
-  apply(start || { cat: "all", brand: "" });
+  apply(start);
   if (start) section.scrollIntoView({ block: "start" });
 })();
