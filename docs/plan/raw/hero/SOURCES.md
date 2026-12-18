@@ -11,5 +11,6 @@
 
 | Site file | Image address | Note |
 |---|---|---|
-| public/images/home/hero-call.webp | https://www.yeastar.com/wp-content/uploads/2019/11/s-series-pbx-yeastar.png | mirrored so the text can sit on the left; no writing in the photo |
 | public/images/home/hero-wallboard.webp | https://www.yeastar.com/wp-content/uploads/2026/11/P-Series-V26.2-BETA-Banner-Web.jpg | Yeastar call-centre wallboard |
+
+| public/images/home/hero-office-team.webp | https://www.grandstream.com/hubfs/Partner_Marketing_Kit/UCM6300_Ecosystem_PMK/offices.jpg | Grandstream partner marketing kit (natural colours; replaced the blue-tinted Yeastar photo) |
