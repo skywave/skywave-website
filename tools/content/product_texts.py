@@ -1,0 +1,158 @@
+"""Short Skywave texts for every product: summary, 3 benefits, who it is for.
+Writes app/data/products/content.json (one small file). Facts come from the manufacturer
+descriptions in docs/plan/raw/<brand>/MODELS.md; no prices, no figures that are not there.
+Run: python3 tools/content/product_texts.py
+"""
+import json, pathlib
+
+# Repeated benefit lines
+SETUP = "Supplied, set up and supported by our team"
+PBX_OK = "Works with the Yeastar, Grandstream and Sangoma phone systems we install"
+HD = "Clear HD voice on every call"
+
+T = {
+ # ---- Yealink desk phones ----
+ "yealink-t30p": ("A simple, reliable desk phone for everyday calling.",
+   ["Easy to use with no training", "Low cost per desk", SETUP], "reception, shop floors and staff with light call volumes"),
+ "yealink-t31p": ("An entry-level desk phone with a large, backlit screen.",
+   ["Large screen that is easy to read", HD, "Low cost per desk"], "general office staff"),
+ "yealink-t31g": ("An entry-level desk phone with a fast Gigabit network port.",
+   ["Gigabit port: the PC plugs into the phone at full speed", "Large backlit screen", HD], "offices with Gigabit networks"),
+ "yealink-t31w": ("An entry-level desk phone with built-in Wi-Fi.",
+   ["Wi-Fi: no network cable needed at the desk", "Simple to use", HD], "desks where running a cable is hard"),
+ "yealink-t33g": ("An entry-level colour-screen phone with 4 lines and 5-way conference calls.",
+   ["4 lines on one phone", "Local conference calls with up to 5 people", "Colour screen"], "busy staff who handle several calls"),
+ "yealink-t34w": ("A colour-screen desk phone with built-in Wi-Fi.",
+   ["Wi-Fi: no network cable needed", "Colour screen", HD], "modern offices and flexible desks"),
+ "yealink-t42u": ("A feature-rich business phone for everyday office work.",
+   ["Plenty of line and speed-dial keys", HD, "USB port for a headset"], "office staff with regular call volumes"),
+ "yealink-t43u": ("A business phone with a 3.7\" backlit screen and Acoustic Shield noise reduction.",
+   ["Acoustic Shield cuts background noise", "Large 3.7\" screen", "USB port for a headset"], "open-plan offices"),
+ "yealink-t44u": ("A colour-screen business phone with extended features.",
+   ["Colour screen", HD, "USB port for a headset"], "office staff and team leads"),
+ "yealink-t44w": ("A colour-screen business phone with Wi-Fi and Bluetooth.",
+   ["Wi-Fi and Bluetooth built in", "Colour screen", "Use a wireless headset"], "staff who move around the desk"),
+ "yealink-t46u": ("A colour-screen executive phone built for heavy daily use.",
+   ["Large colour screen", "Many line and speed-dial keys", "USB port for a headset"], "managers and busy professionals"),
+ "yealink-t53w": ("A Prime Business Phone with an adjustable 3.7\" screen, Wi-Fi and Bluetooth.",
+   ["Screen tilts to a comfortable angle", "Wi-Fi and Bluetooth built in", HD], "professionals who live on the phone"),
+ "yealink-t54w": ("A Prime Business Phone with an adjustable 4.3\" colour screen.",
+   ["Screen tilts to a comfortable angle", "Wi-Fi and Bluetooth built in", HD], "executives and busy professionals"),
+ "yealink-t57w": ("A Prime Business Phone with an adjustable 7\" touch screen.",
+   ["Large touch screen, easy as a smartphone", "Wi-Fi and Bluetooth built in", HD], "executives and team leads"),
+ "yealink-t74u": ("A multifunctional business phone for executives and professionals.",
+   ["Built for heavy daily use", HD, SETUP], "executives and professionals"),
+ "yealink-t88w": ("A smart business phone with a touch screen for professionals.",
+   ["Touch screen, easy as a smartphone", "Wireless connections built in", HD], "executives and professionals"),
+ # ---- Yealink cordless and conference ----
+ "yealink-w73p": ("A cordless DECT phone: a slim handset and base with long battery life.",
+   ["Take calls anywhere in the building", "Long battery life", "Add more handsets as you grow"], "staff who move around: warehouses, shops, hotels"),
+ "yealink-w79p": ("A rugged cordless phone system for tough, noisy or dusty places.",
+   ["Ruggedised handsets built to survive drops and dust", "Up to 10 handsets on one base", "Stays stable in harsh locations"], "factories, warehouses, mines and farms"),
+ "yealink-cp925": ("A touch-screen HD conference phone for small and medium meeting rooms.",
+   ["Everyone in the room is heard clearly", "Simple touch controls", "Fits on any meeting table"], "small and medium meeting rooms"),
+ "yealink-cp965": ("A flagship Android conference phone for medium and large rooms.",
+   ["Strong voice pickup for big rooms", "Easy touch controls", "Flagship audio quality"], "boardrooms and large meeting rooms"),
+ # ---- Yeastar PBX ----
+ "yeastar-p520": ("A phone system for up to 20 users and 10 calls at once.",
+   ["All your calls, extensions and voicemail in one box", "Call centre features in the same system", SETUP], "small offices and branches"),
+ "yeastar-p550": ("A phone system for up to 50 users and 25 calls at once.",
+   ["Calls, mobile app and call centre in one platform", "Grows with your team", SETUP], "growing small businesses"),
+ "yeastar-p560": ("A phone system for 100 users (up to 200) and 30 to 60 calls at once.",
+   ["Calls, mobile app and call centre in one platform", "Room to grow to 200 users", SETUP], "mid-sized businesses"),
+ "yeastar-p570": ("A phone system for 300 users (up to 500) and 60 to 120 calls at once.",
+   ["Calls, mobile app and call centre in one platform", "Room to grow to 500 users", SETUP], "large offices and multi-site companies"),
+ "yeastar-s20": ("A compact phone system for small businesses, with traditional, VoIP and mobile lines.",
+   ["Connect phone lines, internet lines and SIM cards", "Small and quiet", SETUP], "small offices"),
+ "yeastar-s50": ("A compact, full-featured phone system for up to 50 users.",
+   ["Supports ISDN, analog and GSM lines", "Complete PBX features", SETUP], "small businesses up to 50 staff"),
+ "yeastar-s412": ("A modular phone system that mixes analog and VoIP for small businesses.",
+   ["Keep your analog phones and lines", "Add modules as you need them", SETUP], "small businesses moving from analog"),
+ # ---- Yeastar gateways ----
+ "yeastar-ta400": ("A 4-port gateway that connects analog phones and fax to your VoIP system.",
+   ["Keep your existing analog phones", "Fax machines keep working", PBX_OK], "small offices with analog phones"),
+ "yeastar-ta1600": ("A 16-port gateway that connects analog phones to your VoIP system.",
+   ["Connect many analog phones at once", "Keep your existing handsets", PBX_OK], "offices and hotels with many analog phones"),
+ "yeastar-ta2400": ("A 24-port gateway that bridges analog phones and VoIP.",
+   ["High port count for large sites", "Keep your existing handsets", PBX_OK], "hotels, schools and large sites"),
+ "yeastar-ta810": ("A gateway that connects analog phone lines (FXO) to your IP phone system.",
+   ["Keep your existing phone lines", "Use them on your new IP PBX", PBX_OK], "businesses keeping their landlines"),
+ "yeastar-tg200": ("A 2-SIM gateway that connects 3G or 4G mobile lines to your phone system.",
+   ["Use mobile SIMs as phone lines", "Cheaper calls to mobile numbers", "Backup if the landline fails"], "small offices"),
+ "yeastar-tg400": ("A 4-SIM gateway that connects 3G or 4G mobile lines to your phone system.",
+   ["Use mobile SIMs as phone lines", "Cheaper calls to mobile numbers", "Backup if the landline fails"], "medium offices"),
+ "yeastar-tg1600": ("A 16-SIM gateway that connects 3G or 4G mobile lines to your phone system.",
+   ["Many mobile lines in one box", "Cheaper calls to mobile numbers", "Ideal for busy call centres"], "call centres and large offices"),
+ "yeastar-te200": ("A gateway that connects E1/T1 (PRI) digital lines to your IP phone system.",
+   ["Keep your digital trunk lines", "Many calls over one line", PBX_OK], "larger businesses with PRI lines"),
+ "yeastar-tb400": ("A gateway that connects ISDN BRI lines to your IP phone system.",
+   ["Keep your ISDN lines", "Use them on your new IP PBX", PBX_OK], "businesses with ISDN BRI lines"),
+ # ---- Grandstream ----
+ "grandstream-ucm6300": ("A scalable phone and collaboration system for growing businesses.",
+   ["Calls, meetings and mobile app in one system", "Scales as you grow", SETUP], "small to large businesses"),
+ "grandstream-ucm6300-audio": ("A unified communications system focused on voice, mobility and security.",
+   ["Calls and mobile app in one system", "Strong security tools", SETUP], "businesses that mainly need voice"),
+ "grandstream-grp2603p": ("A simple 3-line phone, easy to roll out in large numbers.",
+   ["Zero-touch setup for many desks", "Easy to manage centrally", "Low cost per desk"], "large roll-outs and general staff"),
+ "grandstream-grp2614": ("A professional 4-line phone, easy to roll out in large numbers.",
+   ["Zero-touch setup for many desks", "4 lines", HD], "office staff in larger companies"),
+ "grandstream-grp2616": ("A professional 6-line phone for busy users.",
+   ["Zero-touch setup for many desks", "6 lines", HD], "team leads and busy users"),
+ "grandstream-gxp1630": ("An easy, basic phone for low to medium call volumes.",
+   ["Simple to use", "Essential call features", "Low cost per desk"], "general staff"),
+ "grandstream-gxp2170": ("A high-end phone for users who handle many calls.",
+   ["Advanced call control", "Built for high call volumes", HD], "receptionists and busy users"),
+ "grandstream-gxv3480": ("An Android video phone with 16 lines and video meetings.",
+   ["Video calls from the desk", "Works with many meeting platforms", "16 lines"], "managers and remote teams"),
+ "grandstream-dp750": ("A DECT base station for up to 5 cordless handsets.",
+   ["Move around while on calls", "Up to 5 handsets on one base", PBX_OK], "small offices and shops"),
+ "grandstream-wp826": ("A Wi-Fi 6 cordless phone with 12 hours of talk time.",
+   ["Works anywhere your Wi-Fi reaches", "12-hour talk time", "Roams between access points"], "staff on the move"),
+ "grandstream-gac2570": ("A full-duplex conference phone for meeting rooms and boardrooms.",
+   ["Natural two-way conversation", "Clear voice for the whole room", "Simple to use"], "meeting rooms and boardrooms"),
+ "grandstream-gvc3220": ("A high-end video conferencing system for meeting rooms.",
+   ["Immersive video meetings", "Better teamwork across sites", SETUP], "boardrooms and multi-site teams"),
+ "grandstream-gxw4200": ("A high-density gateway that connects many analog phones to VoIP.",
+   ["Many analog phones in one box", "Keep your existing handsets", PBX_OK], "hotels, schools and large sites"),
+ "grandstream-ht812v2": ("A 2-port adapter that connects analog phones or fax to VoIP.",
+   ["Reuse old phones and fax machines", "Built-in Gigabit router", "Small and low cost"], "small offices and home workers"),
+ "grandstream-guv3000": ("HD USB headsets for computers, laptops and IP phones.",
+   ["Clear sound in noisy rooms", "Plug in by USB", "Comfortable for long shifts"], "call centre agents and office staff"),
+ # ---- Sangoma ----
+ "sangoma-pbxact-25": ("A phone system for up to 25 extensions and 15 calls at once.",
+   ["All PBX features in one box", "Sized for small businesses", SETUP], "small businesses"),
+ "sangoma-pbxact-100": ("A phone system for up to 100 extensions and 60 calls at once.",
+   ["Full PBX features", "Good for branch offices", SETUP], "mid-sized businesses and branches"),
+ "sangoma-e510": ("A Switchvox phone system appliance for up to 150 phones and 50 calls at once.",
+   ["Easy to manage", "Room for 150 phones", SETUP], "small and growing businesses"),
+ "sangoma-starbox-2500": ("A phone system for up to 250 phones and 50 calls at once.",
+   ["Room for 250 phones", "Paging groups for announcements", SETUP], "medium businesses"),
+ "sangoma-p315": ("An affordable desk phone with Gigabit ports.",
+   ["Gigabit: the PC plugs into the phone at full speed", "Low cost per desk", HD], "general office staff"),
+ "sangoma-p325": ("A desk phone with 6 line keys and a paging key.",
+   ["Lots of speed-dial and busy-lamp keys", "One-touch paging", HD], "office staff and reception"),
+ "sangoma-p330": ("A mid-range phone with 12 line keys, Wi-Fi and Bluetooth.",
+   ["Wi-Fi and Bluetooth built in", "12 line keys", "Add a key expansion module"], "receptionists and team leads"),
+ "sangoma-p370": ("A premium phone with a 7\" touch screen, Wi-Fi and Bluetooth.",
+   ["Large touch screen", "Wi-Fi and Bluetooth built in", HD], "executives and managers"),
+ "sangoma-h20": ("A wireless headset that connects to your computer by USB.",
+   ["Move around while on calls", "Works with desktop softphones", "Plug and play"], "call centre agents"),
+ "sangoma-hc120": ("A two-ear wired headset with touch controls and on-call lights.",
+   ["On-call light stops interruptions", "Touch controls and mute", "Comfortable for long shifts"], "call centre agents"),
+ "sangoma-vega-60g": ("An analog gateway that links VoIP with ordinary phone lines.",
+   ["No change to your wiring", "Fax support (T.38)", "Encrypted calls (TLS and SRTP)"], "businesses keeping analog lines"),
+ "sangoma-vega-100g": ("A digital gateway for one E1/T1 line with up to 30 calls at once.",
+   ["Up to 30 calls at once", "Keep your digital lines", PBX_OK], "larger businesses with PRI lines"),
+ "sangoma-vega-400g": ("A gateway that links PRI or BRI lines to IP, with bypass for failover.",
+   ["Calls keep working if the system fails", "Keep your existing lines", PBX_OK], "businesses that cannot afford downtime"),
+}
+
+root = pathlib.Path(__file__).resolve().parents[2]
+slugs = [p["slug"] for b in ("yealink", "yeastar", "grandstream", "sangoma")
+         for p in json.loads((root / f"app/data/products/{b}.json").read_text())]
+missing = [s for s in slugs if s not in T]
+extra = [s for s in T if s not in slugs]
+assert not missing and not extra, (missing, extra)
+out = {s: {"summary": T[s][0], "benefits": T[s][1], "for": T[s][2]} for s in slugs}
+(root / "app/data/products/content.json").write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n")
+print(len(out), "products written")

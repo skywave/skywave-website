@@ -43,6 +43,14 @@ function sw_products(): array
             $all[$p['slug']] = $p;
         }
     }
+    // Skywave's own short texts (summary, benefits, who it is for): tools/content/product_texts.py
+    $textFile = __DIR__ . '/../data/products/content.json';
+    $texts = is_file($textFile) ? (json_decode((string) file_get_contents($textFile), true) ?: []) : [];
+    foreach ($texts as $slug => $t) {
+        if (isset($all[$slug])) {
+            $all[$slug] = array_merge($all[$slug], $t);
+        }
+    }
     return $all;
 }
 

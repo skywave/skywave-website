@@ -2,7 +2,7 @@
 /**
  * Product page: /products/<slug> (route in .htaccess and router.php gives $_GET['slug']).
  * First version (task 1.10): gallery, summary, quote and WhatsApp buttons, official datasheet, related models.
- * Benefits, "who it is for" and specifications come from app/data/products/content/<slug>.json when it exists.
+ * Summary, benefits and "Good for" come from app/data/products/content.json (merged in app/lib/products.php).
  */
 require_once __DIR__ . '/app/lib/products.php';
 
@@ -24,11 +24,6 @@ if (!$p) {
     exit;
 }
 
-$content = [];
-$contentFile = __DIR__ . "/app/data/products/content/{$p['slug']}.json";
-if (is_file($contentFile)) {
-    $content = json_decode((string) file_get_contents($contentFile), true) ?: [];
-}
 $e = fn($v) => htmlspecialchars((string) $v, ENT_QUOTES, 'UTF-8');
 $full = $p['brand_name'] . ' ' . $p['name'];
 $typeNames = ['pbx' => 'Phone system (IP PBX)', 'gateway' => 'VoIP gateway', 'conference' => 'Conferencing',
@@ -101,16 +96,16 @@ require __DIR__ . '/app/partials/header.php';
             <div class="sw-product__info">
               <span class="sw-card__brand"><?= $e($p['brand_name']) ?> · <?= $e($typeNames[$p['type']] ?? '') ?></span>
               <h1><?= $e($full) ?></h1>
-              <p class="sw-product__summary"><?= $e($content['summary'] ?? $p['summary']) ?></p>
-<?php if (!empty($content['benefits'])): ?>
+              <p class="sw-product__summary"><?= $e($p['summary']) ?></p>
+<?php if (!empty($p['benefits'])): ?>
               <ul class="sw-product__benefits">
-<?php foreach ($content['benefits'] as $b): ?>
+<?php foreach ($p['benefits'] as $b): ?>
                 <li><?= $e($b) ?></li>
 <?php endforeach; ?>
               </ul>
 <?php endif; ?>
-<?php if (!empty($content['for'])): ?>
-              <p class="sw-product__for"><strong>Good for:</strong> <?= $e($content['for']) ?></p>
+<?php if (!empty($p['for'])): ?>
+              <p class="sw-product__for"><strong>Good for:</strong> <?= $e(ucfirst($p['for'])) ?>.</p>
 <?php endif; ?>
               <div class="sw-product__ctas">
                 <a class="sw-btn" href="https://wa.me/260765651728?text=<?= $quoteText ?>" target="_blank" rel="noopener">Request a quote</a>
@@ -128,18 +123,6 @@ require __DIR__ . '/app/partials/header.php';
         </div>
       </section>
 
-<?php if (!empty($content['specs'])): ?>
-      <section class="sw-band sw-band--white">
-        <div class="sw-wrap">
-          <div class="sw-head"><h2>Key specifications</h2></div>
-          <dl class="sw-specs">
-<?php foreach ($content['specs'] as $label => $value): ?>
-            <div><dt><?= $e($label) ?></dt><dd><?= $e($value) ?></dd></div>
-<?php endforeach; ?>
-          </dl>
-        </div>
-      </section>
-<?php endif; ?>
 
 <?php if ($related): ?>
       <section class="sw-band sw-band--light">
