@@ -926,3 +926,44 @@ footer {
   .sw-hero-photo { aspect-ratio: 16 / 10; }
   .sw-hero.slider .slider-controls { display: none; }
 }
+
+/* What We Do Best as X2-style rows: big photo on one side, text on the other, alternating */
+#offerings .cards { display: flex; flex-direction: column; gap: 72px; max-width: 1180px; margin: 0 auto; }
+#offerings .card {
+  display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 56px; align-items: center;
+  padding: 0; background: none; box-shadow: none; overflow: visible; border-radius: 0;
+}
+#offerings .card .sw-card-photo {
+  grid-row: 1 / span 3; grid-column: 1; width: 100%; aspect-ratio: 4 / 3; object-fit: cover;
+  border-radius: 20px; box-shadow: 0 22px 50px rgba(22, 59, 108, 0.18);
+}
+#offerings .card h3, #offerings .card p, #offerings .card .sw-btn { grid-column: 2; padding: 0; margin-left: 0; margin-right: 0; }
+#offerings .card h3 { font-size: clamp(1.6rem, 2.6vw, 2.2rem); line-height: 1.2; margin: 0; align-self: end; }
+#offerings .card p { font-size: 1.1rem; line-height: 1.7; margin: 0; }
+#offerings .card .sw-btn { align-self: start; justify-self: start; margin: 0; }
+#offerings .card:nth-child(even) { grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); }
+#offerings .card:nth-child(even) .sw-card-photo { grid-column: 2; }
+#offerings .card:nth-child(even) h3, #offerings .card:nth-child(even) p, #offerings .card:nth-child(even) .sw-btn { grid-column: 1; }
+#offerings .card { row-gap: 18px; }
+
+/* Bigger banner photo */
+.sw-hero.slider .slide { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.2fr); min-height: 640px; gap: 48px; padding-left: 6%; padding-right: 6%; }
+.sw-hero-photo { aspect-ratio: 4 / 3; }
+
+@media (max-width: 900px) {
+  #offerings .cards { gap: 48px; }
+  #offerings .card, #offerings .card:nth-child(even) { grid-template-columns: 1fr; gap: 14px; }
+  #offerings .card .sw-card-photo, #offerings .card:nth-child(even) .sw-card-photo { grid-row: auto; grid-column: 1; aspect-ratio: 16 / 10; }
+  #offerings .card h3, #offerings .card p, #offerings .card .sw-btn,
+  #offerings .card:nth-child(even) h3, #offerings .card:nth-child(even) p, #offerings .card:nth-child(even) .sw-btn { grid-column: 1; }
+  .sw-hero.slider .slide { grid-template-columns: 1fr; min-height: 0; }
+  .sw-hero-photo { aspect-ratio: 16 / 10; }
+}
+#offerings .card .sw-btn { padding: 10px 18px; }
+@media (min-width: 901px) {
+  #offerings .card, #offerings .card:nth-child(even) { grid-template-rows: 1fr auto auto auto 1fr; row-gap: 16px; }
+  #offerings .card .sw-card-photo { grid-row: 1 / 6; }
+  #offerings .card h3 { grid-row: 2; align-self: auto; }
+  #offerings .card p { grid-row: 3; }
+  #offerings .card .sw-btn { grid-row: 4; margin-top: 8px; }
+}
