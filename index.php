@@ -1,64 +1,25 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Skywave — Making Business Communication Simple, Easy, Relevant</title>
-  <meta name="description" content="Skywave Technologies provides reliable, secure, and scalable business communication solutions — from VoIP to contact center systems.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="public/css/index.css" type="text/css" media="all">
-    <link rel="icon" type="image/png" href="public/images/logo/favicon.png">
-    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<?php
+$title = 'Skywave — Making Business Communication Simple, Easy, Relevant';
+$description = 'Skywave Technologies provides reliable, secure, and scalable business communication solutions — from VoIP to contact center systems.';
+$canonical = '/';
+$css = [
+    '/public/css/index.css',
+];
+$schema = [
+    [
+        '@context' => 'https://schema.org',
+        '@type' => 'HomePage',
+        'name' => 'Welcome to Skywave Technologies',
+        'url' => 'https://skywavetech.co.zm/',
+    ],
+];
+$js = [
+    '/public/js/index.js',
+];
+require __DIR__ . '/app/partials/head.php';
+require __DIR__ . '/app/partials/header.php';
+?>
 
-    
-    <!-- Organization Schema -->
-    <script type="application/ld+json">
-        {
-            "@context": "https://schema.org",
-            "@type": "Company",
-            "name": "Skywave Technologies",
-            "url": "https://skywavetech.co.zm",
-            "logo": "https://skywavetech.co.zm/public/images/logo/skywave-tech-logo.webp",
-            "sameAs": [
-                "https://www.facebook.com/profile.php?id="
-            ]
-        }
-    </script>
-
-    <!-- HomePage Schema -->
-    <script type="application/ld+json">
-        {
-            "@context": "https://schema.org",
-            "@type": "HomePage",
-            "name": "Welcome to Skywave Technologies",
-            "url": "https://skywavetech.co.zm/"
-        }
-    </script>
-</head>
-
-<body>
-    <!-- Navbar -->
-    <header id="navbar">
-        <div class="logo">
-        <img src="public/images/logo/skywave-tech-logo.webp" alt="Skywave Technologies">
-        </div>
-        <nav id="navMenu">
-        <a href="index">Home</a>
-        <a href="about">About</a>
-        <a href="products">Products</a>
-        <a href="solutions">Solutions</a>
-        <a href="services">Services</a>
-        <a href="index#why">Why Us</a>
-        <a href="https://www.skywavetech.cloud/blog/our-blog-1">Resources</a>
-        </nav>
-        <button class="hamburger" id="menuBtn">
-        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
-        </svg>
-        </button>
-    </header>
   
     <!-- SLIDING HERO -->
     <section class="sw-hero slider" id="hero">
@@ -128,7 +89,7 @@
           We specialise in VoIP deployments, contact center solutions, and managed communication services 
           that help businesses communicate reliably and reduce costs.
         </p>
-        <a class="btn alt" href="about.php">Know More</a>
+        <a class="btn alt" href="/about.php">Know More</a>
       </div>
     </section>
 
@@ -142,19 +103,19 @@
         <div class="card">
           <h3>Products</h3>
           <p>Hardware & software products including IP PBX, gateways, and endpoints from trusted brands.</p>
-          <a class="btn alt" href="products">View Products</a>
+          <a class="btn alt" href="/products">View Products</a>
         </div>
 
         <div class="card">
           <h3>Services</h3>
           <p>Installation, integration, and managed VoIP services tailored to your business.</p>
-          <a class="btn alt" href="services">Explore Services</a>
+          <a class="btn alt" href="/services">Explore Services</a>
         </div>
 
         <div class="card">
           <h3>Solutions</h3>
           <p>Contact center, call routing, and unified communication systems for customer-focused businesses.</p>
-          <a class="btn alt" href="solutions">See Solutions</a>
+          <a class="btn alt" href="/solutions">See Solutions</a>
         </div>
       </div>
     </section>
@@ -223,71 +184,71 @@
   <div class="logos-slider">
     <div class="logos-row">
 
-      <img class="large-logo" src="public/images/logo/customers/proflight_zambia.jpeg" alt="Proflight Zambia">
-      <img src="public/images/logo/customers/salor_panda.jpeg" alt="Solar Panda">
-      <img src="public/images/logo/customers/ihm.png" alt="IHM">
-      <img class="large-logo" src="public/images/logo/customers/jlr.png" alt="JLR">
-      <img class="large-logo" src="public/images/logo/customers/afriseed.jpg" alt="Afriseed">
-      <img class="large-logo" src="public/images/logo/customers/alpha direct.png" alt="Alpha Direct">
-      <img class="large-logo" src="public/images/logo/customers/cgc.png" alt="Consolidated Gold Company of Zambia">
-      <img src="public/images/logo/customers/continuum.png" alt="Continuum">
-      <img class="large-logo" src="public/images/logo/customers/tiz.png" alt="TIZ">
-      <img class="large-logo" src="public/images/logo/customers/Infratel_email_logo.png" alt="Infratel">
-      <img class="large-logo2" src="public/images/logo/customers/canterbury.png" alt="Canterbury">
-      <img src="public/images/logo/customers/yango.jpg" alt="Yango">
-      <img class="large-logo" src="public/images/logo/customers/wg.webp" alt="Wonderfulgroup">
-      <img class="large-logo2" src="public/images/logo/customers/chaminuka.jpg" alt="Chaminuka">
-      <img class="large-logo" src="public/images/logo/customers/Kwacha Loans Limited.png" alt="Kwacha Loans Limited">
-      <img class="large-logo2" src="public/images/logo/customers/fremlex.jpg" alt="FREMLEX">
-      <img class="large-logo2" src="public/images/logo/customers/amz.jpg" alt="AMZ">
-      <img class="large-logo2" src="public/images/logo/customers/ecobank.jpg" alt="EcoBank">
-      <img class="large-logo2" src="public/images/logo/customers/vitalite.jpg" alt="Vitalite">
-      <img class="large-logo2" src="public/images/logo/customers/general.jpg" alt="general">
-      <img class="large-logo2" src="public/images/logo/customers/cfu.png" alt="cfu">
-      <img class="large-logo2" src="public/images/logo/customers/titan.png" alt="Titan">
-      <img class="large-logo2" src="public/images/logo/customers/nico.webp" alt="NICO">
-      <img class="large-logo2" src="public/images/logo/customers/simba.jpg" alt="SIMBA">
-      <img class="large-logo2" src="public/images/logo/customers/dlp.jpg" alt="DLP">
-      <img class="large-logo2" src="public/images/logo/customers/status.png" alt="STATUS">
-      <img class="large-logo2" src="public/images/logo/customers/Pioneer.jpg" alt="PIONEER">
-      <img class="large-logo" src="public/images/logo/customers/lolc.jpg" alt="LOLC">
-      <img class="large-logo2" src="public/images/logo/customers/sda.png" alt="SDA">
-      <img class="large-logo" src="public/images/logo/customers/shreeji.png" alt="SHREEJI">
-      <img class="large-logo2" src="public/images/logo/customers/uniflex.png" alt="UNIFLEX">
+      <img class="large-logo" src="/public/images/logo/customers/proflight_zambia.jpeg" alt="Proflight Zambia">
+      <img src="/public/images/logo/customers/salor_panda.jpeg" alt="Solar Panda">
+      <img src="/public/images/logo/customers/ihm.png" alt="IHM">
+      <img class="large-logo" src="/public/images/logo/customers/jlr.png" alt="JLR">
+      <img class="large-logo" src="/public/images/logo/customers/afriseed.jpg" alt="Afriseed">
+      <img class="large-logo" src="/public/images/logo/customers/alpha direct.png" alt="Alpha Direct">
+      <img class="large-logo" src="/public/images/logo/customers/cgc.png" alt="Consolidated Gold Company of Zambia">
+      <img src="/public/images/logo/customers/continuum.png" alt="Continuum">
+      <img class="large-logo" src="/public/images/logo/customers/tiz.png" alt="TIZ">
+      <img class="large-logo" src="/public/images/logo/customers/Infratel_email_logo.png" alt="Infratel">
+      <img class="large-logo2" src="/public/images/logo/customers/canterbury.png" alt="Canterbury">
+      <img src="/public/images/logo/customers/yango.jpg" alt="Yango">
+      <img class="large-logo" src="/public/images/logo/customers/wg.webp" alt="Wonderfulgroup">
+      <img class="large-logo2" src="/public/images/logo/customers/chaminuka.jpg" alt="Chaminuka">
+      <img class="large-logo" src="/public/images/logo/customers/Kwacha Loans Limited.png" alt="Kwacha Loans Limited">
+      <img class="large-logo2" src="/public/images/logo/customers/fremlex.jpg" alt="FREMLEX">
+      <img class="large-logo2" src="/public/images/logo/customers/amz.jpg" alt="AMZ">
+      <img class="large-logo2" src="/public/images/logo/customers/ecobank.jpg" alt="EcoBank">
+      <img class="large-logo2" src="/public/images/logo/customers/vitalite.jpg" alt="Vitalite">
+      <img class="large-logo2" src="/public/images/logo/customers/general.jpg" alt="general">
+      <img class="large-logo2" src="/public/images/logo/customers/cfu.png" alt="cfu">
+      <img class="large-logo2" src="/public/images/logo/customers/titan.png" alt="Titan">
+      <img class="large-logo2" src="/public/images/logo/customers/nico.webp" alt="NICO">
+      <img class="large-logo2" src="/public/images/logo/customers/simba.jpg" alt="SIMBA">
+      <img class="large-logo2" src="/public/images/logo/customers/dlp.jpg" alt="DLP">
+      <img class="large-logo2" src="/public/images/logo/customers/status.png" alt="STATUS">
+      <img class="large-logo2" src="/public/images/logo/customers/Pioneer.jpg" alt="PIONEER">
+      <img class="large-logo" src="/public/images/logo/customers/lolc.jpg" alt="LOLC">
+      <img class="large-logo2" src="/public/images/logo/customers/sda.png" alt="SDA">
+      <img class="large-logo" src="/public/images/logo/customers/shreeji.png" alt="SHREEJI">
+      <img class="large-logo2" src="/public/images/logo/customers/uniflex.png" alt="UNIFLEX">
       
 
       <!-- duplicate logos for smooth looping -->
-      <img class="large-logo" src="public/images/logo/customers/proflight_zambia.jpeg" alt="Proflight Zambia">
-      <img src="public/images/logo/customers/salor_panda.jpeg" alt="Solar Panda">
-      <img src="public/images/logo/customers/ihm.png" alt="IHM">
-      <img class="large-logo" src="public/images/logo/customers/jlr.png" alt="JLR">
-      <img class="large-logo" src="public/images/logo/customers/afriseed.jpg" alt="Afriseed">
-      <img class="large-logo" src="public/images/logo/customers/alpha direct.png" alt="Alpha Direct">
-      <img class="large-logo" src="public/images/logo/customers/cgc.png" alt="Consolidated Gold Company of Zambia">
-      <img src="public/images/logo/customers/continuum.png" alt="Continuum">
-      <img class="large-logo" src="public/images/logo/customers/tiz.png" alt="TIZ">
-      <img class="large-logo" src="public/images/logo/customers/Infratel_email_logo.png" alt="Infratel">
-      <img class="large-logo2" src="public/images/logo/customers/canterbury.png" alt="Canterbury">
-      <img src="public/images/logo/customers/yango.jpg" alt="Yango">
-      <img class="large-logo" src="public/images/logo/customers/wg.webp" alt="Wonderfulgroup">
-      <img class="large-logo2" src="public/images/logo/customers/chaminuka.jpg" alt="Chaminuka">
-      <img class="large-logo" src="public/images/logo/customers/Kwacha Loans Limited.png" alt="Kwacha Loans Limited">
-      <img class="large-logo2" src="public/images/logo/customers/fremlex.jpg" alt="FREMLEX">
-      <img class="large-logo2" src="public/images/logo/customers/amz.jpg" alt="AMZ">
-      <img class="large-logo2" src="public/images/logo/customers/ecobank.jpg" alt="EcoBank">
-      <img class="large-logo2" src="public/images/logo/customers/vitalite.jpg" alt="Vitalite">
-      <img class="large-logo2" src="public/images/logo/customers/general.jpg" alt="general">
-      <img class="large-logo2" src="public/images/logo/customers/cfu.png" alt="cfu">
-      <img class="large-logo2" src="public/images/logo/customers/titan.png" alt="Titan">
-      <img class="large-logo2" src="public/images/logo/customers/nico.webp" alt="NICO">
-      <img class="large-logo2" src="public/images/logo/customers/simba.jpg" alt="SIMBA">
-      <img class="large-logo2" src="public/images/logo/customers/dlp.jpg" alt="DLP">
-      <img class="large-logo2" src="public/images/logo/customers/status.png" alt="STATUS">
-      <img class="large-logo2" src="public/images/logo/customers/Pioneer.jpg" alt="PIONEER">
-      <img class="large-logo" src="public/images/logo/customers/lolc.jpg" alt="LOLC">
-      <img class="large-logo2" src="public/images/logo/customers/sda.png" alt="SDA">
-      <img class="large-logo" src="public/images/logo/customers/shreeji.png" alt="SHREEJI">
-      <img class="large-logo2" src="public/images/logo/customers/uniflex.png" alt="UNIFLEX">
+      <img class="large-logo" src="/public/images/logo/customers/proflight_zambia.jpeg" alt="Proflight Zambia">
+      <img src="/public/images/logo/customers/salor_panda.jpeg" alt="Solar Panda">
+      <img src="/public/images/logo/customers/ihm.png" alt="IHM">
+      <img class="large-logo" src="/public/images/logo/customers/jlr.png" alt="JLR">
+      <img class="large-logo" src="/public/images/logo/customers/afriseed.jpg" alt="Afriseed">
+      <img class="large-logo" src="/public/images/logo/customers/alpha direct.png" alt="Alpha Direct">
+      <img class="large-logo" src="/public/images/logo/customers/cgc.png" alt="Consolidated Gold Company of Zambia">
+      <img src="/public/images/logo/customers/continuum.png" alt="Continuum">
+      <img class="large-logo" src="/public/images/logo/customers/tiz.png" alt="TIZ">
+      <img class="large-logo" src="/public/images/logo/customers/Infratel_email_logo.png" alt="Infratel">
+      <img class="large-logo2" src="/public/images/logo/customers/canterbury.png" alt="Canterbury">
+      <img src="/public/images/logo/customers/yango.jpg" alt="Yango">
+      <img class="large-logo" src="/public/images/logo/customers/wg.webp" alt="Wonderfulgroup">
+      <img class="large-logo2" src="/public/images/logo/customers/chaminuka.jpg" alt="Chaminuka">
+      <img class="large-logo" src="/public/images/logo/customers/Kwacha Loans Limited.png" alt="Kwacha Loans Limited">
+      <img class="large-logo2" src="/public/images/logo/customers/fremlex.jpg" alt="FREMLEX">
+      <img class="large-logo2" src="/public/images/logo/customers/amz.jpg" alt="AMZ">
+      <img class="large-logo2" src="/public/images/logo/customers/ecobank.jpg" alt="EcoBank">
+      <img class="large-logo2" src="/public/images/logo/customers/vitalite.jpg" alt="Vitalite">
+      <img class="large-logo2" src="/public/images/logo/customers/general.jpg" alt="general">
+      <img class="large-logo2" src="/public/images/logo/customers/cfu.png" alt="cfu">
+      <img class="large-logo2" src="/public/images/logo/customers/titan.png" alt="Titan">
+      <img class="large-logo2" src="/public/images/logo/customers/nico.webp" alt="NICO">
+      <img class="large-logo2" src="/public/images/logo/customers/simba.jpg" alt="SIMBA">
+      <img class="large-logo2" src="/public/images/logo/customers/dlp.jpg" alt="DLP">
+      <img class="large-logo2" src="/public/images/logo/customers/status.png" alt="STATUS">
+      <img class="large-logo2" src="/public/images/logo/customers/Pioneer.jpg" alt="PIONEER">
+      <img class="large-logo" src="/public/images/logo/customers/lolc.jpg" alt="LOLC">
+      <img class="large-logo2" src="/public/images/logo/customers/sda.png" alt="SDA">
+      <img class="large-logo" src="/public/images/logo/customers/shreeji.png" alt="SHREEJI">
+      <img class="large-logo2" src="/public/images/logo/customers/uniflex.png" alt="UNIFLEX">
       
 
     </div>
@@ -331,61 +292,61 @@
       <div class="logos-slider">
         <div class="logos-row">
           <div class="card">
-              <img src="public/images/brands/Fanvil.jpeg" alt="Fanvil">
+              <img src="/public/images/brands/Fanvil.jpeg" alt="Fanvil">
             <p>Authorized Solution Partner</p>
           </div>
           <div class="card">
-              <img src="public/images/brands/yealink.png" alt="Yealink">
+              <img src="/public/images/brands/yealink.png" alt="Yealink">
             <p>Partner</p>
           </div>
           <div class="card">
-              <img src="public/images/brands/grand.png" alt="Grandstream">
+              <img src="/public/images/brands/grand.png" alt="Grandstream">
             <p>Partner</p>
           </div>
           <div class="card">
-              <img src="public/images/brands/sang.png" alt="Sangoma">
+              <img src="/public/images/brands/sang.png" alt="Sangoma">
             <p>Partner</p>
           </div>
           <div class="card">
-            <img src="public/images/brands/yeast.png" alt="Yeastar Partner">
+            <img src="/public/images/brands/yeast.png" alt="Yeastar Partner">
             <p>Authorized Distributor</p>
           </div>
           <div class="card">
-            <img src="public/images/brands/dell-logo.jpg" alt="Dell">
+            <img src="/public/images/brands/dell-logo.jpg" alt="Dell">
             <p>Partner</p>
           </div>
           <div class="card">
-            <img src="public/images/brands/hp-logo.png" alt="HP">
+            <img src="/public/images/brands/hp-logo.png" alt="HP">
             <p>Partner</p>
           </div>
 
           <!-- duplicate set for smooth infinite loop -->
           <div class="card">
-              <img src="public/images/brands/Fanvil.jpeg" alt="Fanvil">
+              <img src="/public/images/brands/Fanvil.jpeg" alt="Fanvil">
             <p>Authorized Solution Partner</p>
           </div>
           <div class="card">
-              <img src="public/images/brands/yealink.png" alt="Yealink">
+              <img src="/public/images/brands/yealink.png" alt="Yealink">
             <p>Partner</p>
           </div>
           <div class="card">
-              <img src="public/images/brands/grand.png" alt="Grandstream">
+              <img src="/public/images/brands/grand.png" alt="Grandstream">
             <p>Partner</p>
           </div>
           <div class="card">
-              <img src="public/images/brands/sang.png" alt="Sangoma">
+              <img src="/public/images/brands/sang.png" alt="Sangoma">
             <p>Partner</p>
           </div>
           <div class="card">
-            <img src="public/images/brands/yeast.png" alt="Yeastar Partner">
+            <img src="/public/images/brands/yeast.png" alt="Yeastar Partner">
             <p>Authorized Distributor</p>
           </div>
           <div class="card">
-            <img src="public/images/brands/dell-logo.jpg" alt="Dell">
+            <img src="/public/images/brands/dell-logo.jpg" alt="Dell">
             <p>Partner</p>
           </div>
           <div class="card">
-            <img src="public/images/brands/hp-logo.png" alt="HP">
+            <img src="/public/images/brands/hp-logo.png" alt="HP">
             <p>Partner</p>
           </div>
         </div>
@@ -432,7 +393,7 @@
       </div>
 
       <p class="contact-office">
-        Looking for our Malawi team? <a href="malawi-office">Skywave Malawi office, Lilongwe &rarr;</a>
+        Looking for our Malawi team? <a href="/malawi-office">Skywave Malawi office, Lilongwe &rarr;</a>
       </p>
 
       <div class="contact-actions">
@@ -446,31 +407,5 @@
     </section>
 
     <!-- FOOTER -->
-    <footer>
-      <div class="footer-grid">
-        <div style="font-weight:700;">SKYWAVE</div>
-        <div class="footer-links">
-          <a href="about">About</a>
-          <a href="products">Products</a>
-          <a href="solutions">Solutions</a>
-          <a href="services">Services</a>
-          <a href="index#why">Why Us</a>
-          <a href="https://www.skywavetech.cloud/blog/our-blog-1">Resources</a>
-          <a href="malawi-office">Malawi Office</a>
-          <a href="privacy-policy">Privacy Policy</a>
-        </div>
-        <div class="footer-right">
-          <a href="#contact">Contact Us</a>
-          <div>&copy; <?php echo date('Y'); ?> Skywave Technologies</div>
-        </div>
-      </div>
-    </footer>
 
-    <script src="public/js/index.js" type="text/javascript"></script>
-    <script src="public/js/nav.js" type="text/javascript"></script>
-  
-    <script defer="defer" type="text/javascript" src="https://skywavetechzm.odoo.com/im_livechat/loader/1"></script>        
-    <script defer="defer" type="text/javascript" src="https://skywavetechzm.odoo.com/im_livechat/assets_embed.js"></script>
-    <script defer="defer" src="public/js/click-to-call.js"></script>
-</body>
-</html>
+<?php require __DIR__ . '/app/partials/footer.php'; ?>
