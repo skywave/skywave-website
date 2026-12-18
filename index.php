@@ -15,6 +15,7 @@ $schema = [
 ];
 $js = [
     '/public/js/index.js',
+    '/public/js/reveal.js',
 ];
 require __DIR__ . '/app/partials/head.php';
 require __DIR__ . '/app/partials/header.php';
@@ -94,6 +95,8 @@ require __DIR__ . '/app/partials/header.php';
 
     <!-- ABOUT -->
     <section class="section" id="about">
+      <div class="sw-split">
+        <div class="sw-split-text sw-reveal" data-reveal="left">
       <div class="section-head">
         <h2>About Skywave</h2>
       </div>
@@ -105,6 +108,9 @@ require __DIR__ . '/app/partials/header.php';
           that help businesses communicate reliably and reduce costs.
         </p>
         <a class="sw-btn sw-btn--alt" href="/about">Know More</a>
+      </div>
+        </div>
+        <div class="sw-split-photo sw-reveal" data-reveal="right"><img src="/public/images/home/people-about.webp" alt="A business team in a meeting around a laptop" width="960" height="640" loading="lazy"></div>
       </div>
     </section>
 
@@ -144,6 +150,8 @@ require __DIR__ . '/app/partials/header.php';
         <h2>Why Choose Skywave</h2>
       </div>
 
+      <div class="sw-split sw-split--flip">
+        <div class="sw-split-photo sw-reveal" data-reveal="left"><img src="/public/images/home/people-why.webp" alt="Colleagues working together at a table" width="960" height="640" loading="lazy"></div>
       <div class="features">
         <div class="card">
           <span class="sw-why-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9z"/></svg></span>
@@ -166,6 +174,7 @@ require __DIR__ . '/app/partials/header.php';
           <p>Trusted by businesses across Zambia and beyond.</p>
         </div>
       </div>
+    </div>
     </section>
 
 <!-- STATISTICS -->
@@ -174,6 +183,7 @@ require __DIR__ . '/app/partials/header.php';
     <h2>Our Impact in Numbers</h2>
   </div>
 
+  <div class="sw-split">
   <div class="stats-grid">
     <div class="stat-card">
       <h3><span class="counter" data-target="200">0</span>+</h3>
@@ -194,6 +204,8 @@ require __DIR__ . '/app/partials/header.php';
       <h3><span class="counter" data-target="300">0</span>+</h3>
       <p>Projects Delivered</p>
     </div>
+  </div>
+  <div class="sw-split-photo sw-reveal" data-reveal="right"><img src="/public/images/home/people-numbers.webp" alt="A team celebrating a result in the office" width="960" height="640" loading="lazy"></div>
   </div>
 </section>
 
@@ -322,6 +334,8 @@ require __DIR__ . '/app/partials/header.php';
 
     <!-- CONTACT -->
     <section class="section contact-section" id="contact">
+      <div class="sw-split sw-split--contact">
+      <div class="sw-split-text sw-reveal" data-reveal="left">
       <div class="section-head">
         <h2>Get in Touch</h2>
         <p class="contact-intro">
@@ -340,6 +354,9 @@ require __DIR__ . '/app/partials/header.php';
           <span class="contact-label">WhatsApp</span>
           <a href="https://wa.me/260765651728" target="_blank" rel="noopener">+260 765 651 728</a>
         </div>
+      </div>
+      </div>
+      <div class="sw-split-photo sw-reveal" data-reveal="right"><img src="/public/images/home/people-contact.webp" alt="A man talking on his phone in an office" width="960" height="640" loading="lazy"></div>
       </div>
 
       <div class="contact-grid contact-grid-emails">

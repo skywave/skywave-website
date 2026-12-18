@@ -967,3 +967,67 @@ footer {
   #offerings .card p { grid-row: 3; }
   #offerings .card .sw-btn { grid-row: 4; margin-top: 8px; }
 }
+
+/* ===== X2-style spacing and type (homepage) ===== */
+.section { margin-top: 0; border-top: 0; padding: 100px 5%; }
+.section > * { max-width: 1200px; margin-left: auto; margin-right: auto; }
+#about, #why, #customers, #contact { background: #f3f6fa; }
+#offerings, #stats, #partners { background: #fff; }
+.section-head { margin-bottom: 48px; }
+.section-head h2, .section h2 { font-size: clamp(2rem, 3.6vw, 2.75rem); line-height: 1.15; letter-spacing: -0.01em; margin: 0 0 16px; text-align: center; }
+.section p { font-size: 1.125rem; line-height: 1.75; }
+.sw-btn { padding: 13px 26px; font-size: 1rem; border-radius: 10px; }
+.sw-hero.slider h1 { font-size: clamp(2.2rem, 4.2vw, 3.4rem); line-height: 1.12; }
+.sw-hero.slider .left p { font-size: 1.2rem; }
+#offerings .card h3 { font-size: clamp(1.8rem, 3vw, 2.5rem); }
+#offerings .card p { font-size: 1.15rem; }
+#why .card { padding: 28px; border-radius: 16px; }
+#why .card h3 { font-size: 1.25rem; }
+#why .card p { font-size: 1.02rem; line-height: 1.65; }
+.stat-card { padding: 36px 20px; border-radius: 16px; }
+.stat-card h3 { font-size: 3rem; }
+.stat-card p { font-size: 1.05rem; }
+.contact-intro { font-size: 1rem; }
+
+/* Photo beside text */
+.sw-split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 64px; align-items: center; }
+.sw-split-text .section-head { margin-bottom: 20px; }
+.sw-split-text .section-head h2, .sw-split-text .section-head p { text-align: left; }
+.sw-split-photo img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; display: block; border-radius: 20px; box-shadow: 0 22px 50px rgba(22, 59, 108, 0.18); }
+#about .sw-split-text > div:last-child { display: block; }
+#about .sw-split-text p { margin: 0 0 28px; }
+#why .sw-split { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); }
+#why .features { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+#stats .sw-split { grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); }
+#stats .stats-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 0; gap: 20px; }
+.sw-split--contact { margin-bottom: 24px; align-items: center; }
+.sw-split--contact .contact-intro { text-align: left; margin-left: 0; }
+.sw-split--contact .contact-grid-phones { grid-template-columns: 1fr 1fr; max-width: none; margin: 0; }
+
+@media (max-width: 900px) {
+  .section { padding: 70px 6%; }
+  .sw-split, #why .sw-split, #stats .sw-split { grid-template-columns: 1fr; gap: 32px; }
+  .sw-split-text .section-head h2, .sw-split-text .section-head p { text-align: center; }
+  #about .sw-split-text { text-align: center; }
+}
+@media (max-width: 560px) {
+  #why .features, .sw-split--contact .contact-grid-phones { grid-template-columns: 1fr; }
+}
+
+/* ===== Reveal on scroll (like X2): only when the script is running, never for reduced motion ===== */
+.sw-js .sw-reveal { opacity: 0; transform: translateY(32px); transition: opacity 0.8s cubic-bezier(.2,.65,.3,1), transform 0.8s cubic-bezier(.2,.65,.3,1); transition-delay: var(--d, 0ms); will-change: opacity, transform; }
+.sw-js .sw-reveal[data-reveal="left"] { transform: translateX(-48px); }
+.sw-js .sw-reveal[data-reveal="right"] { transform: translateX(48px); }
+.sw-js .sw-reveal[data-reveal="scale"] { transform: scale(0.94) translateY(16px); }
+.sw-js .sw-reveal.is-visible { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) { .sw-js .sw-reveal { opacity: 1; transform: none; transition: none; } }
+#about .sw-split { display: grid; }
+#about .sw-split-photo { display: block; }
+/* Customer logos have white boxes: keep them on white; partners on light grey */
+#customers { background: #fff; padding-top: 40px; }
+#partners { background: #f3f6fa; }
+#contact { background: #fff; }
+@media (max-width: 900px) { #about .sw-split { grid-template-columns: 1fr; } }
+#about div.sw-split { display: grid; }
+#about div.sw-split-photo { display: block; }
+@media (max-width: 560px) { .stat-card h3 { font-size: 2.1rem; } .stat-card { padding: 26px 12px; } }

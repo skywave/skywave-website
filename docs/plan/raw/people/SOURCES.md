@@ -1,7 +1,10 @@
-# People photos (CC0 / public domain) for homepage, Services and Solutions
+# People photos (CC0, StockSnap). Licence re-checked on each page on 18 Dec 2026: "CC0 license. No attribution required."
 
-Found with the Openverse API by tools/downloads/people_photos.py. CC0 and PDM need no credit. Libraries: StockSnap and Rawpixel public domain only. Before publishing a photo: open its source page and confirm the licence is still CC0/public domain; avoid famous people, visible brand logos and anything that suggests the people endorse Skywave.
+| Site file | StockSnap page | Original size | Used for |
+|---|---|---|---|
+| public/images/home/people-about.webp | https://stocksnap.io/photo/business-people-JQCQP5J6LP | 6720x4480 (960w copy used) | Homepage, About Skywave |
+| public/images/home/people-why.webp | https://stocksnap.io/photo/business-people-8W4AQV6UAX | 6720x4480 (960w copy used) | Homepage, Why Choose Skywave |
+| public/images/home/people-numbers.webp | https://stocksnap.io/photo/business-people-VCL25OYGFY | 6720x4480 (960w copy used) | Homepage, Our Impact in Numbers |
+| public/images/home/people-contact.webp | https://stocksnap.io/photo/business-man-DUJOCEA5HW | 6720x4480 (960w copy used) | Homepage, Get in Touch |
 
-| File | For | Search | Title | Creator | Licence | Source page | Size |
-|---|---|---|---|---|---|---|---|
-
+Not used: the Shutterstock adverts mixed into StockSnap results (links containing "260nw" or shutterstock): those are paid, not CC0.
